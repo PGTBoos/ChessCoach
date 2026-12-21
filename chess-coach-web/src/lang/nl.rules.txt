@@ -1,0 +1,238 @@
+0|Zwakke onderste rij|Je koning stond op de onderste rij zonder vluchtveld. Geef de koning lucht (h6/h3) of houd een toren op de onderste rij voordat je pionnen opschuift of materiaal pakt.
+1|Ruil dames als je voorstaat|Je stond duidelijk gewonnen en je kon de dames ruilen. Als je voorstaat telt je extra materiaal na elke ruil zwaarder en verdwijnt zijn tegenspel. Neem de ruil.
+2|Losse stukken gaan verloren|Na je zet stond een van je stukken ongedekt (of aangevallen door iets goedkopers) en hij kon het gewoon slaan. Vraag voor elke zet: wat laat deze zet ongedekt achter?
+3|Vork toegelaten|Zijn antwoord viel twee stukken tegelijk aan. Kijk naar welke velden zijn paarden en dame kunnen springen, vooral vlak bij je koning en dame.
+4|Penning toegelaten|Zijn antwoord pende een van je stukken tegen je koning. Let op stukken die op dezelfde lijn als je koning staan.
+5|Kijk eerst naar zijn schaaks|Zijn sterkste antwoord begon met schaak. Bekijk voor elke zet eerst al zijn schaaks en slagzetten.
+6|Koning in de vuurlinie|Je koning ging naar een veld waar hij met tempo schaak kon geven. Houd de koning weg van open lijnen zolang de dames op het bord staan.
+7|Pion naar een veld dat hij niet houdt|Je pion ging naar een veld dat hij vaker aanvalt dan jij het dekt. Tel aanvallers en verdedigers voordat je opschuift.
+8|Gedwongen mat gemist|Er was een gedwongen mat. Staat zijn koning open, bekijk dan elk schaak, ook als het materiaal kost.
+9|Gratis materiaal gemist|Hij liet iets los staan en je kon het pakken. Loop elke zet zijn stukken langs: staat er iets ongedekt, of is iets meer waard dan wat het aanvalt?
+10|Vork gemist|Je had een zet die twee van zijn stukken tegelijk aanviel. Zoek velden waar één stuk koning, dame of toren samen raakt.
+11|Beantwoord zijn dreiging|Een van je stukken werd al aangevallen en je zet deed daar niets aan. Kijk voor je eigen plan eerst wat zijn laatste zet aanvalt.
+12|Spies toegelaten|Zijn antwoord zette twee van je stukken op één lijn: het waardevolle stuk vooraan moest weg en het stuk erachter ging verloren. Houd koning, dame en torens van lijnen waar je andere stukken op staan.
+13|Aftrekaanval toegelaten|Zijn antwoord verplaatste een stuk en opende de aanval van een ander. Let op torens, lopers en dame die achter zijn eigen stukken staan.
+14|Maak je ontwikkeling af|Een betere zet bracht nog een stuk in het spel. Haal in de opening alle lichte stukken naar buiten voordat je acties begint.
+15|Let op matdreigingen|Na je zet kon hij je mat zetten, of mat in één dreigen. Vraag voor elke zet: als ik niets doe, kan hij mij dan mat zetten? Een dame vlak bij je koning is de eerste waarschuwing.
+16|Loperoffer op h7 toegelaten|Zijn loper kon offeren op h7 (h2), gevolgd door Ng5 en Qh5. Houd je paard op f6 (f3) of heb ...h6 / ...g6 klaar als zijn loper op je gerokeerde koning gericht staat.
+17|Dame op pionnenjacht|Je dame ging ver van je koning een pion halen en zijn stukken gebruikten die tijd om aan te vallen. Kijk eerst wat hij kan doen terwijl je dame weg is.
+18|Winnende klap gemist|Je stond beter en een slagzet of schaak had je voordeel vergroot. Sta je voor, kijk dan eerst naar de dwingende zetten: daar zit de winst meestal.
+19|Sla terug met het juiste stuk|Je sloeg terug met het verkeerde stuk. Vergelijk eerst de mogelijkheden: welk stuk staat daarna het best, en welke zet houdt je pionnen en koning veilig?
+20|Schaaks die niets opleveren|Je schaak bereikte niets: zijn koning stapte weg en je stuk stond slechter. Geef alleen schaak als het iets wint, mat afdwingt of een nieuw stuk bij de aanval brengt.
+21|Bekijk de stelling voor je ruilt|Je zet bood een ruil aan en daarna stond je slechter (vaak een verloren eindspel). Kijk eerst naar de stelling die overblijft: wiens koning is actiever, wiens pionnen zijn zwakker?
+22|Zijn stukken verzamelen zich bij je koning|Zijn stukken waren gericht op de velden rond je koning. Haal een verdediger, ruil een van zijn aanvallers of kom met een tegendreiging voordat je verdergaat met je plan.
+23|Voorkom pat|Je stond gewonnen, maar je zet liet pat toe. Heeft zijn koning weinig velden, controleer dan of hij na jouw zet nog een zet kan doen.
+24|Vecht om het centrum|Begin met een centrumpion (e4/d4 of e5/d5) of een zet die het centrum controleert. Wie het centrum beheerst, heeft meer ruimte voor zijn stukken.
+25|Paarden voor lopers|Paarden hebben minder goede velden dan lopers, dus zet ze eerst neer (f3/c3, f6/c6). Wacht met de lopers tot je ziet waar ze horen.
+26|Rokeer vroeg|Rokeer in de eerste 8 tot 10 zetten als het centrum open kan gaan. Een koning in het midden is de meest voorkomende reden dat partijen in de opening verloren gaan.
+27|Zet een stuk niet twee keer|In de opening telt elk tempo. Zet je hetzelfde stuk twee keer zonder goede reden, dan ontwikkelt hij gratis een stuk.
+28|Breng de dame niet te vroeg|Een vroege dame wordt opgejaagd door lichte stukken, en elke keer krijgt hij een gratis ontwikkelingszet.
+29|Ontwikkel met een dreiging|Als een ontwikkelingszet ook iets aanvalt, moet hij reageren en win jij tijd.
+30|Verbind je torens|De opening is klaar als je torens elkaar zien: lichte stukken buiten, koning gerokeerd, dame van de onderste rij.
+31|Pak geen pionnen als je achterloopt|Een pion pakken kost tempo. Loop je achter in ontwikkeling, dan kost de pion vaak meer dan hij waard is.
+32|Weinig pionzetten|Doe alleen de pionzetten die je stukken vrijmaken en om het centrum vechten. Elke extra pionzet is een gemiste ontwikkelingszet.
+33|Blokkeer je centrumpionnen niet|Een loper op d3 voor de pion op d2, of op d6 voor d7, zorgt dat die pion het centrum nooit kan steunen.
+34|Laat de f-pion in het begin staan|Een vroege zet met de f-pion opent de diagonaal naar je koning (e1-h4 of e8-h5) en verzwakt f7/f2. Doe het alleen als het bij het plan hoort, zoals in het Koningsgambiet.
+35|Let op f7 en f2|In de opening wordt f7 (f2) alleen door de koning gedekt. Veel vroege aanvallen, zoals Bc4 met Ng5 of Qh5, richten zich op dat veld.
+36|Reageer op oprukkende centrumpionnen|Valt zijn pion een van je stukken aan, beslis dan snel: terug, dekken of een tegenaanval. Negeer het niet.
+37|Ontwikkel naar het centrum|Een paard aan de rand staat slecht. Een paard op f3 controleert twee keer zoveel velden als een paard op h3.
+38|Ruil geen ontwikkeld stuk tegen een onontwikkeld stuk|Ruil je een actief stuk tegen een stuk dat hij nog niet gezet heeft, dan geef je hem het tempo terug.
+39|Eerst zijn dreiging, dan jouw plan|Kijk voor je openingszet wat zijn laatste zet dreigt. Veel openingen gaan verloren doordat je je eigen plan speelt en het zijne negeert.
+40|Een gambiet draait om ontwikkeling|Neem je een gambiet aan, geef de pion dan terug als dat nodig is om je ontwikkeling af te maken. Speel je zelf een gambiet, blijf dan aanvallen; de pion is het alleen waard zolang je het initiatief hebt.
+41|Ken de ideeën, niet alleen de zetten|Onthoud waarom elke openingszet gespeeld wordt. Wijkt hij af, dan vertelt het idee je wat je moet doen; de geleerde zet niet.
+42|Zie wanneer de opening voorbij is|Is de ontwikkeling klaar, stop dan met openingszetten. Maak een plan op basis van de pionnenstructuur.
+43|Rokeer naar de veilige kant|Rokeer naar de kant waar je pionnen nog niet gezet hebben en waar zijn stukken niet op gericht zijn.
+44|Schaaks, slagzetten, dreigingen|Loop elke zet dit rijtje langs: al je schaaks, al je slagzetten, al je dreigingen. Doe daarna hetzelfde voor hem.
+45|Paardvork|Een paard valt velden aan van de andere kleur dan waar het op staat. Zoek velden waar het koning en dame, of twee torens, tegelijk raakt.
+46|Pionvork|Een pionzet die twee stukken aanvalt wint materiaal, want de pion is de goedkoopste aanvaller. Let op stukken die naast elkaar staan, schuin voor een pion.
+47|Damevork|De dame kan in acht richtingen aanvallen. Een schaak met de dame dat ook een los stuk raakt is een van de meest voorkomende manieren om materiaal te winnen.
+48|Absolute penning|Een stuk dat tegen de koning gepend staat, mag helemaal niet bewegen. Val het met meer stukken aan, of met een pion.
+49|Relatieve penning|Een stuk dat tegen de dame gepend staat, mag wel bewegen, maar dat kost iets. Reken na of het de moeite waard is.
+50|Spies|Val een waardevol stuk aan waar op dezelfde lijn een minder waardevol stuk achter staat. Gaat het voorste stuk weg, dan sla je het achterste.
+51|Aftrekaanval|Een stuk dat weggaat kan de lijn van een ander stuk openen. Het stuk dat zet krijgt een gratis zet, dus laat dat ook iets dreigen.
+52|Aftrekschaak|Aftrekschaak is de sterkste aftrekaanval. Het stuk dat zet kan overal heen en zelfs een gedekt stuk slaan.
+53|Dubbelschaak|Bij dubbelschaak moet de koning zetten. Ertussen zetten of slaan kan niet, en daarom leidt dubbelschaak verrassend vaak tot mat.
+54|Schakel de verdediger uit|Is een stuk maar één keer gedekt, sla of verjaag dan de verdediger. Daarna staat het stuk in.
+55|Overbelast stuk|Een stuk dat twee dingen dekt, kan maar één taak doen. Val het ene aan en het andere gaat verloren.
+56|Afleiden|Dwing een verdediger weg van zijn taak, vaak met een offer of een schaak, en sla dan toe op wat hij bewaakte.
+57|Lokken|Lok een stuk (vaak de koning of dame) met een offer naar een slecht veld en raak het daar met een vork of spies.
+58|Onderbreken|Zet een stuk tussen twee van zijn stukken, zodat ze elkaar niet meer dekken.
+59|Tussenzet|Kijk voor je terugslaat of je een tussenzet hebt, meestal een schaak of een grotere dreiging, die eerst je stelling verbetert.
+60|Desperado|Een stuk dat toch verloren gaat, moet op weg naar buiten zoveel mogelijk meenemen.
+61|Gevangen stuk|Een stuk zonder veilige velden win je door het aan te vallen. Lopers op a7/h7 (a2/h2) en paarden aan de rand zijn klassieke slachtoffers.
+62|Röntgenwerking|Een toren of dame werkt door een ander stuk op dezelfde lijn heen. Een verdediger achter een vijandelijk stuk telt ook mee.
+63|Ruimte maken|Verplaats of offer je eigen stuk om een veld of lijn vrij te maken voor een ander, sterker stuk.
+64|Mat op de onderste rij|Heeft zijn koning geen vluchtveld en bewaakt maar één stuk de onderste rij, dan kan een schaak met toren of dame daar mat zijn. Leid die bewaker eerst af.
+65|Stikmat|Een koning die door zijn eigen stukken is ingesloten kan door één paard mat gezet worden. Let op het patroon Qg8+ Rxg8 Nf7# met de koning op h8.
+66|Het klassieke loperoffer|Bxh7+ gevolgd door Ng5+ en Qh5 werkt als zijn koning kort gerokeerd heeft, zijn paard weg is van f6 en jouw dame en paard snel kunnen meedoen.
+67|Offer op f7/f2|Bxf7+ of Nxf7 vroeg in de partij trekt zijn koning naar buiten. Bekijk het altijd als alleen de koning f7 dekt.
+68|Batterij van dame en loper|Een dame achter een loper op de diagonaal naar h7 (of h2) is een matdreiging. Kijk altijd of h7 genoeg gedekt is.
+69|Toren op de zevende rij|Een toren op de zevende rij valt pionnen aan en sluit de koning op de achtste rij op. Twee torens daar betekenen vaak mat of eeuwig schaak.
+70|Matnet met weinig stukken|Voor mat zijn niet veel stukken nodig. Tel de vluchtvelden van zijn koning en kijk welke van je stukken ze kunnen afdekken.
+71|Tel de slagen|Tel voor een reeks ruilen op één veld de aanvallers, de verdedigers en de waarde van elk stuk. Sla eerst met het goedkoopste stuk.
+72|Zoek een tweede dreiging|Eén dreiging is te pareren. Twee dreigingen tegelijk winnen meestal iets. Combineer aanvallen.
+73|Dwingende zetten eerst|Bekijk bij het rekenen eerst de dwingende zetten: ze beperken zijn antwoorden, zodat je de variant makkelijker tot het eind ziet.
+74|Tactiek rond promotie|Een vrijpion op de zevende rij is een tactisch wapen. Leid het stuk af dat het promotieveld blokkeert, of offer om de weg vrij te maken.
+75|Minorpromotie|Geeft een dame pat, of mis je er een paardvork met schaak door, denk dan aan een paard of toren.
+76|Eeuwig schaak|Sta je verloren, zoek dan een stelling waarin je voor altijd schaak kunt geven. Sta je gewonnen, zorg dan dat hij dat niet kan.
+77|Pattruc|Sta je verloren met weinig stukken, probeer dan je koning zonder zetten te krijgen en bied je laatste stukken aan.
+78|Val de onbeschermde koning aan|Een koning zonder pionnen ervoor kun je met schaaks aanvallen. Haal eerst meer stukken erbij, zodat de schaaks ergens toe leiden.
+79|Haal eerst een stuk erbij, geef dan schaak|Bij een koningsjacht laat één schaak te vroeg de koning ontsnappen. Voeg eerst een stuk toe aan de aanval.
+80|Dameoffer voor mat|Volgt er mat, dan doet materiaal er niet toe. Kijk naar dameoffers die de laatste verdediger van zijn koning weghalen.
+81|Molen|Een toren die steeds aftrekschaak geeft, met een loper erachter, kan zet na zet materiaal ophalen.
+82|Aanval over de lange diagonaal|Een loper op de lange diagonaal (b2-g7 of a1-h8), gericht op een gerokeerde koning, is gevaarlijk zodra de g-pion opschuift of het paard f6/f3 verlaat.
+83|De h-lijn openen|Heeft zijn koning kort gerokeerd en kan je toren naar de h-lijn, dan kan een offer op h7 of h4-h5 een dodelijke lijn openen.
+84|Pionnenstorm bij tegengestelde rokade|Staan de koningen aan verschillende kanten, storm dan snel met je pionnen op zijn koning af. Snelheid telt meer dan materiaal.
+85|Los stuk na een ruil|Kijk na elke ruil: heeft het slaan een van zijn (of jouw) stukken ongedekt achtergelaten?
+86|Eén keer gedekt, twee keer aangevallen|Tel: val je een stuk twee keer aan en is het één keer gedekt, dan kun je het winnen. Voeg aanvallers toe voordat je slaat.
+87|Batterij op een lijn|Twee torens, of dame en toren, op één lijn versterken elkaar. Richt de batterij op een gepend of zwak stuk.
+88|Mat op g7/g2 met dame en loper|Een dame die door een loper op de lange diagonaal gesteund wordt, geeft mat op g7 als niets dat veld dekt. Let hierop als zijn fianchettoloper weg is.
+89|Zwakke velden rond de koning|Is de loper geruild die de velden rond zijn koning beschermt, val die velden dan aan met dame en paard.
+90|Reken door tot het rustig is|Stop niet met rekenen midden in een reeks slagen. Ga door tot de stelling rustig is en oordeel dan pas.
+91|Tactiek komt uit goede stellingen|Combinaties ontstaan als jouw stukken actief staan en de zijne los. Vind je geen tactiek, verbeter dan je slechtste stuk.
+92|Kijk opnieuw na zijn zet|Vraag na elke zet van hem wat er veranderd is: nieuwe aanvallen, nieuwe verdedigers, nieuwe open lijnen.
+93|Blundercheck voor elke zet|Bekijk het bord van zijn kant voordat je een stuk aanraakt: wat kan hij doen na mijn zet?
+94|Geef de koning lucht|Is de partij rustig, dan geeft h3/h6 of g3/g6 je koning een vluchtveld en voorkomt het mat op de onderste rij.
+95|Verzwak je koningspionnen niet zonder reden|Elke pionzet voor je koning maakt gaten. Doe ze alleen als het nodig is.
+96|Houd een verdediger bij je koning|Een paard op f3/f6 is de beste vriend van je koning. Denk twee keer na voordat je het ruilt of wegzet.
+97|Verdedig met tempo|Moet je verdedigen, zoek dan een zet die ook iets aanvalt.
+98|Ruil aanvallers als je verdedigt|Word je aangevallen, ruil dan zijn gevaarlijkste aanvallers, vooral de dame.
+99|Tegenaanval in plaats van passief verdedigen|Soms is de beste verdediging een dreiging ergens anders die groter is dan de zijne.
+100|Geen paniek, zoek de echte dreiging|Als hij aanvalt, bepaal dan precies wat hij dreigt. Vaak houdt één nauwkeurige zet alles tegen.
+101|Dek zwaktes voordat ze aangevallen worden|Een zwakke pion of een zwak veld bescherm je makkelijker van tevoren dan onder vuur.
+102|Geen stukken op één lijn met je koning|Staat een toren, loper of dame op één lijn met je koning, dan vraag je om penningen en spiezen.
+103|Let op de lange diagonalen|Dames en lopers op lange diagonalen raken stukken aan de andere kant van het bord. Controleer ze elke zet.
+104|Houd je stukken gedekt|Losse stukken zijn doelwit voor vorken en dubbele aanvallen. Kies velden waar je stukken elkaar dekken.
+105|Pas op voor zijn dame in jouw kamp|Een vijandelijke dame bij je koning geeft matdreigingen en vorken. Verjaag haar of ruil haar.
+106|Open geen lijnen naar je eigen koning|Slaan in de richting waar zijn stukken op gericht zijn, kan lijnen en diagonalen openen voor zijn aanval.
+107|Weet wanneer je materiaal teruggeeft|Kom je door een pionnenwinst zwaar onder vuur, dan is teruggeven om de aanval te stoppen vaak het best.
+108|Zoek de dreiging in zijn laatste zet|Vraag na elke zet van hem: waarom deed hij dat? Wat valt hij aan?
+109|Blijf scherp als je gewonnen staat|Gewonnen stellingen gaan verloren door slordigheid. Blijf je blundercheck doen, juist als het makkelijk lijkt.
+110|Eerst je koning veilig, dan aanvallen|Kijk of niet jouw koning in gevaar is voordat je op de zijne afgaat.
+111|Verdedig alleen in het eindspel met de koning|Houd de koning in het middenspel verstopt. Haal hem in het eindspel tevoorschijn: dan is het een sterk stuk.
+112|Pen jezelf niet|Zet je een stuk voor je koning op een lijn waar zijn toren, loper of dame bij kan, dan maak je zelf een penning.
+113|Verbeter je slechtste stuk|Zie je geen tactiek en geen plan, zoek dan je minst actieve stuk en breng het in het spel.
+114|Maak een plan uit de pionnenstructuur|De pionnen vertellen waar je moet spelen: val aan op de kant waar je pionnen heen wijzen en waar je meer ruimte hebt.
+115|Torens horen op open lijnen|Een toren op een lijn zonder pionnen beheerst die lijn en kan de zevende rij binnenkomen. Pak open lijnen als eerste.
+116|Halfopen lijnen voor torens|Een lijn waarop alleen een pion van hem staat is een doelwit. Zet er een toren op en val die pion aan.
+117|Verdubbel torens op de lijn|Twee torens op een open lijn winnen meestal de strijd om die lijn. De voorste toren kan binnendringen.
+118|Paarden hebben voorposten nodig|Zet een paard op een veld in zijn helft dat zijn pionnen nooit kunnen aanvallen, liefst gesteund door een pion van jou.
+119|Lopers hebben open diagonalen nodig|Lopers houden van open stellingen. Open de stelling als jij de lopers hebt, houd haar gesloten als hij ze heeft.
+120|Voordeel van het loperpaar|Twee lopers samen zijn sterk in open stellingen. Ruil er niet zonder reden een tegen een paard.
+121|Goede en slechte loper|Een loper die door eigen pionnen op zijn kleur wordt geblokkeerd is slecht. Zet je pionnen op de andere kleur, of ruil de slechte loper.
+122|Ruimtevoordeel|Meer ruimte betekent meer velden voor je stukken. Heb je minder ruimte, ruil dan stukken om lucht te krijgen.
+123|Beperk zijn stukken|Neem met je pionnen velden van zijn stukken af. Een stuk met weinig zetten is bijna net zo erg als een stuk minder.
+124|Profylaxe|Vraag wat hij hierna wil doen en voorkom het voordat je je eigen plan speelt.
+125|Zwakke velden|Een veld dat geen pion meer kan dekken is een blijvende zwakte. Zet er een stuk op.
+126|Speel op de kant waar je sterker bent|Val aan waar je meer stukken en ruimte hebt. De stelling openen waar hij sterker is, helpt hem.
+127|Bij twijfel: centraliseren|Een stuk in het centrum bereikt beide vleugels. Centraliseren is zelden fout.
+128|Ruil als je krap staat|Lopen je stukken elkaar in de weg, ruil er dan een paar. Elke ruil geeft de rest meer ruimte.
+129|Ruil niet als hij krap staat|Heeft hij weinig ruimte, houd de stukken dan op het bord. Laat hem met zijn slechte stelling zitten.
+130|Ruil zijn goede stukken, houd de jouwe|Vergelijk de twee stukken voor je ruilt. Ruil zijn actiefste stuk tegen jouw minst actieve.
+131|Initiatief|Blijf zetten doen waarop hij moet reageren. Zodra jij stopt, neemt hij het over.
+132|Tempo telt in open stellingen|In open stellingen beslissen ontwikkeling en snelheid. In gesloten stellingen mag je langzaam manoeuvreren.
+133|Open de stelling bij ontwikkelingsvoorsprong|Een voorsprong in ontwikkeling is tijdelijk. Open snel lijnen voordat hij bij is.
+134|Houd het gesloten als je achterloopt|Loop je achter in ontwikkeling, open de stelling dan niet voordat je stukken buiten staan.
+135|Twee zwaktes|Eén zwakte is te verdedigen. Maak een tweede zwakte aan de andere kant van het bord, zodat zijn verdediging overbelast raakt.
+136|Haast je niet in een betere stelling|Heeft hij geen tegenspel, verbeter dan rustig je stelling. Haast geeft hem kansen.
+137|Centraliseer de dame voorzichtig|De dame is in het centrum het sterkst, maar alleen als zijn lichte stukken haar niet kunnen verjagen.
+138|Paard of loper|Paarden zijn goed in gesloten stellingen met vaste pionnen; lopers zijn goed in open stellingen met pionnen op beide vleugels.
+139|Torens horen achter vrijpionnen|Torens staan het best achter vrijpionnen, zowel achter de jouwe als achter de zijne.
+140|Kwaliteitsoffer|Een toren geven voor een licht stuk kan de moeite waard zijn als het zijn pionnen sloopt of jou een dominant stuk geeft.
+141|Activiteit boven materiaal|Een actief stuk kan meer waard zijn dan een pion. Houd niet vast aan materiaal als dat al je activiteit kost.
+142|Ongelijke lopers helpen de aanvaller|Met ongelijke lopers en nog andere stukken op het bord staat de aanvaller sterker: zijn loper kan de velden van jouw loper niet dekken.
+143|Minderheidsaanval|Met pionnen a2/b2 tegen a7/b7/c7 (of in de ruilvariant van het Damegambiet) schuif je de b-pion op om een zwakke pion in zijn structuur te maken.
+144|Pionopstoten|Je plan komt meestal neer op één pionopstoot (zoals d4-d5, f4-f5, c4-c5). Bereid hem voor met stukken en voer hem dan uit.
+145|Vecht om een sleutelveld|Veel stellingen draaien om één veld (zoals d5 in het Siciliaans). Tel wie het beheerst en richt er meer stukken op.
+146|Hef de spanning niet te vroeg op|Staan pionnen tegenover elkaar, dan helpt de kant die eerst slaat vaak de ander met ontwikkelen. Houd de spanning tot slaan iets oplevert.
+147|Elke zet heeft een doel|Zeg voor je zet in één zin wat de zet doet. Lukt dat niet, zoek dan een betere.
+148|Eerst beoordelen, dan plannen|Vergelijk materiaal, koningsveiligheid, activiteit van de stukken en pionnenstructuur. Het grootste verschil vertelt je wat je moet doen.
+149|Laat je stukken samenwerken|Stukken die samenwerken zijn sterker dan hun waarde bij elkaar opgeteld. Richt ze op hetzelfde doel.
+150|Vermijd passieve stukken|Een stuk dat alleen verdedigt is een half stuk. Zoek manieren om actief te verdedigen.
+151|Sla toe waar hij net verzwakte|Elke pionzet van hem laat een gat achter. Kijk waar je stukken dat kunnen gebruiken.
+152|Verover de zevende rij|Een toren of dame op de zevende rij bindt zijn stukken. Ga ervoor zodra er lijnen open gaan.
+153|Geïsoleerde pionnen zijn zwak in het eindspel|Een geïsoleerde pion kan alleen door stukken gedekt worden. Ruil stukken als hij er een heeft.
+154|Een geïsoleerde damepion geeft activiteit|Heb je een geïsoleerde d-pion, houd dan de stukken op het bord en val aan; de pion geeft je open lijnen en voorposten op e5/c5.
+155|Blokkeer een geïsoleerde pion|Zet een paard op het veld voor zijn geïsoleerde pion. Pionnen kunnen het niet verjagen en de pion staat stil.
+156|Dubbelpionnen|Dubbelpionnen dekken elkaar niet en zijn lastig te gebruiken. Maar ze openen ook een lijn voor je toren.
+157|Achtergebleven pionnen|Een pion die niet veilig vooruit kan en geen steun van een buurman heeft is een doelwit. Val hem aan en bezet het veld ervoor.
+158|Vrijpionnen moeten lopen|Een vrijpion wordt sterker naarmate hij verder komt. Steun hem met stukken en schuif hem op.
+159|Blokkeer vrijpionnen|Houd zijn vrijpion tegen met een stuk, liefst een paard, er recht voor.
+160|Verbonden vrijpionnen|Twee vrijpionnen naast elkaar zijn heel sterk; ze dekken elkaar en één stuk houdt ze niet tegen.
+161|Gedekte vrijpion|Een vrijpion die door een andere pion gedekt wordt is vaak genoeg om het eindspel te winnen.
+162|Pionnenketen: val de basis aan|Val in een pionnenketen de achterste pion aan; die houdt de rest overeind.
+163|Hangende pionnen|Twee pionnen naast elkaar op c en d zonder buren zijn sterk als ze vooruit kunnen, en zwak als ze geblokkeerd zijn.
+164|Pionnenmeerderheid|Schuif op waar je meer pionnen hebt om een vrijpion te maken, vooral in het eindspel.
+165|Schuif geen pionnen op die velden dekken|Een pion die vooruit gaat, bewaakt de velden achter zich niet meer. Denk aan de gaten die je achterlaat.
+166|Pionneneilanden|Hoe minder pionneneilanden, hoe beter. Elk eiland is een groep die apart verdedigd moet worden.
+167|Vaste pionnen op de kleur van je loper|Pionnen die vaststaan op de kleur van je loper maken hem slecht. Stem je pionzetten af op je lopers.
+168|Speel waar de pionnen heen wijzen|Is het centrum dicht, dan wijst de pionnenketen waar je aanvalt: wit met pionnen op d4/e5 valt aan op de koningsvleugel.
+169|Duo van centrumpionnen|Twee pionnen op e4 en d4 (of e5/d5) beheersen belangrijke velden. Steun ze voordat je er een opschuift.
+170|Te ver opgeschoven pionnen|Pionnen ver op het bord zonder steun worden doelwit. Schuif geen pionnen op die je stukken niet kunnen volgen.
+171|Maak een vrijpion|Zoek in het eindspel een pionnenruil of pionoffer waarna je een vrijpion overhoudt.
+172|Verre vrijpion|Een vrijpion ver van de andere pionnen lokt zijn koning weg, zodat jouw koning zijn pionnen aan de andere kant kan opeten.
+173|Paard op de zesde rij|Een gesteund paard op de zesde rij (d6/e6 voor wit) verlamt zijn stelling.
+174|Paarden hebben steun nodig|Een paard ver vooruit zonder pionsteun kan verjaagd worden. Steun het met een pion.
+175|Loper op de lange diagonaal|Een fianchettoloper op g2/b2 (g7/b7) drukt op het centrum en de verre hoek.
+176|Loper achter pionnen|Een loper is actief als je pionnen op de andere kleur staan. Anders is het een grote pion.
+177|Torenlift|Een toren kan via de derde rij meedoen aan de aanval (Re1-e3-g3/h3). Gebruik dit als de lijnen dicht zijn.
+178|Als eerste op de open lijn|Bezet de open lijn voordat hij hem betwist. De eerste toren wint hem meestal.
+179|De dame heeft gezelschap nodig|De dame alleen geeft zelden mat. Haal eerst andere stukken erbij.
+180|Val niet aan met alleen de dame|Een aanval met alleen de dame wordt met tempo teruggeslagen. Gebruik haar samen met lichte stukken of torens.
+181|De koning vecht mee in het eindspel|Zijn de dames eraf, centraliseer dan de koning. In het eindspel is hij ongeveer een licht stuk waard.
+182|Paard aan de rand|Een paard op de a- of h-lijn beheerst maar de helft van zijn normale velden. Breng het terug naar het centrum.
+183|Een paard omspelen kost tijd|Een paard heeft meerdere zetten nodig om het bord over te steken. Plan de route op tijd.
+184|Loper tegen paard in het eindspel|Met pionnen op beide vleugels is de loper beter. Met pionnen op één vleugel voldoet het paard vaak prima.
+185|Twee torens tegen dame|Twee torens die samenwerken kunnen een dame aan, vooral tegen zwakke pionnen.
+186|Toren tegen licht stuk|Een toren is ongeveer twee pionnen meer waard dan een licht stuk. Geef hem niet weg zonder compensatie.
+187|Dame tegen toren en licht stuk|Toren, licht stuk en een pion samen zijn ongeveer gelijk aan een dame als ze goed samenwerken.
+188|Drie lichte stukken tegen dame|Drie lichte stukken die samenwerken zijn meestal sterker dan een dame.
+189|Activeer de torens vroeg|Torens doen vaak als laatste mee. Open lijnen of lift ze om ze in het spel te brengen.
+190|Ruil slechte stukken|Heb je een stuk zonder toekomst, ruil het dan tegen een van zijn goede.
+191|Houd de dames erop als je aanvalt|Een aanval heeft de dame nodig. Val je aan, vermijd dan dameruil.
+192|Geef geen loper voor een paard als het dicht blijft|Kijk of de stelling opengaat voordat je loper tegen paard ruilt. Blijft het gesloten, dan is het paard vaak beter.
+193|Activeer de koning|Breng in het eindspel de koning naar het centrum en de pionnen. Elk tempo telt.
+194|Oppositie|Staan de koningen tegenover elkaar in een pionneneindspel, dan wint vaak de koning die niet hoeft te zetten. Leer de oppositie.
+195|Sleutelvelden|Bereikt je koning in een pionneneindspel de sleutelvelden voor je pion, dan promoveert de pion.
+196|Regel van het vierkant|Teken een vierkant van de pion tot de promotierij. Kan zijn koning daarin stappen, dan haalt hij de pion in.
+197|Toreneindspelen zijn vaak remise|Veel toreneindspelen met een pion meer zijn remise. Houd je toren actief om te winnen; verdedig actief om remise te houden.
+198|Toren achter de vrijpion|Zet in toreneindspelen je toren achter vrijpionnen: achter de jouwe om ze op te duwen, achter de zijne om ze te stoppen.
+199|Lucena-stelling|Bouw een brug om met toren en pion tegen toren te promoveren: toren naar de vierde rij om je koning tegen schaaks te beschermen.
+200|Philidor-stelling|Houd bij toren tegen toren en pion je toren op de derde rij tot de pion opschuift, en geef daarna schaak van achteren.
+201|Snijd de koning af|Snijd in toreneindspelen zijn koning met je toren over een rij of lijn af van de pionnen.
+202|Verkeerde loper|Loper en randpion winnen niet als de loper het promotieveld niet beheerst en zijn koning de hoek bereikt.
+203|Dame tegen pion op de zevende|De dame wint meestal van een pion op de zevende rij, behalve bij rand- en loperpionnen, waar pattrucs remise kunnen geven.
+204|Basismats|Ken koning en dame tegen koning en koning en toren tegen koning uit je hoofd. Drijf de koning met hulp van jouw koning naar de rand.
+205|Ruil stukken, geen pionnen, als je voorstaat|Sta je materiaal voor, ruil dan stukken. Sta je achter, ruil dan pionnen: minder pionnen geeft meer remisekansen.
+206|Vrijpion in het eindspel|In het eindspel kan een vrijpion meer waard zijn dan een stuk. Schuif hem op met steun van de koning.
+207|Haast je niet in een gewonnen eindspel|Verbeter eerst al je stukken en schuif dan pas op. Pas op voor pattrucs.
+208|Zetdwang|In het eindspel kan moeten zetten fataal zijn. Zoek stellingen waarin elke zet van hem zijn stelling slechter maakt.
+209|Triangulatie|Gebruik in pionneneindspelen drie velden met je koning om een tempo te verliezen en hem de zet te geven.
+210|Schouderduw|Gebruik je koning om zijn koning weg te duwen van de pionnen of de sleutelvelden.
+211|Paardeneindspelen lijken op pionneneindspelen|Paarden zijn langzaam; tempi tellen is cruciaal. Een verre vrijpion is heel sterk.
+212|Ongelijke lopers: vaak remise|Eindspelen met ongelijke lopers en weinig pionnen zijn meestal remise, zelfs met een of twee pionnen meer.
+213|Gelijke lopers: leg pionnen vast|Leg bij gelijke lopers zijn pionnen vast op de kleur van jouw loper en val ze dan aan.
+214|Twee verbonden vrijpionnen tegen toren|Twee verbonden vrijpionnen op de zesde rij winnen meestal van een toren.
+215|Tel tempi in een pionnenrace|Tel voor je aan een pionnenrace begint de zetten tot promotie voor beide kanten, ook de schaaks na de promotie.
+216|Dame-eindspelen: centraliseren en schaak geven|In dame-eindspelen tellen een dame in het centrum en een beschutte koning meer dan pionnen.
+217|Pionnen op één vleugel helpen de verdediger|Staan alle pionnen op één vleugel, dan kan de sterkere kant vaak niet winnen. Houd pionnen op beide vleugels als je voorstaat.
+218|Toren op de zevende in het eindspel|Een toren op de zevende rij snijdt de koning af en valt pionnen van opzij aan.
+219|Eerst activeren, dan opschuiven|Zorg dat je koning en toren actief zijn voordat je vrijpionnen opschuift. Een eenzame pion wordt opgehaald.
+220|Herken remise-eindspelen|Sta je verloren, stuur dan aan op bekende remises: verkeerde loper, ongelijke lopers, toren tegen toren met alle pionnen op één vleugel.
+221|Mat met loper en paard|Loper en paard kunnen mat geven, maar alleen in een hoek met de kleur van de loper. Dat vraagt oefening.
+222|Verdedig toreneindspelen actief|Een passieve toren verliest. Houd je toren actief, ook als dat een pion kost.
+223|Gebruik je klok verstandig|Besteed in partijen van 10 minuten je tijd aan kritieke momenten en speel snel in de opening en in eenvoudige stellingen.
+224|Speel niet snel als je gewonnen staat|Gewonnen stellingen vragen zorg. Neem een paar extra seconden om zijn schaaks en slagzetten te controleren.
+225|Herstel na een fout|Haal na een blunder even adem. Bekijk de nieuwe stelling opnieuw; vaak is ze nog speelbaar.
+226|Speel de stelling, niet de rating|De rating van je tegenstander verandert het bord niet. Speel de beste zet die er is.
+227|Maak het lastig als je slechter staat|Sta je verloren, maak het dan ingewikkeld. Ook sterkere spelers blunderen onder druk.
+228|Vereenvoudig als je voorstaat|Sta je materiaal voor, ruil dan af naar een eindspel waarvan je weet dat het gewonnen is.
+229|Heb een vaste denkroutine|Elke zet: wat is er veranderd, wat dreigt hij, wat zijn mijn kandidaatzetten, blundercheck.
+230|Kandidaatzetten|Noem twee of drie kandidaatzetten voordat je gaat rekenen. Word niet verliefd op het eerste idee.
+231|Vertrouw op je voorbereiding|Speel in openingen die je kent gewoon je zetten. Bewaar tijd voor het middenspel.
+232|Leer van verliespartijen|Zoek na een nederlaag het moment waarop de partij kantelde. Eén les per partij is genoeg.
+233|Speel niet op de automatische piloot|Ook vanzelfsprekend terugslaan verdient een korte blik op een betere tussenzet.
+234|Omgaan met tijdnood|Houd de stelling in tijdnood eenvoudig en veilig. Vermijd verwikkelingen die je niet kunt doorrekenen.
+235|Remise is geen nederlaag|Is de stelling gelijk en eenvoudig, dan is remise prima. Te hard doordrukken verliest partijen.
+236|Rust tussen partijen|Baal je na een verliespartij, neem dan pauze. Gefrustreerd spelen kost meer partijen.
+237|Geef pas op als het hopeloos is|Op clubniveau missen tegenstanders vaak de winst. Speel door zolang er trucs in zitten.

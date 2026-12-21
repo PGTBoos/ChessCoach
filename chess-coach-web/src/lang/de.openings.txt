@@ -1,0 +1,331 @@
+#0 Sizilianische Verteidigung
+Schwarz kämpft von der Seite um d4, statt mit e5 zu antworten. Entscheide früh: Offener Sizilianer mit Nf3 und d4, oder ein Anti-Sizilianer (Alapin c3, geschlossen mit Nc3, Grand Prix mit f4).
+Im Offenen Sizilianer bekommst du Entwicklungsvorsprung und Raum; Schwarz bekommt die halboffene c-Linie und eine Bauernmehrheit im Zentrum.
+Nach ...cxd4 hat Schwarz zwei Zentrumsbauern (d und e) gegen einen. Auf lange Sicht ist diese Mehrheit der Trumpf von Schwarz.
+Nutze die halboffene c-Linie: Turm auf c8 und Druck auf c3/c2.
+Das Schlüsselfeld ist d5. Setzt Weiß dort umsonst eine Figur fest, steht Schwarz passiv.
+#1 Offener Sizilianer
+Entwickle schnell und halte den Springer auf d4 zentral. Typische Aufstellungen: Be3, f3, Qd2 und lange Rochade (Englischer/Jugoslawischer Stil), oder Be2 und kurze Rochade.
+Bei entgegengesetzten Rochaden wird es ein Bauernwettlauf: Spiele schnell g4-g5 oder h4-h5.
+Achte auf das Feld d5: Nd5 ist oft stark, wenn Schwarz nicht nehmen kann, ohne das Läuferpaar aufzugeben oder die e-Linie zu öffnen.
+Spiele ...a6, ...b5, um am Damenflügel vorzugehen, wohin der weiße König oft geht.
+Die c-Linie ist deine Autobahn: Rc8, ...Qc7 und oft das Qualitätsopfer ...Rxc3, um die weißen Bauern zu zerstören.
+Der Hebel ...d5 befreit deine Stellung; bereite ihn vor und spiele ihn, wenn e5 oder exd5 ihn nicht bestraft.
+Lass nach ...Nf6 den Bauern e4 nicht hängen; decke ihn zuerst mit Nc3.
+Schwarz: Spiele kein ...e5, wenn Weiß umsonst einen Springer nach d5 bekommt; dir bleiben ein Loch und ein schlechter Bauer auf d6.
+#2 Najdorf-Variante
+Hauptpläne: Englischer Angriff (Be3, f3, Qd2, g4, O-O-O), Bg5 mit f4 (scharf) oder ruhig Be2 mit O-O.
+Im Englischen Angriff vertreibt g4-g5 den Springer f6 aus dem Zentrum; danach kommt oft Nd5.
+Lass Schwarz nicht ...b5-b4 gegen deinen Springer c3 spielen, ohne eigenes Gegenspiel am Königsflügel.
+...a6 verhindert Nb5 und Bb5 und bereitet ...b5 vor. Setze mit ...e5 oder ...e6 fort.
+Nach ...e5 dreht sich alles um d5. Kontrolliere es mit ...Be6, ...Nbd7-b6 oder tausche den Springer, der dort landen will.
+Vorgehen am Damenflügel: ...b5, ...Bb7, ...Nbd7, ...Rc8. Dein Angriff läuft am Damenflügel, seiner am Königsflügel.
+Schwarz: Lass nach ...e5 keinen weißen Springer auf d5 stehen, wonach dir ...Nxd5 exd5 einen schlechten Läufer hinterlässt, außer du hast einen Plan.
+In den Varianten mit Bg5 ist der Damenausflug ...Qb6 oder ...Qxb2 (vergifteter Bauer) sehr scharf; kenne ihn oder vermeide ihn.
+#3 Drachenvariante
+Der Jugoslawische Angriff: Be3, f3, Qd2, Bc4 (oder zuerst O-O-O), lange Rochade, dann h4-h5, um die h-Linie zu öffnen.
+Tausche den Drachenläufer mit Bh6. Ohne ihn ist der schwarze König auf den schwarzen Feldern sehr schwach.
+Es ist ein Wettlauf: Öffne die h-Linie, bevor Schwarz die c-Linie öffnet.
+Der Läufer g7 auf der langen Diagonale ist deine beste Figur. Behalte ihn.
+Gegenangriff am Damenflügel: ...Rc8, ...Ne5-c4 gegen e3/d2, ...Qa5, ...b5.
+Das Qualitätsopfer ...Rxc3 bxc3 öffnet den weißen König und ist eine Standardwaffe im Drachen.
+Schwarz: Früh zu rochieren, wenn die h-Linie gleich aufgeht, ist die Hauptgefahr. Halte ...h5 bereit, um h4-h5 zu bremsen.
+Weiß: ...d5 in einem Zug zuzulassen befreit Schwarz oft; verhindere es (Bc4 hilft).
+#4 Klassischer Sizilianer
+Bg5 (Richter-Rauser) fesselt den Springer und plant Qd2 und O-O-O; oder Aufstellungen mit Be2/Bc4.
+Bxf6 kann die schwarzen Bauern am Königsflügel zerstören, wenn ...gxf6 erzwungen ist.
+Entwickle dich natürlich: ...e6, ...Be7, ...O-O. Der Springer c6 drückt auf d4.
+Der Tausch auf d4 (...Nxd4) nimmt Druck weg und bringt die weiße Dame ins Zentrum, kann aber auch Zeit kosten.
+Schwarz: ...e5 lässt jetzt d5 schwach und den Bauern d6 rückständig; spiele es nur mit klarem Plan.
+#5 Sizilianisch mit ...e6
+Nach d4 cxd4 Nxd4 spielt Schwarz oft ...a6 (Kan), ...Nc6 (Taimanow) oder ...Nf6 mit ...d6 (Scheveninger). Halte ein starkes Zentrum und entwickle dich.
+Typische Aufstellungen: Bd3, O-O, c4 (Maroczy-Aufbau), um ...b5 und ...d5 einzuschränken.
+Flexible Aufstellung: ...a6, ...Qc7, ...Nc6, ...Nf6, ...Be7 oder ...Bb4. Schlag im Zentrum mit ...d5 zu, wenn es geht.
+Die Igelstruktur (Bauern auf a6, b6, d6, e6) wirkt passiv, verbirgt aber die Hebel ...b5 und ...d5.
+Schwarz: Mit ...e6 und dem d-Bauern zu Hause kann d6 ein Loch werden. Achte auf Nb5-d6.
+#6 Alapin-Variante
+c3 bereitet d4 vor, um ein volles Bauernzentrum zu bilden, ohne ...cxd4 Nxd4 zuzulassen.
+Nach 2...d5 3.exd5 Qxd5 4.d4 entwickle Nf3, Be2/Bd3 und nutze die Strukturen mit isoliertem Bauern, die oft entstehen.
+Nach 2...Nf6 3.e5 Nd5 gewinne Zeit mit d4 und Nf3; mach nicht zu viele Bauernzüge.
+Greif e4 sofort an: 2...Nf6 oder 2...d5, damit Weiß nicht in Ruhe d4 mit großem Zentrum spielen kann.
+Bekommt Weiß einen isolierten Damenbauern, blockiere auf d5 und tausche Figuren.
+Weiß: Spiele nach 2...d5 3.exd5 Qxd5 kein Nc3; auf c3 steht schon ein Bauer. Entwickle Nf3 und Be3.
+#7 Geschlossener Sizilianer
+Typische Aufstellung: g3, Bg2, d3, Be3, Qd2, f4 und Nf3 oder Nge2. Plane einen Angriff am Königsflügel mit f4-f5.
+Öffne das Zentrum nicht; dein Angriff wirkt am besten bei geschlossenem Zentrum.
+Spiegle mit ...Nc6, ...g6, ...Bg7, ...d6. Geh am Damenflügel mit ...Rb8 und ...b5 vor.
+Der Läufer g7 drückt auf den Damenflügel; spiele ...Nd4, um einen Springer ins Zentrum zu stellen.
+#8 Grand-Prix-Angriff
+f4 bereitet einen Angriff am Königsflügel vor: Nf3, Bc4 oder Bb5, O-O, dann f5 oder Qe1-h4.
+Bb5 und Bxc6 beschädigt die schwarzen Bauern und bremst sein Spiel am Damenflügel.
+Der f-Bauer stützt e5 und öffnet die f-Linie für deinen Turm.
+Spiele ...g6 und ...Bg7, oder schlag im Zentrum mit ...e6 und ...d5 zu.
+...Nd4 stellt einen Springer ins Zentrum und blockiert das weiße Spiel.
+Rochiere nicht zu früh in den Angriff hinein; sieh erst, wie Weiß sich entwickelt.
+Schwarz: Material zu nehmen, während die weißen Figuren auf f7 zielen, ist riskant; beende erst die Entwicklung.
+#9 Smith-Morra-Gambit
+Weiß gibt einen Bauern für schnelle Entwicklung: Nxc3, Nf3, Bc4, O-O, Qe2, Rd1.
+Nutze die offenen c- und d-Linien; richte deine Figuren auf f7 und das Feld d6.
+Annehmen ist gut, aber sei vorsichtig: Entwickle dich solide, oft mit ...Nc6, ...e6, ...a6, ...Nge7 oder ...d6.
+Ablehnen mit 3...Nf6 oder 3...d5 führt zu Stellungen ähnlich der Alapin-Variante.
+Sibirische Falle (Trick von Schwarz): 1.e4 c5 2.d4 cxd4 3.c3 dxc3 4.Nxc3 Nc6 5.Nf3 e6 6.Bc4 Qc7 7.O-O Nf6 8.Qe2 Ng4 9.h3?? Nd4! und die Dame geht verloren wegen ...Qh2 matt.
+Schwarz: Ein frühes ...Nf6 kann in e5 laufen, und der Springer wird herumgescheucht.
+#10 Rossolimo-Variante
+Bb5 vermeidet den Offenen Sizilianer. Oft beschädigt Bxc6 die schwarzen Bauern, gefolgt von O-O, Re1, c3 und d4.
+Der Doppelbauer auf der c-Linie kann später ein Ziel sein; spiele auf ein stabiles Zentrum.
+...g6 und ...Bg7 ist solide; ...e6 mit ...Nge7 ist ein anderer Weg.
+Das Läuferpaar kann die beschädigten Bauern ausgleichen; öffne die Stellung.
+#11 McDonnell-Angriff
+Sofort f4 ohne Nc3. Ähnliche Pläne wie im Grand Prix, aber ...d5 ist eine starke Antwort.
+2...d5 schlägt sofort im Zentrum zu und nutzt, dass e4 geschwächt ist.
+#12 Damengambit
+c4 greift d5 an, um den schwarzen Zentrumsbauern wegzulocken und das Zentrum zu gewinnen. Es ist kein echtes Gambit: Der Bauer lässt sich meist zurückgewinnen.
+Entwicklung: Nc3, Nf3, Bg5 oder Bf4, e3. Türme nach c1 und d1.
+Hauptwege: d5 mit ...e6 halten (abgelehnt) oder mit ...c6 (Slawisch), oder mit ...dxc4 nehmen (angenommen).
+Die Problemfigur von Schwarz ist der weißfeldrige Läufer. Plane, wie er herauskommt.
+#13 Angenommenes Damengambit
+Gewinne den Bauern mit e3 und Bxc4 zurück, oder nimm das Zentrum mit e4.
+Entwickle dich nach e3 und Bxc4 schnell und spiele auf e4 oder auf einen isolierten d-Bauern mit aktiven Figuren.
+Nimm auf c4, aber versuche nicht, den Bauern zu behalten. Nutze die Zeit zur Entwicklung: ...Nf6, ...e6, ...c5, ...a6.
+Greif d4 mit ...c5 an, um dich zu befreien.
+Schwarz: Den Bauern mit ...b5 zu halten ist ein Fehler: 1.d4 d5 2.c4 dxc4 3.e3 b5? 4.a4 c6 5.axb5 cxb5 6.Qf3 gewinnt den Turm auf a8.
+Weiß: Sofort e4 kann ...e5 erlauben, und Schwarz bekommt gutes Spiel.
+#14 Abgelehntes Damengambit
+Typische Aufstellung: Nc3, Bg5 (Fesselung), e3, Nf3, Rc1, Bd3. Druck auf die c-Linie und d5.
+Bg5 fesselt den Springer f6 und verstärkt den Druck auf d5; Rc1 schielt nach c7.
+Ein häufiger Plan ist der Tausch auf d5 mit Minoritätsangriff (siehe Abtauschvariante).
+Solide und zuverlässig. Entwickle ...Nf6, ...Be7, ...O-O, ...Nbd7.
+Die befreienden Hebel sind ...c5 und ...e5. Ohne einen davon bleibt Schwarz passiv.
+Der Läufer c8 ist die Problemfigur: Bring ihn mit ...b6 und ...Bb7 heraus, oder nach ...dxc4 und ...e5.
+Elefantenfalle (Trick von Schwarz): 1.d4 d5 2.c4 e6 3.Nc3 Nf6 4.Bg5 Nbd7 5.cxd5 exd5 6.Nxd5?? Nxd5! 7.Bxd8 Bb4+ 8.Qd2 Bxd2+ 9.Kxd2 Kxd8 und Schwarz hat eine Figur mehr. Der Bauer d5 sieht nur ungedeckt aus.
+Weiß: Bg5 mit dem Damenspringer noch auf b1 kann Ideen mit ...Bb4+ erlauben; kenne deine Zugfolge.
+#15 Damengambit, Abtauschvariante
+Der klassische Plan: Minoritätsangriff. Rb1, b4, a4 und b5, um nach ...cxb5 oder bxc6 einen schwachen Bauern auf c6 zu schaffen.
+Typische Aufstellung: Bg5, e3, Bd3, Qc2, Nge2 oder Nf3, O-O.
+Oder f3 und e4 für einen Vorstoß im Zentrum, wenn du mit Nge2 kurz rochierst.
+Spiele am Königsflügel: Springer nach e4, Ideen mit ...f5, Türme auf die e-Linie.
+Dein weißfeldriger Läufer hat jetzt die Diagonale c8-h3; tausche ihn wenn möglich mit ...Bf5 gegen den guten Läufer von Weiß.
+Beantworte den Minoritätsangriff mit ...a6 oder ...b6, je nachdem, wo du die Schwäche haben willst.
+#16 Damengambit, Orthodoxe Variante
+Entwickle e3, Nf3, Rc1, Bd3. Druck auf c7 und d5.
+Spiele Bxf6 nicht zu früh; das Läuferpaar kann wichtig sein.
+Nimm Druck weg mit ...h6, ...Ne4 oder Laskers Idee, Figuren zu tauschen.
+Bereite ...c5 vor, oder ...dxc4 gefolgt von ...e5.
+#17 Slawische Verteidigung
+Typische Aufstellung: Nf3, Nc3, e3 oder a4 gegen ...dxc4 und ...b5.
+Gegen ...Bf5 ist Qb3 mit Angriff auf b7 eine Standardidee.
+Halte den weißfeldrigen Läufer frei: Entwickle ihn mit ...Bf5 oder ...Bg4 vor ...e6.
+...dxc4 gefolgt von ...b5 geht hier, weil ...c6 b5 stützt.
+Schwarz: Achte nach ...Bf5 auf b7, wenn die weiße Dame nach b3 geht.
+#18 Halbslawisch
+Sehr scharfe Varianten (Botwinnik, Moskau) oder ruhiger mit e3. Wisse, was du willst.
+Der Vorstoß e4 ist typisch, sobald Weiß entwickelt ist.
+Solide Struktur; ...dxc4 mit ...b5 und ...Bb7 (Meraner) gibt aktives Spiel am Damenflügel.
+Der Läufer c8 geht nach ...b5 nach b7.
+#19 Albins Gegengambit
+Nimm den Bauern mit dxe5 und entwickle Nf3, g3, Bg2, Nbd2. Gewinne den Bauern d4 später.
+Vermeide zu frühes e3: Der Bauer d4 kann mit Tricks auf e3 schlagen.
+Nach 3.dxe5 d4 engt der Bauer d4 Weiß ein. Entwickle ...Nc6, ...Bg4/...Be6, ...Qd7, ...O-O-O.
+Schwarz strebt nach schneller Entwicklung und Angriff.
+Lasker-Falle: 1.d4 d5 2.c4 e5 3.dxe5 d4 4.e3? Bb4+ 5.Bd2 dxe3! 6.Bxb4?? exf2+ 7.Ke2 fxg1=N+! gewinnt.
+Weiß: Lass den Bauern d4 nicht zum Monster werden; spiele Nf3, g3, Bg2 und Nbd2-b3, um ihn anzugreifen.
+#20 Tschigorin-Verteidigung
+cxd5 Qxd5 e3 und Nf3; oder Nf3 und Nc3. Gewinne wenn möglich Zeit gegen die schwarze Dame.
+Aktives Figurenspiel: ...Bg4, um zu fesseln und d4 unter Druck zu setzen, dazu der Hebel ...e5.
+Schwarz gibt das Zentrum für aktive Figuren auf.
+#21 Italienische Partie
+Bc4 zielt auf f7, den schwächsten Punkt im schwarzen Lager.
+Zwei Pläne: ruhiger Aufbau mit c3 und d3 (Giuoco Pianissimo) oder schnelles Zentrum mit c3 und d4.
+Hauptantworten: 3...Bc5 (Giuoco Piano), 3...Nf6 (Zweispringerspiel) oder 3...Be7 (Ungarisch, solide).
+Halte f7 gut gedeckt und rochiere früh.
+Blackburne-Falle: 1.e4 e5 2.Nf3 Nc6 3.Bc4 Nd4!? 4.Nxe5? Qg5! 5.Nxf7?? Qxg2 6.Rf1 Qxe4+ 7.Be2 Nf3#. Weiß sollte einfach rochieren oder c3 spielen.
+Schwarz: Nach frühem ...Bc5 und ...d6 kann f7 verloren gehen, wenn Ng5 kommt und du nicht aufpasst.
+#22 Giuoco Piano
+c3 bereitet d4 vor, um mit Tempo gegen den Läufer c5 ein starkes Zentrum zu bilden.
+Oder d3 mit ruhigem Aufbau: Nbd2-f1-g3, h3, Re1, a4.
+Beide Seiten zielen auf f7/f2. Entwickle ...Nf6, ...d6, ...O-O.
+Spielt Weiß c3 und d4, sei bereit, mit ...d5 zurückzuschlagen.
+#23 Giuoco Pianissimo
+Ruhiges Manövrieren: O-O, Re1, Nbd2-f1-g3, h3, a4 für Raum am Damenflügel, dann d4, wenn du bereit bist.
+Bb3 und Bc2 bringen den Läufer vor ...Na5 in Sicherheit.
+Achte auf die Fesselung ...Bg4 gegen deinen Springer f3; h3 verhindert sie.
+Spiegle den Aufbau: ...d6, ...O-O, ...a6, ...Ba7, ...h6, ...Re8.
+...Na5, um den starken weißen Läufer auf c4/b3 zu tauschen.
+Spiele ...d5, wenn die weißen Figuren es nicht bestrafen können.
+#24 Italienisch, Hauptvariante mit c3 und d4
+Nach 5...exd4 6.cxd4 Bb4+ spiele 7.Bd2 für eine ruhige Partie oder 7.Nc3 (Møller) für scharfe Verwicklungen.
+Das Ziel ist das große Zentrum mit Bauern auf e4 und d4.
+Antworte dem Zentrum sofort: Nach 6.cxd4 Bb4+ 7.Bd2 Bxd2+ 8.Nbxd2 spiele 8...d5!, um das weiße Zentrum zu sprengen.
+Lass Weiß nicht umsonst e5 und d5 spielen; das engt dich stark ein.
+Schwarz: Bei passivem Spiel vertreibt e5 den Springer f6 und d5 den Springer c6; schlag zuerst mit ...d5 zu.
+#25 Evans-Gambit
+b4 gibt einen Bauern, um c3 und d4 mit Tempo gegen den Läufer zu spielen.
+Setze mit c3, d4, O-O, Qb3 gegen f7 und schneller Entwicklung fort.
+Nimm mit ...Bxb4 und geh nach c3 mit ...Ba5 zurück. Sei bereit, den Bauern zurückzugeben.
+...d6 und solide Entwicklung neutralisieren den Angriff.
+Schwarz: Weitere Bauern mit ...exd4 und ...dxc3 zu nehmen führt oft in einen vernichtenden Entwicklungsrückstand.
+#26 Zweispringerspiel im Nachzuge
+4.Ng5 greift f7 direkt an, 4.d4 öffnet das Zentrum, 4.d3 ist die ruhige Wahl.
+Nach 4.Ng5 d5 5.exd5 muss Schwarz zwischen ...Na5 (Hauptvariante) und ...Nxd5 (riskant) wählen.
+Greif e4 an, statt passiv zu verteidigen.
+Nach 4.Ng5 d5 5.exd5 Na5 gibt Schwarz einen Bauern für Entwicklung und Angriff auf den weißen Läufer.
+Schwarz: 5...Nxd5 erlaubt den Fegatello-Angriff (6.Nxf7) oder den stärkeren Lolli-Angriff (6.d4).
+#27 Zweispringerspiel, Hauptvariante mit 4.Ng5
+Geh nach 6.Bb5+ c6 7.dxc6 bxc6 mit dem Läufer zurück (Varianten mit Be2 oder Qf3). Du hast einen Bauern mehr, liegst aber in der Entwicklung zurück.
+Festige dich zuerst, dann nutze den Mehrbauern.
+Du hast einen Bauern weniger, bekommst aber schnelle Entwicklung und Angriff auf Springer und Läufer von Weiß.
+Spiele ...h6 und ...e4, um den Springer zu vertreiben und Raum zu gewinnen.
+#28 Fegatello-Angriff
+Nach 6...Kxf7 7.Qf3+ Ke6 8.Nc3 steht der schwarze König in der Mitte. Greif den gefesselten Springer d5 mit allem an: Nc3, O-O, Re1 und d4.
+Gib nur weiter Schach, wenn es neue Figuren ins Spiel bringt.
+Verteidigen ist möglich, aber in einer 10-Minuten-Partie sehr schwer. Vermeide es lieber: Spiele 5...Na5 statt 5...Nxd5.
+#29 Traxler-Gegenangriff
+Am sichersten ist 5.Bxf7+ Ke7 6.Bb3 (oder Bd5), danach löst du die Verwicklungen auf. 5.Nxf7 Bxf2+ ist wild.
+Kenne die Variante oder vermeide Ng5 mit 4.d3.
+Schwarz ignoriert f7 und greift f2 an. Sehr scharf; spiele es nur, wenn du die Varianten kennst.
+#30 Ungarische Verteidigung
+Nimm das Zentrum mit d4. Schwarz steht solide, aber passiv.
+Solide Aufstellung mit ...d6, ...Nf6, ...O-O. Vermeidet scharfe Varianten, gibt Weiß aber Raum.
+#31 Angenommenes Königsgambit
+Spiele Nf3, um ...Qh4+ zu verhindern, dann d4 und Bxf4, um den Bauern mit großem Zentrum zurückzugewinnen.
+Nach der Rochade öffnet sich die f-Linie für deinen Turm; f7 ist das Ziel.
+Rücke die Bauern nicht vor, bevor deine Figuren draußen sind.
+...g5 hält den Bauern, schwächt aber deinen Königsflügel; ...d5 oder ...Nf6 mit ...d5 gibt den Bauern für schnelle Entwicklung zurück.
+Greif e4 und das Zentrum an, statt dich an f4 zu klammern.
+Weiß: Bc4 vor d4 lässt Schwarz den Bauern mit ...g5 halten; ist ...Nc6 schon gespielt, ist zuerst 4.d4 sauberer.
+#32 Königsgambit mit ...Nc6
+Setze mit Nf3 fort; nach ...exf4 spiele d4 und Bxf4. Das Zentrum ist der Sinn von f4.
+Vermeide frühes fxe5 Nxe5, das Schwarz umsonst einen zentralen Springer gibt.
+...exf4 geht in das angenommene Gambit über; ...d6 oder ...Bc5 hält es abgelehnt.
+#33 Falkbeer-Gegengambit
+exd5 ist die Hauptantwort; spiele nach ...e4 d3, um den vorgerückten Bauern aufzulösen.
+Schlag sofort im Zentrum zu; der Bauer e4 engt Weiß ein, wenn er gestützt ist.
+#34 Abgelehntes Königsgambit, klassisch
+Nimm noch nicht auf e5: fxe5?? Qh4+ gewinnt. Spiele zuerst Nf3.
+Bereite c3 und d4 vor, um den Läufer c5 abzustumpfen.
+Der Läufer c5 erschwert Weiß die kurze Rochade. Lass ihn dort.
+Weiß: 3.fxe5?? Qh4+ 4.g3 Qxe4+ gewinnt den Turm auf h1.
+#35 Wiener Partie
+Nc3 hält f4 in Reserve (Wiener Gambit) oder spielt Bc4 gegen f7.
+Gegen ...Nf6 schlägt f4 im Zentrum zu.
+...Nf6 und ...d5 ist die aktive Antwort; ...Bc5 und ...Nc6 ist solide.
+#36 Spanische Partie
+Bb5 greift den Verteidiger von e5 an. Der Plan ist ein ruhiger Aufbau: O-O, Re1, c3, d4.
+Halte den weißfeldrigen Läufer (zurück nach a4, b3, c2) auf den Königsflügel gerichtet.
+Der Springerweg Nbd2-f1-g3 ist typisch.
+Hauptantworten: 3...a6 (Morphy), 3...Nf6 (Berliner).
+Schwarz gewinnt oft Raum mit ...a6, ...b5 und spielt ...d6, ...Be7, ...O-O.
+Weiß: Bxc6 und Nxe5 gewinnt noch keinen Bauern, solange ...Qd4 oder ...Qg5 eine Gabel gibt.
+#37 Spanisch, Morphy-Verteidigung
+Ba4 hält den Druck; Bxc6 (Abtauschvariante) gibt Schwarz einen Doppelbauern.
+Hauptvariante: Ba4 Nf6 O-O Be7 Re1 b5 Bb3 d6 c3 O-O h3, dann d4.
+...b5 treibt den Läufer zurück; ...Na5 tauscht ihn später.
+Spiele ...d6, ...Be7, ...O-O und einen Plan am Damenflügel mit ...c5.
+Arche-Noah-Falle (Trick von Schwarz): Steht der weiße Läufer nach ...a6, ...b5 auf b3, kann ...c5-c4 ihn fangen.
+#38 Spanisch, Abtauschvariante
+Du hast den Läufer gegeben, um die schwarzen Bauern zu beschädigen. Strebe das Endspiel an: Deine Mehrheit am Königsflügel ist gesund, die schwarze am Damenflügel ist gelähmt.
+Du bekommst das Läuferpaar. Halte die Figuren aktiv und vermeide einfache Endspiele.
+#39 Spanisch, Berliner Verteidigung
+O-O und Re1 oder d3 sind die Hauptwege; Varianten mit Nxe5 führen ins Berliner Endspiel.
+Solide und schwer zu knacken. Im Berliner Endspiel hat Schwarz das Läuferpaar und muss den König gut einsetzen.
+#40 Schottische Partie
+Öffne sofort das Zentrum. Entwickle dich nach ...exd4 Nxd4 schnell und nutze den Raum.
+Gegen ...Nf6 kann e5 den Springer vertreiben.
+Schlag mit ...Nf6 oder ...Bc5 zurück. Nach Nxc6 bxc6 werden deine Zentrumsbauern mit ...d5 beweglich.
+#41 Russische Verteidigung
+Geh nach Nxe5 d6 mit Nf3 zurück und nimm erst danach auf e4.
+Symmetrisch und solide. Mach die weißen Züge nicht blind nach.
+Schwarz: 3.Nxe5 Nxe4? 4.Qe2! Nf6?? 5.Nc6+ gewinnt die Dame mit Abzugsschach. Spiele zuerst 3...d6.
+#42 Philidor-Verteidigung
+d4 nimmt das Zentrum; Schwarz steht etwas passiv. Entwickle dich natürlich und nutze den Raum.
+Solide, aber beengt. Halte e5 mit ...Nd7, ...Ngf6, ...Be7.
+Legal-Matt: 1.e4 e5 2.Nf3 d6 3.Bc4 Bg4 4.Nc3 g6? 5.Nxe5! Bxd1?? 6.Bxf7+ Ke7 7.Nd5# - eine Fesselung ist nicht immer eine Fesselung.
+#43 Caro-Kann-Verteidigung
+Wähle nach d4 d5 zwischen Vorstoß (e5), Abtausch (exd5) und klassisch (Nc3).
+Der weißfeldrige Läufer von Schwarz kommt vor ...e6 heraus, also rechne nicht damit, dass er passiv bleibt.
+Als Nächstes ...d5. Solide Struktur; entwickle den weißfeldrigen Läufer nach f5 oder g4 vor ...e6.
+Die Hebel sind ...c5 und ...e5.
+#44 Caro-Kann mit 2.f4
+Nach 2...d5 3.e5 bekommst du eine Struktur wie in der Vorstoßvariante, mit f4 als Stütze für e5; plane Nf3, d4 und Raum am Königsflügel.
+3.exd5 cxd5 gibt Schwarz leichtes Spiel; e4 mit 3.d3 oder 3.Nc3 zu halten ist ehrgeiziger.
+2...d5 greift e4 sofort an. Entwickle nach 3.e5 ...Bf5, ...e6 und schlag mit ...c5 zu.
+Der Bauer f4 schwächt die schwarzen Felder am weißen Königsflügel und die Diagonale e1-h4.
+#45 Caro-Kann, Vorstoßvariante
+Raum am Königsflügel; Pläne mit Nf3, Be2, O-O, c3 oder dem scharfen h4.
+Halte den Bauern e5 gestützt.
+Zuerst ...Bf5, dann ...e6, ...c5, um die Kette bei d4 anzugreifen.
+...Nd7, ...Ne7 und ...c5 ist die Standardaufstellung.
+#46 Caro-Kann, Abtauschvariante
+Symmetrisch. Bd3, c3, Bf4 und Druck auf b7/h7 ist typisch (Panow mit c4 ist schärfer).
+Entwickle ...Nc6, ...Nf6, ...Bg4 und nutze die halboffene c-Linie.
+#47 Caro-Kann, klassische Variante
+Ng3 gewinnt Zeit gegen den Läufer; h4-h5 gewinnt Raum und drängt den Läufer nach h7.
+Solide: ...e6, ...Nd7, ...Ngf6, ...Be7, oft mit langer Rochade.
+#48 Französische Verteidigung
+Nach d4 d5: Vorstoß (e5), Abtausch (exd5), Tarrasch (Nd2) oder Nc3.
+Der weißfeldrige Läufer von Schwarz ist oft eingesperrt; lass es dabei.
+Als Nächstes ...d5. Schwarz greift das Zentrum mit ...c5 und ...f6 an.
+Der Läufer c8 ist die Problemfigur: Plane ...b6 und ...Ba6, oder ...Bd7-b5.
+#49 Französisch, Vorstoßvariante
+Halte d4 mit c3 und Nf3; am Königsflügel hast du Raum für einen Angriff.
+Lass d4 nicht unter dem Druck von ...c5, ...Nc6, ...Qb6 fallen.
+Greif die Basis der Kette an: ...c5, ...Nc6, ...Qb6 und später ...f6.
+Weiß: Nimm nach ...Qb6 und ...cxd4 nicht mit cxd4 zurück, wenn ...Bb4+ Material gewinnt; kenne deine Zugfolge.
+#50 Französisch, Abtauschvariante
+Symmetrisch und offen. Entwickle dich und spiele auf kleine Vorteile; c4 macht es schärfer.
+Der Läufer c8 ist jetzt frei. Leichter Ausgleich mit natürlicher Entwicklung.
+#51 Französisch, Winawer
+e5 und dann a3 erzwingt ...Bxc3; du bekommst das Läuferpaar und die schwarzen Felder; Qg4 greift g7 an.
+Gib Weiß mit ...Bxc3 einen Doppelbauern und greif am Damenflügel mit ...c5, ...Qa5, ...Nc6 an.
+#52 Französisch, Tarrasch
+Nd2 vermeidet die Winawer-Fesselung; die Stütze c3 hält d4 fest.
+...c5 oder ...Nf6 sind die Hauptvarianten; oft entsteht ein isolierter d-Bauer.
+#53 Skandinavische Verteidigung
+exd5 und nach ...Qxd5 mit Nc3 Zeit gegen die Dame gewinnen.
+Entwickle dich schnell: Nf3, d4, Bc4 oder Be2, O-O.
+Geh nach ...Qxd5 Nc3 nach a5 oder d6 zurück. Entwickle ...c6, ...Nf6, ...Bf5 oder ...Bg4.
+#54 Pirc-Verteidigung
+Großes Zentrum; aggressiv mit f4 (Österreichischer Angriff) oder Be3, Qd2, f3 und h4.
+Lass Weiß das Zentrum aufbauen und greif es dann mit ...c5 oder ...e5 an. Der Läufer g7 macht die Arbeit.
+#55 Aljechin-Verteidigung
+e5 jagt den Springer; gewinne Raum, aber überzieh nicht.
+Locke die Bauern nach vorn und greif sie dann mit ...d6 und Figuren an.
+#56 Damenbauer, 1...e6
+c4 führt zum abgelehnten Damengambit oder zu Nimzo-Stellungen; e4 geht in Französisch über.
+Flexibel: als Nächstes ...d5 oder ...Nf6.
+Gegen ein ruhiges e3 ist ...c5 gut, aber lass den Bauern auf c5: Frühes ...c4 schenkt ihn dem Läufer f1.
+Schwarz: ...c5 und ...c4 gegen e3 verliert den Bauern c4 durch Bxc4.
+#57 Londoner System
+Aufstellung: Bf4, e3, Nf3, c3, Bd3, Nbd2, O-O. Ne5 und ein Vorgehen am Königsflügel sind typische Pläne.
+Achte auf ...Qb6 mit Angriff auf b2.
+...c5 und ...Qb6 zielt auf b2; ...Bf5 oder ...Bd6, um den starken Läufer f4 zu tauschen.
+Weiß: Wer nach ...Qb6 b2 ignoriert, verliert einen Bauern; Qb3 oder Qc1 deckt ihn.
+#58 Colle-System
+Aufstellung: Bd3, O-O, Nbd2, c3, dann der Hebel e4. Ideen mit Bxh7+ tauchen auf, wenn Schwarz kurz rochiert.
+Entwickle dich frei; ...c5 und ...Nc6 drücken auf d4. Achte auf e4 und das klassische Läuferopfer.
+#59 Königsindische Verteidigung
+Großes Zentrum. In der klassischen Variante (Nf3, Be2, O-O) ist der Vorstoß c5 am Damenflügel der weiße Plan.
+Schlag mit ...e5 oder ...c5 zu; ist das Zentrum geschlossen, greif am Königsflügel mit ...f5 an.
+#60 Nimzowitsch-Indische Verteidigung
+Vermeide einen billigen Doppelbauern; Qc2 oder e3 sind die Hauptzüge.
+Nimmt Schwarz auf c3, nutze das Läuferpaar.
+Fessle und spiele oft ...Bxc3, um Weiß einen Doppelbauern zu geben; kämpfe dann um e4 und die Schwäche c4.
+#61 Damenindische Verteidigung
+g3 und Bg2 kämpfen um die lange Diagonale; oder a3, um ...Bb4 zu verhindern.
+...Bb7 kontrolliert e4; eine solide, flexible Aufstellung.
+#62 Grünfeld-Verteidigung
+Nimm das Zentrum mit cxd5 Nxd5 e4; stütze d4 gegen den Läufer g7.
+Lass Weiß das Zentrum aufbauen und greif es dann mit ...c5, ...Nc6 und dem Läufer g7 an.
+#63 Benoni-Verteidigung
+Raumvorteil. Pläne mit e4 und dem Vorstoß e5 im Zentrum.
+Mehrheit am Damenflügel und der Läufer g7; spiele ...b5 und ...a6.
+#64 Holländische Verteidigung
+g3 und Bg2 gegen den Bauern f5; oder das scharfe Staunton-Gambit mit e4.
+Kontrolliere e4; Pläne mit ...Nf6, ...e6, ...d6/d5 (Stonewall) und Spiel am Königsflügel.
+#65 Englund-Gambit
+Nimm an: dxe5. Entwickle Nf3 und Bf4, aber achte nach ...Qe7 und ...Qb4+ auf b2.
+Zweifelhaftes Gambit; strebe ...Nc6 und ...Qe7 an, um e5 zurückzugewinnen.
+Englund-Falle: 1.d4 e5 2.dxe5 Nc6 3.Nf3 Qe7 4.Bf4? Qb4+ 5.Bd2 Qxb2 6.Bc3 Bb4! 7.Qd2 Bxc3 8.Qxc3 Qc1#.
+#66 Englische Eröffnung
+Kontrolle von d5 vom Flügel aus; oft g3, Bg2, Nc3 und nach ...e5 ein umgekehrter Sizilianer.
+...e5 (umgekehrter Sizilianer), ...c5 (symmetrisch) oder ...Nf6 mit Übergang in Aufstellungen gegen 1.d4.

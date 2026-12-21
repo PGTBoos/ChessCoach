@@ -1,0 +1,238 @@
+0|Svak bakrad|Kongen din sto på bakraden uten fluktfelt. Gi kongen luft (h6/h3) eller behold et tårn på bakraden før du flytter bønder frem eller tar materiell.
+1|Bytt dronninger når du leder|Du sto klart til gevinst og kunne bytte dronninger. Når du leder, teller overtaket ditt mer for hvert bytte, og motspillet hans forsvinner. Ta byttet.
+2|Løse brikker går tapt|Etter trekket ditt sto en av brikkene dine udekket (eller angrepet av noe billigere), og han kunne bare ta den. Spør før hvert trekk: hva blir stående udekket?
+3|Gaffel tillatt|Svaret hans angrep to av brikkene dine samtidig. Sjekk hvilke felt springerne og dronningen hans kan nå, særlig ved siden av kongen og dronningen din.
+4|Binding tillatt|Svaret hans bandt en av brikkene dine til kongen. Pass på brikker som står på samme linje som kongen din.
+5|Se på sjakkene hans først|Det sterkeste svaret hans begynte med en sjakk. Se på alle sjakkene og slagene hans før hvert trekk.
+6|Kongen i skuddlinjen|Kongen din gikk til et felt der han kunne gi sjakk med tempo. Hold kongen unna åpne linjer så lenge dronningene er på brettet.
+7|Bonde til et felt den ikke holder|Bonden din gikk til et felt han angriper flere ganger enn du dekker det. Tell angripere og forsvarere før du går frem.
+8|Tvungen matt oversett|Det fantes en tvungen matt. Når kongen hans står åpent, se på hver eneste sjakk, også de som ofrer.
+9|Gratis materiell oversett|Han lot noe stå løst, og du kunne tatt det. Gå gjennom brikkene hans i hvert trekk: er noe udekket, eller verdt mer enn det som angriper?
+10|Gaffel oversett|Du hadde et trekk som angrep to av brikkene hans samtidig. Let etter felt der én brikke treffer konge, dronning eller tårn på en gang.
+11|Svar på trusselen hans|En av brikkene dine var allerede angrepet, og trekket ditt gjorde ikke noe med det. Sjekk hva det siste trekket hans angriper før du følger din egen plan.
+12|Spidd tillatt|Svaret hans stilte to av brikkene dine på linje: den verdifulle foran måtte flytte, og den bak gikk tapt. Hold konge, dronning og tårn unna linjer de deler med andre brikker.
+13|Avdekkerangrep tillatt|Svaret hans flyttet en brikke og åpnet angrepet fra en annen. Følg med på tårn, løpere og dronning som står bak hans egne brikker.
+14|Fullfør utviklingen|Et bedre trekk hentet enda en brikke ut. Få alle de lette offiserene ut i åpningen før du starter noe.
+15|Se etter matttrusler|Etter trekket ditt kunne han sette deg matt, eller true matt i ett. Spør før hvert trekk: hvis jeg ikke gjør noe, kan han sette matt? En dronning nær kongen din er det første varselet.
+16|Løperoffer på h7 tillatt|Løperen hans kunne ofre seg på h7 (h2), fulgt av Ng5 og Qh5. Behold springeren på f6 (f3), eller ha ...h6 / ...g6 klar når løperen hans sikter mot den rokerte kongen din.
+17|Dronning på bondejakt|Dronningen din gikk langt fra kongen for å ta en bonde, og brikkene hans brukte tiden til å angripe. Sjekk først hva han kan gjøre mens dronningen er borte.
+18|Vinnende slag oversett|Du sto bedre, og et slag eller en sjakk ville økt overtaket. Når du leder, se på de tvingende trekkene først: der ligger gevinsten som regel.
+19|Slå tilbake med riktig brikke|Du slo tilbake med feil brikke. Sammenlign mulighetene først: hvilken brikke står best etterpå, og hva holder bønder og konge trygge?
+20|Sjakker som ikke gir noe|Sjakken din oppnådde ingenting: kongen hans gikk unna, og brikken din sto dårligere. Gi bare sjakk når det vinner noe, tvinger matt eller henter en ny brikke til angrepet.
+21|Se på stillingen før du bytter|Trekket ditt tilbød et bytte, og etterpå sto du dårligere (ofte et tapt sluttspill). Se først på stillingen som blir igjen: hvem har den mest aktive kongen, og hvem har de svakeste bøndene?
+22|Brikkene hans samler seg ved kongen din|Brikkene hans siktet mot feltene rundt kongen din. Hent en forsvarer, bytt av en angriper eller svar med en mottrussel før du fortsetter planen din.
+23|Unngå patt|Du sto til gevinst, men trekket ditt tillot patt. Når kongen hans har få felt, sjekk at han fortsatt har et trekk etter ditt.
+24|Kjemp om sentrum|Start med en sentrumsbonde (e4/d4 eller e5/d5) eller et trekk som kontrollerer sentrum. Den som har sentrum, har mer plass til brikkene.
+25|Springere før løpere|Springere har færre gode felt enn løpere, så sett dem ut først (f3/c3, f6/c6). Vent med løperne til du ser hvor de hører hjemme.
+26|Roker tidlig|Roker i løpet av de første 8 til 10 trekkene når sentrum kan åpne seg. En konge i midten er den vanligste grunnen til at partier tapes i åpningen.
+27|Ikke flytt samme brikke to ganger|I åpningen teller hvert tempo. Flytter du samme brikke to ganger uten god grunn, får han utvikle en brikke gratis.
+28|Ikke hent dronningen tidlig|En tidlig dronning blir jaget av lette offiserer, og hver gang får han et gratis utviklingstrekk.
+29|Utvikle med en trussel|Når et utviklingstrekk også angriper noe, må han svare, og du vinner tid.
+30|Knytt tårnene sammen|Åpningen er ferdig når tårnene ser hverandre: lette offiserer ute, kongen rokert, dronningen borte fra bakraden.
+31|Ikke ta bønder når du er uutviklet|Å ta en bonde koster tempo. Ligger du etter i utvikling, koster bonden ofte mer enn den er verdt.
+32|Få bondetrekk|Gjør bare de bondetrekkene som slipper brikkene ut og kjemper om sentrum. Hvert ekstra bondetrekk er et tapt utviklingstrekk.
+33|Ikke blokker sentrumsbøndene dine|En løper på d3 foran bonden på d2, eller på d6 foran d7, gjør at den bonden aldri kan støtte sentrum.
+34|La f-bonden stå i starten|Et tidlig trekk med f-bonden åpner diagonalen mot kongen din (e1-h4 eller e8-h5) og svekker f7/f2. Gjør det bare når det er en del av planen, som i kongegambit.
+35|Pass på f7 og f2|I åpningen er f7 (f2) bare dekket av kongen. Mange tidlige angrep, som Bc4 med Ng5 eller Qh5, sikter mot det feltet.
+36|Svar på fremrykkende sentrumsbønder|Når bonden hans angriper en av brikkene dine, bestem deg raskt: trekk unna, dekk eller gå til motangrep. Ikke overse det.
+37|Utvikle mot sentrum|En springer på kanten står dårlig. En springer på f3 kontrollerer dobbelt så mange felt som en på h3.
+38|Ikke bytt en utviklet brikke mot en uutviklet|Bytter du den aktive brikken din mot en han ikke har flyttet ennå, gir du ham tempoet tilbake.
+39|Hans trussel først, så din plan|Sjekk hva det siste trekket hans truer før du gjør åpningstrekket ditt. Mange åpninger tapes fordi man følger sin egen plan og overser hans.
+40|En gambit handler om utvikling|Tar du imot en gambit, gi bonden tilbake når det trengs for å fullføre utviklingen. Spiller du gambit selv, fortsett å angripe; bonden er bare verdt det så lenge du har initiativet.
+41|Kjenn ideene, ikke bare trekkene|Husk hvorfor hvert åpningstrekk spilles. Avviker han, forteller ideen deg hva du skal gjøre; trekket du har pugget gjør det ikke.
+42|Se når åpningen er over|Når utviklingen er ferdig, slutt med åpningstrekk. Lag en plan ut fra bondestrukturen.
+43|Roker til den trygge siden|Roker til den siden der bøndene dine ikke har flyttet seg, og der brikkene hans ikke sikter.
+44|Sjakker, slag, trusler|Gå gjennom denne rekkefølgen i hvert trekk: alle sjakkene dine, alle slagene, alle truslene. Gjør så det samme for ham.
+45|Springergaffel|En springer angriper felt med motsatt farge av det den står på. Let etter felt der den treffer konge og dronning, eller to tårn, samtidig.
+46|Bondegaffel|Et bondetrekk som angriper to brikker, vinner materiell, for bonden er den billigste angriperen. Se etter brikker som står ved siden av hverandre på skrå foran en bonde.
+47|Dronninggaffel|Dronningen kan angripe i åtte retninger. En dronningsjakk som også treffer en løs brikke, er en av de vanligste måtene å vinne materiell på.
+48|Absolutt binding|En brikke som er bundet til kongen, kan ikke flytte i det hele tatt. Angrip den med flere brikker, eller med en bonde.
+49|Relativ binding|En brikke som er bundet til dronningen, kan flytte, men det koster. Regn ut om det er verdt det.
+50|Spidd|Angrip en verdifull brikke som har en mindre verdifull bak seg på samme linje. Når den fremste flytter, tar du den bak.
+51|Avdekkerangrep|En brikke som flytter, kan åpne linjen for en annen. Brikken som flytter får et gratis trekk, så la den også true noe.
+52|Avdekkersjakk|Avdekkersjakk er det sterkeste avdekkerangrepet. Brikken som flytter kan gå hvor som helst og til og med ta en dekket brikke.
+53|Dobbeltsjakk|Ved dobbeltsjakk må kongen flytte. Å sette noe imellom eller slå går ikke, og derfor fører det overraskende ofte til matt.
+54|Fjern forsvareren|Er en brikke dekket bare én gang, slå eller jag forsvareren. Da står brikken i slag.
+55|Overbelastet brikke|En brikke som dekker to ting, kan bare gjøre én jobb. Angrip det ene, og det andre faller.
+56|Avledning|Tving en forsvarer bort fra jobben, ofte med et offer eller en sjakk, og slå til mot det den voktet.
+57|Lokkeoffer|Lokk en brikke (ofte kongen eller dronningen) til et dårlig felt med et offer, og treff den der med gaffel eller spidd.
+58|Avbrudd|Sett en brikke mellom to av brikkene hans, så de ikke lenger dekker hverandre.
+59|Mellomtrekk|Før du slår tilbake, sjekk om du har et mellomtrekk, som regel en sjakk eller en større trussel, som først forbedrer stillingen din.
+60|Desperado|En brikke som uansett går tapt, bør ta med seg så mye som mulig på veien ut.
+61|Fanget brikke|En brikke uten trygge felt vinner du ved å angripe den. Løpere på a7/h7 (a2/h2) og springere på kanten er klassiske ofre.
+62|Røntgen|Et tårn eller en dronning virker gjennom en annen brikke på samme linje. En forsvarer bak en motstanderbrikke teller også.
+63|Rydd plass|Flytt eller ofre din egen brikke for å frigjøre et felt eller en linje til en annen, sterkere brikke.
+64|Matt på bakraden|Har kongen hans ingen fluktfelt, og bare én brikke vokter bakraden, kan en sjakk med tårn eller dronning der være matt. Led bort vokteren først.
+65|Kvelermatt|En konge som er stengt inne av sine egne brikker, kan settes matt av én springer. Se etter mønsteret Qg8+ Rxg8 Nf7# med kongen på h8.
+66|Det klassiske løperofferet|Bxh7+ fulgt av Ng5+ og Qh5 virker når kongen hans har rokert kort, springeren hans er borte fra f6, og dronningen og springeren din raskt kan bli med.
+67|Offer på f7/f2|Bxf7+ eller Nxf7 tidlig i partiet drar kongen hans ut. Sjekk det alltid når bare kongen dekker f7.
+68|Batteri av dronning og løper|En dronning bak en løper på diagonalen mot h7 (eller h2) er en mattrussel. Sjekk alltid om h7 er dekket nok.
+69|Tårn på sjuende rad|Et tårn på sjuende rad angriper bønder og stenger kongen inne på åttende. To tårn der betyr ofte matt eller evig sjakk.
+70|Mattnett med få brikker|Det trengs ikke mange brikker til matt. Tell fluktfeltene til kongen hans og se hvilke av brikkene dine som kan dekke dem.
+71|Tell slagene|Før en rekke bytter på ett felt, tell angripere, forsvarere og verdien av hver brikke. Slå først med den billigste.
+72|Let etter en trussel til|Én trussel kan pareres. To trusler samtidig vinner som regel noe. Kombiner angrep.
+73|Tvingende trekk først|Når du regner, se på de tvingende trekkene først: de begrenser svarene hans, så du lettere ser varianten til slutten.
+74|Taktikk rundt forvandling|En fribonde på sjuende rad er et taktisk våpen. Led bort brikken som blokkerer forvandlingsfeltet, eller ofre for å rydde veien.
+75|Underforvandling|Hvis en dronning gir patt, eller du går glipp av en springergaffel med sjakk, tenk på springer eller tårn.
+76|Evig sjakk|Står du til tap, let etter en stilling der du kan gi sjakk i det uendelige. Står du til gevinst, sørg for at han ikke kan det.
+77|Pattriks|Står du til tap med få brikker, prøv å få kongen din uten trekk og tilby de siste brikkene dine.
+78|Angrip den ubeskyttede kongen|En konge uten bønder foran seg kan angripes med sjakker. Hent flere brikker først, så sjakkene fører til noe.
+79|Hent en brikke først, gi så sjakk|I en kongejakt lar én sjakk for tidlig kongen slippe unna. Få en brikke til med i angrepet først.
+80|Dronningoffer for matt|Når det blir matt, betyr materiell ingenting. Se etter dronningofre som fjerner den siste forsvareren av kongen hans.
+81|Mølle|Et tårn som gir avdekkersjakk gang på gang med en løper bak seg, kan plukke materiell trekk for trekk.
+82|Angrep på den lange diagonalen|En løper på den lange diagonalen (b2-g7 eller a1-h8) mot en rokert konge er farlig så snart g-bonden flytter eller springeren forlater f6/f3.
+83|Åpne h-linjen|Har kongen hans rokert kort og tårnet ditt kan nå h-linjen, kan et offer på h7 eller h4-h5 åpne en dødelig linje.
+84|Bondestorm ved motsatt rokade|Står kongene på hver sin side, storm raskt mot kongen hans med bøndene. Fart teller mer enn materiell.
+85|Løs brikke etter et bytte|Sjekk etter hvert bytte: gjorde slaget en av hans (eller dine) brikker udekket?
+86|Dekket én gang, angrepet to|Tell: angriper du en brikke to ganger og den er dekket én gang, kan du vinne den. Legg til angripere før du slår.
+87|Batteri på en linje|To tårn, eller dronning og tårn, på én linje forsterker hverandre. Rett batteriet mot en bundet eller svak brikke.
+88|Matt på g7/g2 med dronning og løper|En dronning støttet av en løper på den lange diagonalen setter matt på g7 når ingenting dekker feltet. Se etter det når fianchettoløperen hans er borte.
+89|Svake felt rundt kongen|Er løperen som beskytter feltene rundt kongen hans byttet av, angrip de feltene med dronning og springer.
+90|Regn til det blir rolig|Ikke slutt å regne midt i en rekke slag. Fortsett til stillingen er rolig, og vurder den så.
+91|Taktikk kommer av gode stillinger|Kombinasjoner oppstår når dine brikker er aktive og hans står løst. Finner du ingen taktikk, forbedre den dårligste brikken din.
+92|Se på nytt etter trekket hans|Spør etter hvert trekk hva som har endret seg: nye angrep, nye forsvarere, nye åpne linjer.
+93|Tabbesjekk før hvert trekk|Se på brettet fra hans side før du rører en brikke: hva kan han gjøre etter trekket mitt?
+94|Gi kongen luft|Når partiet er rolig, gir h3/h6 eller g3/g6 kongen din et fluktfelt og hindrer matt på bakraden.
+95|Ikke svekk kongebøndene uten grunn|Hvert bondetrekk foran kongen din lager hull. Gjør dem bare når du må.
+96|Behold en forsvarer ved kongen|En springer på f3/f6 er kongens beste venn. Tenk deg om to ganger før du bytter eller flytter den.
+97|Forsvar med tempo|Må du forsvare deg, let etter et trekk som også angriper.
+98|Bytt av angripere når du forsvarer deg|Blir du angrepet, bytt av de farligste angriperne hans, særlig dronningen.
+99|Motangrep i stedet for passivt forsvar|Noen ganger er det beste forsvaret en trussel et annet sted, større enn hans.
+100|Ingen panikk, finn den egentlige trusselen|Når han angriper, finn ut nøyaktig hva han truer med. Ofte holder ett presist trekk alt.
+101|Dekk svakheter før de blir angrepet|En svak bonde eller et svakt felt er lettere å beskytte på forhånd enn under press.
+102|Ingen brikker på linje med kongen|Står et tårn, en løper eller dronningen på linje med kongen din, ber du om bindinger og spidd.
+103|Pass på de lange diagonalene|Dronninger og løpere på lange diagonaler treffer brikker på den andre siden av brettet. Sjekk dem i hvert trekk.
+104|Hold brikkene dekket|Løse brikker er mål for gafler og dobbeltangrep. Velg felt der brikkene dine dekker hverandre.
+105|Pass på dronningen hans i din leir|En dronning nær kongen din gir matttrusler og gafler. Jag den eller bytt den av.
+106|Ikke åpne linjer mot din egen konge|Slår du dit brikkene hans sikter, kan du åpne linjer og diagonaler for angrepet hans.
+107|Vit når du skal gi materiell tilbake|Gir en bondegevinst deg et tungt angrep i mot, er det ofte best å gi bonden tilbake og stoppe angrepet.
+108|Let etter trusselen i det siste trekket hans|Spør etter hvert trekk: hvorfor spilte han det? Hva angriper han?
+109|Vær våken når du står til gevinst|Vunne stillinger tapes på slurv. Fortsett med tabbesjekken, særlig når det ser lett ut.
+110|Trygg konge først, angrep etterpå|Forsikre deg om at det ikke er din konge som er i fare før du går etter hans.
+111|Bruk kongen til forsvar bare i sluttspillet|Hold kongen gjemt i midtspillet. Hent den ut i sluttspillet: da er den en sterk brikke.
+112|Ikke bind deg selv|Setter du en brikke foran kongen på en linje tårnet, løperen eller dronningen hans kan nå, lager du bindingen selv.
+113|Forbedre den dårligste brikken|Ser du verken taktikk eller plan, finn den minst aktive brikken din og få den med i spillet.
+114|Lag planen ut fra bondestrukturen|Bøndene forteller deg hvor du skal spille: angrip der bøndene dine peker og der du har mest plass.
+115|Tårn hører hjemme på åpne linjer|Et tårn på en linje uten bønder behersker den og kan trenge inn på sjuende rad. Ta åpne linjer først.
+116|Halvåpne linjer for tårn|En linje der bare hans bonde står, er et mål. Sett et tårn der og angrip bonden.
+117|Doble tårnene på linjen|To tårn på en åpen linje vinner som regel kontrollen. Det fremste kan trenge inn.
+118|Springere trenger utposter|Sett en springer på et felt på hans halvdel som bøndene hans aldri kan angripe, helst støttet av en av dine bønder.
+119|Løpere trenger åpne diagonaler|Løpere liker åpne stillinger. Åpne stillingen når du har løperne, hold den lukket når han har dem.
+120|Fordelen med løperparet|To løpere sammen er sterke i åpne stillinger. Ikke bytt en av dem mot en springer uten grunn.
+121|God og dårlig løper|En løper som blokkeres av egne bønder på samme farge, er dårlig. Sett bøndene på den andre fargen, eller bytt av den dårlige løperen.
+122|Plassfordel|Mer plass betyr flere felt til brikkene. Har du mindre plass, bytt brikker for å få luft.
+123|Begrens brikkene hans|Ta felt fra brikkene hans med bøndene dine. En brikke med få trekk er nesten like ille som en brikke mindre.
+124|Profylakse|Spør hva han vil gjøre nå, og hindre det før du spiller din egen plan.
+125|Svake felt|Et felt ingen bonde kan dekke lenger, er en varig svakhet. Sett en brikke der.
+126|Spill på den siden der du er sterkest|Angrip der du har flest brikker og mest plass. Å åpne stillingen der han er sterkest, hjelper ham.
+127|I tvil: sentraliser|En brikke i sentrum når begge fløyer. Å sentralisere er sjelden feil.
+128|Bytt når du står trangt|Står brikkene i veien for hverandre, bytt noen av dem. Hvert bytte gir resten mer plass.
+129|Ikke bytt når han står trangt|Har han lite plass, behold brikkene på brettet. La ham slite med den dårlige stillingen.
+130|Bytt de gode brikkene hans, behold dine|Sammenlign de to brikkene før du bytter. Bytt hans mest aktive mot din minst aktive.
+131|Initiativ|Fortsett med trekk han må svare på. Så snart du stopper, tar han over.
+132|Tempo teller i åpne stillinger|I åpne stillinger avgjør utvikling og fart. I lukkede stillinger kan du manøvrere i ro.
+133|Åpne stillingen når du leder i utvikling|Et forsprang i utvikling varer ikke. Åpne linjer raskt før han tar deg igjen.
+134|Hold det lukket når du ligger etter|Ligger du etter i utvikling, ikke åpne stillingen før brikkene dine er ute.
+135|To svakheter|Én svakhet kan forsvares. Skap en til på den andre siden av brettet for å overbelaste forsvaret.
+136|Ikke forhast deg i en bedre stilling|Har han ikke motspill, forbedre deg i ro. Hastverk gir ham sjanser.
+137|Sentraliser dronningen med omtanke|Dronningen er sterkest i sentrum, men bare når de lette offiserene hans ikke kan jage den.
+138|Springer eller løper|Springere er gode i lukkede stillinger med låste bønder; løpere er gode i åpne stillinger med bønder på begge fløyer.
+139|Tårn hører hjemme bak fribønder|Tårn står best bak fribønder, både dine egne og hans.
+140|Kvalitetsoffer|Å gi et tårn for en lett offiser kan lønne seg når det ødelegger bøndene hans eller gir deg en dominerende brikke.
+141|Aktivitet foran materiell|En aktiv brikke kan være verdt mer enn en bonde. Ikke klamre deg til materiell når det koster deg all aktivitet.
+142|Ulikefargede løpere hjelper angriperen|Med ulikefargede løpere og andre brikker på brettet står angriperen sterkere: løperen hans kan ikke dekke feltene løperen din angriper.
+143|Minoritetsangrep|Med bønder på a2/b2 mot a7/b7/c7 (eller i avbyttevarianten av dronninggambit) flytter du b-bonden frem for å lage en svak bonde i strukturen hans.
+144|Bondebrudd|Planen din ender som regel i ett bondebrudd (som d4-d5, f4-f5, c4-c5). Forbered det med brikkene, og spill det så.
+145|Kjemp om et nøkkelfelt|Mange stillinger dreier seg om ett felt (som d5 i siciliansk). Tell hvem som kontrollerer det, og rett flere brikker mot det.
+146|Ikke løs opp spenningen for tidlig|Når bønder står mot hverandre, hjelper den som slår først ofte den andre med utviklingen. Behold spenningen til det lønner seg å slå.
+147|Hvert trekk har et formål|Si i én setning hva trekket gjør før du spiller det. Klarer du ikke det, let etter et bedre.
+148|Vurder først, planlegg så|Sammenlign materiell, kongesikkerhet, aktivitet og bondestruktur. Den største forskjellen forteller deg hva du skal gjøre.
+149|La brikkene samarbeide|Brikker som samarbeider, er sterkere enn summen av delene. Rett dem mot samme mål.
+150|Unngå passive brikker|En brikke som bare forsvarer, er en halv brikke. Let etter måter å forsvare aktivt på.
+151|Slå til der han nettopp svekket seg|Hvert bondetrekk han gjør, etterlater et hull. Se hvor brikkene dine kan bruke det.
+152|Erobre sjuende rad|Et tårn eller en dronning på sjuende rad binder brikkene hans. Gå etter det når linjer åpnes.
+153|Isolerte bønder er svake i sluttspillet|En isolert bonde kan bare dekkes av brikker. Bytt brikker når han har en.
+154|En isolert dronningbonde gir aktivitet|Har du en isolert d-bonde, behold brikkene på brettet og angrip; bonden gir deg åpne linjer og utposter på e5/c5.
+155|Blokker en isolert bonde|Sett en springer på feltet foran den isolerte bonden hans. Bønder kan ikke jage den, og bonden står stille.
+156|Dobbeltbønder|Dobbeltbønder dekker ikke hverandre og er vanskelige å bruke. Men de åpner også en linje for tårnet ditt.
+157|Tilbakestående bønder|En bonde som ikke trygt kan gå frem og ikke har støtte fra en nabo, er et mål. Angrip den og ta feltet foran.
+158|Fribønder må løpe|En fribonde blir sterkere jo lenger den kommer. Støtt den med brikker og flytt den frem.
+159|Blokker fribønder|Stopp fribonden hans med en brikke rett foran den, helst en springer.
+160|Forbundne fribønder|To fribønder ved siden av hverandre er svært sterke; de dekker hverandre, og én brikke stopper dem ikke.
+161|Dekket fribonde|En fribonde som er dekket av en annen bonde, er ofte nok til å vinne sluttspillet.
+162|Bondekjeder: angrip basen|I en bondekjede angriper du den bakerste bonden; den holder resten oppe.
+163|Hengende bønder|To bønder ved siden av hverandre på c og d uten naboer er sterke når de kan gå frem, og svake når de er blokkert.
+164|Bondeflertall|Gå frem der du har flest bønder for å skape en fribonde, særlig i sluttspillet.
+165|Ikke flytt bønder som dekker felt|En bonde som går frem, vokter ikke lenger feltene bak seg. Tenk på hullene du etterlater.
+166|Bondeøyer|Jo færre bondeøyer, jo bedre. Hver øy er en gruppe som må forsvares for seg.
+167|Låste bønder på løperens farge|Bønder som er låst på løperens farge, gjør den dårlig. Tilpass bondetrekkene til løperne dine.
+168|Spill der bøndene peker|Er sentrum lukket, viser bondekjeden hvor du skal angripe: hvit med bønder på d4/e5 angriper på kongefløyen.
+169|Bondeduo i sentrum|To bønder på e4 og d4 (eller e5/d5) kontrollerer viktige felt. Støtt dem før du flytter en av dem frem.
+170|For langt fremskutte bønder|Bønder langt fremme uten støtte blir mål. Ikke flytt frem bønder brikkene dine ikke kan følge.
+171|Skap en fribonde|I sluttspillet leter du etter et bondebytte eller bondeoffer som etterlater en fribonde.
+172|Fjern fribonde|En fribonde langt fra de andre lokker kongen hans bort, så kongen din kan spise bøndene hans på den andre siden.
+173|Springer på sjette rad|En støttet springer på sjette rad (d6/e6 for hvit) lammer stillingen hans.
+174|Springere trenger støtte|En springer langt fremme uten bondestøtte kan jages bort. Støtt den med en bonde.
+175|Løper på den lange diagonalen|En fianchettoløper på g2/b2 (g7/b7) presser på sentrum og det fjerne hjørnet.
+176|Løper bak bønder|En løper er aktiv når bøndene dine står på den andre fargen. Ellers er den en stor bonde.
+177|Tårnløft|Et tårn kan bli med i angrepet via tredje rad (Re1-e3-g3/h3). Bruk det når linjene er lukket.
+178|Først på den åpne linjen|Ta den åpne linjen før han kjemper om den. Det første tårnet vinner den som regel.
+179|Dronningen trenger selskap|Dronningen alene setter sjelden matt. Hent andre brikker først.
+180|Ikke angrip med bare dronningen|Et angrep med bare dronningen slås tilbake med tempo. Bruk den sammen med lette offiserer eller tårn.
+181|Kongen kjemper med i sluttspillet|Når dronningene er borte, sentraliser kongen. I sluttspillet er den verdt omtrent en lett offiser.
+182|Springer på kanten|En springer på a- eller h-linjen kontrollerer bare halvparten av de vanlige feltene. Få den tilbake mot sentrum.
+183|Å flytte om en springer tar tid|En springer trenger flere trekk over brettet. Planlegg veien i god tid.
+184|Løper mot springer i sluttspillet|Med bønder på begge fløyer er løperen bedre. Med bønder på én fløy er springeren ofte like god.
+185|To tårn mot dronning|To tårn som samarbeider, kan stå imot en dronning, særlig mot svake bønder.
+186|Tårn mot lett offiser|Et tårn er verdt omtrent to bønder mer enn en lett offiser. Ikke gi det bort uten kompensasjon.
+187|Dronning mot tårn og lett offiser|Tårn, lett offiser og en bonde er sammen omtrent like mye verdt som en dronning når de samarbeider godt.
+188|Tre lette offiserer mot dronning|Tre lette offiserer som samarbeider, er som regel sterkere enn en dronning.
+189|Aktiver tårnene tidlig|Tårn blir ofte med sist. Åpne linjer eller løft dem for å få dem i spill.
+190|Bytt dårlige brikker|Har du en brikke uten fremtid, bytt den mot en av hans gode.
+191|Behold dronningene når du angriper|Et angrep trenger dronningen. Angriper du, unngå dronningbytte.
+192|Ikke gi løper for springer når det forblir lukket|Sjekk om stillingen vil åpne seg før du bytter løper mot springer. Forblir den lukket, er springeren ofte bedre.
+193|Aktiver kongen|I sluttspillet henter du kongen mot sentrum og bøndene. Hvert tempo teller.
+194|Opposisjon|Står kongene mot hverandre i et bondesluttspill, vinner ofte den som ikke må trekke. Lær opposisjonen.
+195|Nøkkelfelt|Når kongen din i et bondesluttspill nøkkelfeltene foran bonden, blir bonden forvandlet.
+196|Kvadratregelen|Tegn et kvadrat fra bonden til forvandlingsraden. Kan kongen hans gå inn i det, tar den igjen bonden.
+197|Tårnsluttspill er ofte remis|Mange tårnsluttspill med en bonde mer er remis. Hold tårnet aktivt for å vinne; forsvar aktivt for å holde remis.
+198|Tårn bak fribonden|I tårnsluttspill setter du tårnet bak fribønder: bak dine for å skyve dem, bak hans for å stoppe dem.
+199|Lucena-stillingen|Bygg en bro for å få bonden i mål med tårn og bonde mot tårn: tårnet til fjerde rad for å skjerme kongen din mot sjakker.
+200|Philidor-stillingen|Med tårn mot tårn og bonde holder du tårnet på tredje rad til bonden går frem, og gir så sjakk bakfra.
+201|Steng kongen av|I tårnsluttspill bruker du tårnet til å stenge kongen hans av fra bøndene langs en rad eller linje.
+202|Feil løper|Løper og randbonde vinner ikke når løperen ikke kontrollerer forvandlingsfeltet og kongen hans når hjørnet.
+203|Dronning mot bonde på sjuende|Dronningen slår som regel en bonde på sjuende rad, unntatt med rand- og løperbønder, der pattriks kan holde remis.
+204|Grunnleggende matter|Kunne konge og dronning mot konge og konge og tårn mot konge utenat. Press kongen mot kanten med hjelp av din egen konge.
+205|Bytt brikker, ikke bønder, når du leder|Leder du i materiell, bytt brikker. Ligger du under, bytt bønder: færre bønder gir større remissjanser.
+206|Fribonde i sluttspillet|I sluttspillet kan en fribonde være verdt mer enn en brikke. Flytt den frem med støtte fra kongen.
+207|Ikke forhast deg i et vunnet sluttspill|Forbedre alle brikkene først, og gå så frem. Se opp for pattriks.
+208|Trekktvang|I sluttspillet kan det være dødelig å måtte trekke. Let etter stillinger der hvert trekk gjør det verre for ham.
+209|Triangulering|I bondesluttspill bruker du tre felt med kongen for å tape et tempo og gi ham trekket.
+210|Skulderdytt|Bruk kongen din til å dytte kongen hans unna bøndene eller nøkkelfeltene.
+211|Springersluttspill ligner bondesluttspill|Springere er trege; å telle tempi er avgjørende. En fjern fribonde er svært sterk.
+212|Ulikefargede løpere: ofte remis|Sluttspill med ulikefargede løpere og få bønder er som regel remis, selv med en eller to bønder mer.
+213|Likefargede løpere: lås bønder|Med likefargede løpere låser du bøndene hans på løperens farge og angriper dem så.
+214|To forbundne fribønder mot tårn|To forbundne fribønder på sjette rad vinner som regel mot et tårn.
+215|Tell tempi i et bondekappløp|Før et bondekappløp teller du trekkene til forvandling for begge sider, også sjakkene etterpå.
+216|Dronningsluttspill: sentraliser og gi sjakk|I dronningsluttspill teller en sentralisert dronning og en konge i ly mer enn bønder.
+217|Bønder på én fløy hjelper forsvareren|Står alle bøndene på én fløy, klarer den sterkeste siden ofte ikke å vinne. Behold bønder på begge fløyer når du leder.
+218|Tårn på sjuende i sluttspillet|Et tårn på sjuende rad stenger kongen av og angriper bønder fra siden.
+219|Aktiver først, gå så frem|Sørg for at konge og tårn er aktive før du flytter fribønder frem. En ensom bonde blir plukket opp.
+220|Kjenn igjen remissluttspill|Står du til tap, styr mot kjente remiser: feil løper, ulikefargede løpere, tårn mot tårn med alle bønder på én fløy.
+221|Matt med løper og springer|Løper og springer kan sette matt, men bare i et hjørne med løperens farge. Det krever øvelse.
+222|Forsvar tårnsluttspill aktivt|Et passivt tårn taper. Hold tårnet aktivt, selv om det koster en bonde.
+223|Bruk klokken fornuftig|I partier på 10 minutter bruker du tiden på kritiske øyeblikk og spiller raskt i åpningen og i enkle stillinger.
+224|Ikke spill fort når du står til gevinst|Vunne stillinger krever omhu. Ta noen sekunder ekstra for å sjekke sjakkene og slagene hans.
+225|Kom tilbake etter en feil|Trekk pusten etter en tabbe. Vurder den nye stillingen på nytt; ofte er den fortsatt spillbar.
+226|Spill stillingen, ikke ratingen|Motstanderens rating endrer ikke brettet. Spill det beste trekket du finner.
+227|Gjør det vanskelig når du står dårligere|Står du til tap, skap komplikasjoner. Også sterkere spillere bukker under for press.
+228|Forenkle når du leder|Leder du i materiell, bytt ned til et sluttspill du vet er vunnet.
+229|Ha en fast tenkerutine|I hvert trekk: hva har endret seg, hva truer han, hva er kandidattrekkene mine, tabbesjekk.
+230|Kandidattrekk|Nevn to eller tre kandidattrekk før du regner. Ikke forelsk deg i den første ideen.
+231|Stol på forberedelsene|Spill trekkene dine i åpninger du kan. Spar tid til midtspillet.
+232|Lær av tapene|Etter et tap leter du etter øyeblikket der partiet snudde. Én lærdom per parti er nok.
+233|Ikke spill på autopilot|Også opplagte tilbakeslag fortjener et kort blikk etter et bedre mellomtrekk.
+234|Tidsnød|Hold stillingen enkel og trygg i tidsnød. Unngå komplikasjoner du ikke rekker å regne ut.
+235|Remis er ikke et tap|Er stillingen jevn og enkel, er remis helt greit. Å presse for hardt taper partier.
+236|Pause mellom partiene|Er du irritert etter et tap, ta en pause. Å spille frustrert koster flere partier.
+237|Gi først opp når det er håpløst|På klubbnivå overser motstandere ofte gevinsten. Spill videre så lenge det finnes triks.

@@ -1,0 +1,238 @@
+0|Primera fila débil|Tu rey estaba en la primera fila sin casilla de escape. Dale aire al rey (h6/h3) o deja una torre en la primera fila antes de avanzar peones o tomar material.
+1|Cambia damas cuando vas ganando|Estabas claramente ganando y podías cambiar las damas. Con ventaja, tu material extra pesa más después de cada cambio y su contrajuego desaparece. Acepta el cambio.
+2|Las piezas sueltas se pierden|Después de tu jugada, una de tus piezas quedó sin defensa (o atacada por algo más barato) y podía tomarla sin más. Antes de cada jugada, pregunta: ¿qué dejo sin defensa?
+3|Horquilla permitida|Su respuesta atacó dos de tus piezas a la vez. Mira a qué casillas llegan sus caballos y su dama, sobre todo junto a tu rey y tu dama.
+4|Clavada permitida|Su respuesta clavó una de tus piezas contra el rey. Cuidado con las piezas que comparten línea con tu rey.
+5|Mira primero sus jaques|Su respuesta más fuerte empezaba con un jaque. Antes de cada jugada, mira primero todos sus jaques y capturas.
+6|Rey en la línea de fuego|Tu rey fue a una casilla donde podía darte jaque ganando tiempo. Aleja al rey de las líneas abiertas mientras haya damas.
+7|Peón a una casilla que no aguanta|Tu peón fue a una casilla que él ataca más veces de las que tú defiendes. Cuenta atacantes y defensores antes de avanzar.
+8|Mate forzado no visto|Había un mate forzado. Cuando su rey está abierto, mira cada jaque, también los que sacrifican.
+9|Material gratis no visto|Dejó algo suelto y podías tomarlo. Repasa sus piezas en cada jugada: ¿hay algo sin defensa, o que valga más que lo que lo ataca?
+10|Horquilla no vista|Tenías una jugada que atacaba dos de sus piezas a la vez. Busca casillas donde una pieza toque a la vez rey, dama o torre.
+11|Responde a su amenaza|Una de tus piezas ya estaba atacada y tu jugada no hizo nada al respecto. Antes de tu plan, mira qué ataca su última jugada.
+12|Ensartada permitida|Su respuesta alineó dos de tus piezas: la valiosa de delante tuvo que irse y la de detrás se perdió. Aleja rey, dama y torres de líneas que comparten con otras piezas tuyas.
+13|Ataque a la descubierta permitido|Su respuesta movió una pieza y descubrió el ataque de otra. Vigila las torres, los alfiles y la dama que están detrás de sus propias piezas.
+14|Termina el desarrollo|Una jugada mejor sacaba otra pieza. En la apertura, saca todas las piezas menores antes de empezar acciones.
+15|Vigila las amenazas de mate|Después de tu jugada podía darte mate, o amenazar mate en una. Antes de cada jugada, pregunta: si no hago nada, ¿puede darme mate? Una dama cerca de tu rey es el primer aviso.
+16|Sacrificio de alfil en h7 permitido|Su alfil podía sacrificarse en h7 (h2), seguido de Ng5 y Qh5. Mantén tu caballo en f6 (f3), o ten lista ...h6 / ...g6 cuando su alfil apunte a tu rey enrocado.
+17|Dama a la caza de peones|Tu dama se fue lejos de tu rey a por un peón y sus piezas usaron ese tiempo para atacar. Mira primero qué puede hacer mientras tu dama no está.
+18|Golpe ganador no visto|Estabas mejor, y una captura o un jaque aumentaba la ventaja. Cuando vas por delante, mira primero las jugadas forzadas: ahí suele estar la victoria.
+19|Recaptura con la pieza correcta|Recapturaste con la pieza equivocada. Compara antes las opciones: ¿qué pieza queda mejor después y cuál mantiene seguros tus peones y tu rey?
+20|Jaques que no dan nada|Tu jaque no consiguió nada: su rey se apartó y tu pieza quedó peor. Da jaque solo si gana algo, fuerza mate o suma otra pieza al ataque.
+21|Mira la posición antes de cambiar|Tu jugada ofreció un cambio y después quedaste peor (muchas veces un final perdido). Mira antes la posición que queda: ¿qué rey es más activo, qué peones son más débiles?
+22|Sus piezas se juntan cerca de tu rey|Sus piezas apuntaban a las casillas alrededor de tu rey. Trae un defensor, cambia uno de sus atacantes o responde con una contraamenaza antes de seguir con tu plan.
+23|Evita el ahogado|Ibas ganando, pero tu jugada permitió el ahogado. Cuando su rey tiene pocas casillas, comprueba que aún tiene una jugada después de la tuya.
+24|Lucha por el centro|Empieza con un peón central (e4/d4 o e5/d5) o una jugada que controle el centro. Quien domina el centro tiene más espacio para sus piezas.
+25|Caballos antes que alfiles|Los caballos tienen menos casillas buenas que los alfiles, así que colócalos primero (f3/c3, f6/c6). Espera con los alfiles hasta ver dónde deben ir.
+26|Enrócate pronto|Enrócate en las primeras 8 a 10 jugadas si el centro puede abrirse. Un rey en el centro es la causa más común de perder en la apertura.
+27|No muevas dos veces la misma pieza|En la apertura cada tiempo cuenta. Si mueves dos veces la misma pieza sin buena razón, él desarrolla una gratis.
+28|No saques la dama pronto|A una dama temprana la persiguen las piezas menores, y cada vez él gana una jugada de desarrollo.
+29|Desarrolla con amenaza|Cuando una jugada de desarrollo también ataca algo, él tiene que reaccionar y tú ganas tiempo.
+30|Conecta las torres|La apertura termina cuando tus torres se ven: piezas menores fuera, rey enrocado, dama fuera de la primera fila.
+31|No tomes peones sin desarrollo|Tomar un peón cuesta tiempo. Si vas atrasado en desarrollo, el peón suele costar más de lo que vale.
+32|Pocas jugadas de peón|Haz solo las jugadas de peón que liberan tus piezas y luchan por el centro. Cada jugada de peón de más es una de desarrollo perdida.
+33|No bloquees tus peones centrales|Un alfil en d3 delante del peón de d2, o en d6 delante de d7, impide que ese peón apoye nunca el centro.
+34|Deja quieto el peón f al principio|Mover pronto el peón f abre la diagonal hacia tu rey (e1-h4 o e8-h5) y debilita f7/f2. Hazlo solo si forma parte del plan, como en el Gambito de Rey.
+35|Vigila f7 y f2|En la apertura, f7 (f2) solo lo defiende el rey. Muchos ataques tempranos, como Bc4 con Ng5 o Qh5, apuntan a esa casilla.
+36|Reacciona a los peones centrales que avanzan|Cuando su peón ataca una de tus piezas, decide rápido: retirarla, defenderla o contraatacar. No lo ignores.
+37|Desarrolla hacia el centro|Un caballo en el borde está mal. Un caballo en f3 controla el doble de casillas que uno en h3.
+38|No cambies una pieza desarrollada por una sin desarrollar|Si cambias tu pieza activa por una que él aún no ha movido, le devuelves el tiempo.
+39|Primero su amenaza, luego tu plan|Antes de tu jugada de apertura, mira qué amenaza su última jugada. Muchas aperturas se pierden por seguir el propio plan y no ver el suyo.
+40|Un gambito vive del desarrollo|Si aceptas un gambito, devuelve el peón cuando haga falta para terminar el desarrollo. Si lo juegas tú, sigue atacando; el peón solo vale la pena mientras tengas la iniciativa.
+41|Conoce las ideas, no solo las jugadas|Recuerda por qué se hace cada jugada de apertura. Si él se desvía, la idea te dice qué hacer; la jugada memorizada no.
+42|Reconoce el final de la apertura|Cuando el desarrollo está completo, deja las jugadas de apertura. Haz un plan según la estructura de peones.
+43|Enrócate en el lado seguro|Enrócate donde tus peones no se han movido y sus piezas no apuntan.
+44|Jaques, capturas, amenazas|En cada jugada repasa este orden: todos tus jaques, todas tus capturas, todas tus amenazas. Luego haz lo mismo con las suyas.
+45|Horquilla de caballo|Un caballo ataca casillas del color contrario al de la casilla que ocupa. Busca casillas donde toque a la vez rey y dama, o dos torres.
+46|Horquilla de peón|Una jugada de peón que ataca dos piezas gana material, porque el peón es el atacante más barato. Busca piezas una junto a otra en diagonal delante de un peón.
+47|Doble ataque de dama|La dama ataca en ocho direcciones. Un jaque de dama que además toca una pieza suelta es una de las formas más comunes de ganar material.
+48|Clavada absoluta|Una pieza clavada contra el rey no puede moverse. Atácala con más piezas, o con un peón.
+49|Clavada relativa|Una pieza clavada contra la dama puede moverse, pero le cuesta algo. Calcula si vale la pena.
+50|Ensartada|Ataca una pieza valiosa que tiene detrás, en la misma línea, otra menos valiosa. Cuando la de delante se va, tomas la de detrás.
+51|Ataque a la descubierta|Una pieza que se mueve puede abrir la línea de otra. La que se mueve tiene una jugada gratis, así que haz que también amenace algo.
+52|Jaque a la descubierta|El jaque a la descubierta es el ataque descubierto más fuerte. La pieza que se mueve puede ir a cualquier sitio e incluso tomar una pieza defendida.
+53|Jaque doble|Con un jaque doble el rey tiene que moverse. No se puede tapar ni capturar, y por eso acaba en mate sorprendentemente a menudo.
+54|Elimina al defensor|Si una pieza está defendida una sola vez, captura o echa al defensor. Entonces la pieza queda colgando.
+55|Pieza sobrecargada|Una pieza que defiende dos cosas solo puede hacer un trabajo. Ataca una, y la otra cae.
+56|Desviación|Aleja a un defensor de su tarea, a menudo con un sacrificio o un jaque, y golpea lo que vigilaba.
+57|Atracción|Atrae una pieza (a menudo el rey o la dama) a una mala casilla con un sacrificio y golpéala allí con una horquilla o ensartada.
+58|Interferencia|Pon una pieza entre dos de las suyas para que dejen de defenderse.
+59|Jugada intermedia|Antes de recapturar, mira si tienes una jugada intermedia, normalmente un jaque o una amenaza mayor, que mejore antes tu posición.
+60|Desesperado|Una pieza que se va a perder de todos modos debe llevarse por delante todo lo que pueda.
+61|Pieza atrapada|Una pieza sin casillas seguras se gana atacándola. Los alfiles en a7/h7 (a2/h2) y los caballos en el borde son víctimas clásicas.
+62|Rayos X|Una torre o una dama actúa a través de otra pieza en la misma línea. Un defensor detrás de una pieza enemiga también cuenta.
+63|Despeje|Mueve o sacrifica tu propia pieza para dejar libre una casilla o una línea a otra más fuerte.
+64|Mate en la primera fila|Si su rey no tiene casillas de escape y solo una pieza vigila su primera fila, un jaque de torre o dama allí puede ser mate. Desvía primero a ese guardián.
+65|Mate ahogado|A un rey encerrado por sus propias piezas le puede dar mate un solo caballo. Busca el patrón Qg8+ Rxg8 Nf7# con el rey en h8.
+66|El sacrificio clásico de alfil|Bxh7+ seguido de Ng5+ y Qh5 funciona cuando su rey se enrocó corto, su caballo no está en f6 y tu dama y tu caballo pueden sumarse rápido.
+67|Sacrificio en f7/f2|Bxf7+ o Nxf7 pronto en la partida saca a su rey. Míralo siempre que solo el rey defienda f7.
+68|Batería de dama y alfil|Una dama detrás de un alfil en la diagonal hacia h7 (o h2) es una amenaza de mate. Mira siempre si h7 está bien defendido.
+69|Torre en la séptima fila|Una torre en la séptima ataca peones y encierra al rey en la octava. Dos torres allí suelen ser mate o jaque perpetuo.
+70|Red de mate con pocas piezas|Para dar mate no hacen falta muchas piezas. Cuenta las casillas de escape de su rey y mira cuáles de tus piezas las cubren.
+71|Cuenta las capturas|Antes de una serie de cambios en una casilla, cuenta atacantes, defensores y el valor de cada pieza. Captura primero con la más barata.
+72|Busca una segunda amenaza|Una amenaza se puede parar. Dos amenazas a la vez suelen ganar algo. Combina ataques.
+73|Primero las jugadas forzadas|Al calcular, mira primero las jugadas forzadas: limitan sus respuestas y así ves la línea hasta el final con más facilidad.
+74|Táctica de coronación|Un peón pasado en la séptima es un arma táctica. Desvía la pieza que bloquea la coronación, o sacrifica para despejar el camino.
+75|Coronación menor|Si la dama ahoga, o pierdes una horquilla de caballo con jaque, piensa en caballo o torre.
+76|Jaque perpetuo|Si vas perdiendo, busca una posición donde puedas dar jaque sin fin. Si vas ganando, asegúrate de que él no pueda.
+77|Truco del ahogado|Si vas perdiendo con pocas piezas, intenta dejar a tu rey sin jugadas y ofrece tus últimas piezas.
+78|Ataca al rey expuesto|A un rey sin peones delante se le puede atacar con jaques. Trae antes más piezas para que los jaques lleven a algo.
+79|Primero trae una pieza, luego da jaque|En una caza al rey, un jaque demasiado pronto deja escapar al rey. Suma antes otra pieza al ataque.
+80|Sacrificio de dama para mate|Si hay mate, el material no importa. Mira los sacrificios de dama que eliminan al último defensor de su rey.
+81|Molino|Una torre que da jaques a la descubierta una y otra vez, con un alfil detrás, puede recoger material jugada tras jugada.
+82|Ataque por la gran diagonal|Un alfil en la gran diagonal (b2-g7 o a1-h8) que apunta a un rey enrocado es peligroso en cuanto el peón g se mueve o el caballo deja f6/f3.
+83|Abrir la columna h|Si su rey se enrocó corto y tu torre llega a la columna h, un sacrificio en h7 o h4-h5 puede abrir una línea mortal.
+84|Avalancha de peones con enroques opuestos|Si los reyes están en flancos distintos, lanza rápido tus peones contra su rey. La velocidad importa más que el material.
+85|Pieza colgada tras un cambio|Después de cada cambio, mira: ¿la captura dejó sin defensa una pieza suya (o tuya)?
+86|Defendida una vez, atacada dos|Cuenta: si atacas una pieza dos veces y está defendida una, puedes ganarla. Suma atacantes antes de capturar.
+87|Batería en una línea|Dos torres, o dama y torre, en una misma línea se refuerzan. Apunta la batería a una pieza clavada o débil.
+88|Mate en g7/g2 con dama y alfil|Una dama apoyada por un alfil en la gran diagonal da mate en g7 si nada defiende esa casilla. Búscalo cuando su alfil de fianchetto ya no esté.
+89|Casillas débiles junto al rey|Si se cambió el alfil que protege las casillas de su rey, ataca esas casillas con dama y caballo.
+90|Calcula hasta que haya calma|No dejes de calcular a mitad de una serie de capturas. Sigue hasta que la posición esté tranquila y entonces valora.
+91|La táctica nace de buenas posiciones|Las combinaciones aparecen cuando tus piezas están activas y las suyas sueltas. Si no ves táctica, mejora tu peor pieza.
+92|Vuelve a mirar tras su jugada|Después de cada jugada suya, pregunta qué ha cambiado: nuevos ataques, nuevos defensores, nuevas líneas abiertas.
+93|Control de errores antes de cada jugada|Antes de tocar una pieza, mira el tablero desde su lado: ¿qué puede hacer después de mi jugada?
+94|Dale aire al rey|Si la partida está tranquila, h3/h6 o g3/g6 da a tu rey una casilla de escape y evita mates en la primera fila.
+95|No debilites los peones del rey sin motivo|Cada jugada de peón delante de tu rey crea agujeros. Hazlas solo cuando sea necesario.
+96|Deja un defensor cerca del rey|Un caballo en f3/f6 es el mejor amigo de tu rey. Piénsalo dos veces antes de cambiarlo o moverlo.
+97|Defiende ganando tiempo|Si tienes que defenderte, busca una jugada que también ataque.
+98|Cambia atacantes cuando te defiendes|Si te atacan, cambia sus atacantes más peligrosos, sobre todo la dama.
+99|Contraataque en vez de defensa pasiva|A veces la mejor defensa es una amenaza en otra parte mayor que la suya.
+100|Sin pánico, busca la amenaza real|Cuando ataca, averigua exactamente qué amenaza. Muchas veces una sola jugada precisa lo aguanta todo.
+101|Cubre las debilidades antes de que las ataquen|Un peón o una casilla débil se protege mejor con antelación que bajo ataque.
+102|Ninguna pieza en línea con tu rey|Una torre, un alfil o la dama en línea con tu rey es una invitación a clavadas y ensartadas.
+103|Vigila las grandes diagonales|Damas y alfiles en diagonales largas alcanzan piezas al otro lado del tablero. Míralas en cada jugada.
+104|Mantén tus piezas defendidas|Las piezas sueltas son blanco de horquillas y ataques dobles. Elige casillas donde tus piezas se defiendan entre sí.
+105|Cuidado con su dama en tu campo|Una dama enemiga cerca de tu rey crea amenazas de mate y horquillas. Échala o cámbiala.
+106|No abras líneas hacia tu propio rey|Capturar hacia donde apuntan sus piezas puede abrir columnas y diagonales para su ataque.
+107|Sabe cuándo devolver material|Si ganar un peón te deja bajo un fuerte ataque, devolverlo para parar el ataque suele ser lo mejor.
+108|Busca la amenaza en su última jugada|Después de cada jugada suya, pregunta: ¿por qué jugó eso? ¿Qué ataca?
+109|Sigue atento cuando vas ganando|Las posiciones ganadas se pierden por descuido. Sigue con tu control de errores, sobre todo cuando parece fácil.
+110|Primero tu rey seguro, luego ataca|Asegúrate de que no es tu rey el que está en peligro antes de ir a por el suyo.
+111|Usa el rey solo en el final|En el medio juego, ten el rey escondido. En el final, sácalo: entonces es una pieza fuerte.
+112|No te claves tú mismo|Si pones una pieza delante de tu rey en una línea a la que llega su torre, alfil o dama, creas tú la clavada.
+113|Mejora tu peor pieza|Si no ves táctica ni plan, busca tu pieza menos activa y ponla en juego.
+114|Haz el plan según los peones|Los peones te dicen dónde jugar: ataca en el lado hacia el que apuntan tus peones y donde tienes más espacio.
+115|Las torres van a columnas abiertas|Una torre en una columna sin peones la domina y puede entrar en la séptima. Ocupa primero las columnas abiertas.
+116|Columnas semiabiertas para torres|Una columna donde solo hay un peón suyo es un objetivo. Pon ahí una torre y ataca ese peón.
+117|Dobla las torres|Dos torres en una columna abierta suelen ganar el control. La de delante puede entrar.
+118|Los caballos necesitan puestos avanzados|Pon un caballo en una casilla de su campo que sus peones nunca puedan atacar, mejor si la apoya un peón tuyo.
+119|Los alfiles necesitan diagonales abiertas|A los alfiles les gustan las posiciones abiertas. Abre si los tienes tú, mantén cerrado si los tiene él.
+120|La pareja de alfiles|Dos alfiles juntos son fuertes en posiciones abiertas. No cambies uno por un caballo sin motivo.
+121|Alfil bueno y alfil malo|Un alfil bloqueado por peones propios de su color es malo. Pon tus peones en el otro color, o cambia el alfil malo.
+122|Ventaja de espacio|Más espacio significa más casillas para tus piezas. Si tienes menos, cambia piezas para respirar.
+123|Limita sus piezas|Quita casillas a sus piezas con tus peones. Una pieza con pocas jugadas es casi tan mala como una pieza menos.
+124|Profilaxis|Pregúntate qué quiere hacer después e impídelo antes de seguir con tu plan.
+125|Casillas débiles|Una casilla que ningún peón puede defender ya es una debilidad permanente. Pon ahí una pieza.
+126|Juega donde eres más fuerte|Ataca donde tienes más piezas y espacio. Abrir la posición donde él es más fuerte le ayuda.
+127|En la duda, centraliza|Una pieza en el centro llega a los dos flancos. Centralizar rara vez es un error.
+128|Cambia si estás apretado|Si tus piezas se estorban, cambia algunas. Cada cambio da más espacio a las demás.
+129|No cambies si él está apretado|Si le falta espacio, deja las piezas en el tablero. Que conviva con su mala posición.
+130|Cambia sus piezas buenas, conserva las tuyas|Antes de cambiar, compara las dos piezas. Cambia la más activa suya por la menos activa tuya.
+131|Iniciativa|Sigue haciendo jugadas a las que tenga que responder. En cuanto pares, la toma él.
+132|En posiciones abiertas cuenta el tiempo|En posiciones abiertas deciden el desarrollo y la velocidad. En las cerradas puedes maniobrar despacio.
+133|Abre la posición con ventaja de desarrollo|La ventaja de desarrollo es pasajera. Abre líneas rápido antes de que te alcance.
+134|Mantenlo cerrado si vas atrasado|Si vas atrasado en desarrollo, no abras la posición hasta tener tus piezas fuera.
+135|Dos debilidades|Una debilidad se puede defender. Crea otra en el otro lado del tablero para sobrecargar su defensa.
+136|Sin prisa en una posición mejor|Si no tiene contrajuego, mejora con calma. La prisa le da oportunidades.
+137|Centraliza la dama con cuidado|La dama es más fuerte en el centro, pero solo si sus piezas menores no pueden echarla.
+138|Caballo o alfil|Los caballos son buenos en posiciones cerradas con peones fijos; los alfiles, en posiciones abiertas con peones en los dos flancos.
+139|Las torres van detrás de los peones pasados|Las torres trabajan mejor detrás de los peones pasados, tanto de los tuyos como de los suyos.
+140|Sacrificio de calidad|Dar una torre por una pieza menor puede valer la pena si destroza sus peones o te da una pieza dominante.
+141|Actividad antes que material|Una pieza activa puede valer más que un peón. No te aferres al material si te cuesta toda la actividad.
+142|Los alfiles de distinto color ayudan al atacante|Con alfiles de distinto color y más piezas en el tablero, el atacante es más fuerte: el alfil de él no puede defender las casillas del tuyo.
+143|Ataque de minorías|Con peones en a2/b2 contra a7/b7/c7 (o en la variante del cambio del Gambito de Dama), avanza el peón b para crear un peón débil en su estructura.
+144|Rupturas de peones|Tu plan suele acabar en una ruptura (como d4-d5, f4-f5, c4-c5). Prepárala con piezas y luego hazla.
+145|Lucha por una casilla clave|Muchas posiciones giran en torno a una casilla (como d5 en la Siciliana). Cuenta quién la controla y apunta más piezas hacia ella.
+146|No resuelvas la tensión demasiado pronto|Cuando hay peones enfrentados, quien captura primero suele ayudar al otro a desarrollarse. Mantén la tensión hasta que capturar dé algo.
+147|Cada jugada tiene un propósito|Antes de jugar, di en una frase qué hace la jugada. Si no puedes, busca otra mejor.
+148|Primero valora, luego planea|Compara material, seguridad del rey, actividad de las piezas y estructura de peones. La mayor diferencia te dice qué hacer.
+149|Haz que tus piezas cooperen|Las piezas que trabajan juntas son más fuertes que la suma de sus valores. Apúntalas al mismo objetivo.
+150|Evita las piezas pasivas|Una pieza que solo defiende es media pieza. Busca formas de defender activamente.
+151|Golpea donde acaba de debilitarse|Cada jugada de peón suya deja un agujero. Mira dónde pueden usarlo tus piezas.
+152|Conquista la séptima fila|Una torre o una dama en la séptima ata a sus piezas. Ve a por ella en cuanto se abran líneas.
+153|Los peones aislados son débiles en el final|Un peón aislado solo lo pueden defender las piezas. Cambia piezas cuando él tenga uno.
+154|El peón de dama aislado da actividad|Si tienes un peón d aislado, deja las piezas en el tablero y ataca; el peón te da columnas abiertas y puestos en e5/c5.
+155|Bloquea un peón aislado|Pon un caballo en la casilla delante de su peón aislado. Ningún peón puede echarlo y el peón queda quieto.
+156|Peones doblados|Los peones doblados no se defienden entre sí y cuesta usarlos. Pero también abren una columna para tu torre.
+157|Peones retrasados|Un peón que no puede avanzar con seguridad ni tiene apoyo de un vecino es un objetivo. Atácalo y ocupa la casilla de delante.
+158|Los peones pasados deben correr|Un peón pasado es más fuerte cuanto más avanza. Apóyalo con piezas y empújalo.
+159|Bloquea los peones pasados|Frena su peón pasado con una pieza justo delante, mejor un caballo.
+160|Peones pasados unidos|Dos peones pasados juntos son muy fuertes; se defienden entre sí y una sola pieza no los detiene.
+161|Peón pasado defendido|Un peón pasado defendido por otro peón suele bastar para ganar el final.
+162|Cadenas de peones: ataca la base|En una cadena de peones, ataca el último peón; es el que sostiene al resto.
+163|Peones colgantes|Dos peones juntos en c y d sin vecinos son fuertes si pueden avanzar y débiles si están bloqueados.
+164|Mayoría de peones|Avanza donde tienes más peones para crear un peón pasado, sobre todo en el final.
+165|No avances peones que defienden casillas|Un peón que avanza deja de vigilar las casillas de detrás. Piensa en los agujeros que dejas.
+166|Islas de peones|Cuantas menos islas de peones, mejor. Cada isla es un grupo que hay que defender por separado.
+167|Peones fijos del color de tu alfil|Los peones fijos en el color de tu alfil lo hacen malo. Haz tus jugadas de peón pensando en tus alfiles.
+168|Juega hacia donde apuntan los peones|Con el centro cerrado, la cadena de peones indica dónde atacar: las blancas con peones en d4/e5 atacan en el flanco de rey.
+169|Dúo de peones centrales|Dos peones en e4 y d4 (o e5/d5) controlan casillas importantes. Apóyalos antes de avanzar uno.
+170|Peones demasiado avanzados|Los peones muy avanzados y sin apoyo se vuelven objetivos. No avances peones que tus piezas no puedan seguir.
+171|Crea un peón pasado|En el final, busca un cambio o un sacrificio de peones que te deje un peón pasado.
+172|Peón pasado alejado|Un peón pasado lejos de los demás aleja a su rey, y tu rey puede comerse sus peones al otro lado.
+173|Caballo en la sexta fila|Un caballo apoyado en la sexta fila (d6/e6 para las blancas) paraliza su posición.
+174|Los caballos necesitan apoyo|A un caballo muy avanzado sin apoyo de peón lo pueden echar. Apóyalo con un peón.
+175|Alfil en la gran diagonal|Un alfil de fianchetto en g2/b2 (g7/b7) presiona el centro y la esquina lejana.
+176|Alfil detrás de los peones|Un alfil es activo cuando tus peones están en el otro color. Si no, es un peón grande.
+177|Torre por la tercera fila|Una torre puede unirse al ataque por la tercera fila (Re1-e3-g3/h3). Úsalo cuando las columnas están cerradas.
+178|El primero en la columna abierta|Ocupa la columna abierta antes de que él la dispute. La primera torre suele ganarla.
+179|La dama necesita compañía|La dama sola rara vez da mate. Trae antes otras piezas.
+180|No ataques solo con la dama|Un ataque solo con la dama se rechaza ganando tiempo. Úsala junto con piezas menores o torres.
+181|El rey pelea en el final|Cuando ya no hay damas, centraliza el rey. En el final vale más o menos una pieza menor.
+182|Caballo en el borde|Un caballo en las columnas a o h controla solo la mitad de sus casillas normales. Tráelo de vuelta al centro.
+183|Recolocar un caballo lleva tiempo|Un caballo necesita varias jugadas para cruzar el tablero. Planea su ruta con tiempo.
+184|Alfil contra caballo en el final|Con peones en los dos flancos, el alfil es mejor. Con peones en un solo flanco, el caballo suele ir igual de bien.
+185|Dos torres contra dama|Dos torres que trabajan juntas pueden con una dama, sobre todo contra peones débiles.
+186|Torre contra pieza menor|Una torre vale unos dos peones más que una pieza menor. No la des sin compensación.
+187|Dama contra torre y pieza menor|Torre, pieza menor y un peón juntos valen más o menos lo mismo que una dama cuando cooperan bien.
+188|Tres piezas menores contra dama|Tres piezas menores que cooperan suelen ser más fuertes que una dama.
+189|Activa pronto las torres|Las torres suelen entrar las últimas. Abre columnas o súbelas para meterlas en juego.
+190|Cambia las piezas malas|Si tienes una pieza sin futuro, cámbiala por una buena suya.
+191|Conserva las damas si atacas|Un ataque necesita la dama. Si atacas, evita el cambio de damas.
+192|No des alfil por caballo si sigue cerrado|Antes de cambiar alfil por caballo, mira si la posición se va a abrir. Si sigue cerrada, el caballo suele ser mejor.
+193|Activa el rey|En el final, lleva el rey hacia el centro y los peones. Cada tiempo cuenta.
+194|Oposición|Cuando los reyes están frente a frente en un final de peones, suele ganar el que no tiene que mover. Aprende la oposición.
+195|Casillas clave|Si en un final de peones tu rey llega a las casillas clave delante de tu peón, el peón corona.
+196|Regla del cuadrado|Dibuja un cuadrado desde el peón hasta la fila de coronación. Si su rey puede entrar en él, alcanza al peón.
+197|Los finales de torres suelen ser tablas|Muchos finales de torres con un peón de más son tablas. Mantén activa tu torre para ganar; defiende activamente para empatar.
+198|Torre detrás del peón pasado|En finales de torres, pon la torre detrás de los peones pasados: detrás de los tuyos para empujarlos, detrás de los suyos para frenarlos.
+199|Posición de Lucena|Construye un puente para coronar con torre y peón contra torre: la torre a la cuarta fila para proteger a tu rey de los jaques.
+200|Posición de Philidor|En torre contra torre y peón, mantén tu torre en la tercera fila hasta que el peón avance, y luego da jaques por detrás.
+201|Corta al rey|En finales de torres, usa tu torre para cortar a su rey de los peones en una fila o columna.
+202|Alfil del color equivocado|Alfil y peón de torre no ganan si el alfil no controla la casilla de coronación y su rey llega a la esquina.
+203|Dama contra peón en la séptima|La dama suele ganar contra un peón en la séptima, salvo con peones de torre y de alfil, donde los trucos de ahogado pueden dar tablas.
+204|Mates básicos|Aprende de memoria rey y dama contra rey y rey y torre contra rey. Lleva al rey al borde con ayuda de tu rey.
+205|Cambia piezas, no peones, cuando vas ganando|Con ventaja de material, cambia piezas. Con desventaja, cambia peones: menos peones dan más opciones de tablas.
+206|Peón pasado en el final|En el final, un peón pasado puede valer más que una pieza. Empújalo con apoyo del rey.
+207|Sin prisa en un final ganado|Mejora primero todas tus piezas y luego avanza. Cuidado con los trucos de ahogado.
+208|Zugzwang|En el final, tener que mover puede ser fatal. Busca posiciones donde cualquier jugada empeore la suya.
+209|Triangulación|En finales de peones, usa tres casillas con tu rey para perder un tiempo y pasarle el turno.
+210|Empujón con el rey|Usa tu rey para apartar al suyo de los peones o de las casillas clave.
+211|Los finales de caballos se parecen a los de peones|Los caballos son lentos; contar tiempos es crucial. Un peón pasado alejado es muy fuerte.
+212|Alfiles de distinto color: a menudo tablas|Los finales con alfiles de distinto color y pocos peones suelen ser tablas, incluso con uno o dos peones de más.
+213|Alfiles del mismo color: fija los peones|Con alfiles del mismo color, fija sus peones en el color de tu alfil y luego atácalos.
+214|Dos peones pasados unidos contra torre|Dos peones pasados unidos en la sexta fila suelen ganar a una torre.
+215|Cuenta los tiempos en una carrera de peones|Antes de una carrera de peones, cuenta las jugadas hasta coronar de los dos bandos, también los jaques posteriores.
+216|Finales de damas: centraliza y da jaque|En los finales de damas, una dama centralizada y un rey resguardado importan más que los peones.
+217|Peones en un solo flanco ayudan al defensor|Si todos los peones están en un flanco, el bando fuerte muchas veces no puede ganar. Conserva peones en los dos flancos si vas ganando.
+218|Torre en la séptima en el final|Una torre en la séptima corta al rey y ataca los peones de lado.
+219|Primero activa, luego avanza|Asegúrate de que tu rey y tu torre están activos antes de avanzar peones pasados. Un peón solitario se pierde.
+220|Reconoce los finales de tablas|Si vas perdiendo, busca tablas conocidas: alfil del color equivocado, alfiles de distinto color, torre contra torre con todos los peones en un flanco.
+221|Mate con alfil y caballo|Alfil y caballo pueden dar mate, pero solo en una esquina del color del alfil. Requiere práctica.
+222|Defiende activamente los finales de torres|Una torre pasiva pierde. Mantén tu torre activa, aunque cueste un peón.
+223|Usa bien tu reloj|En partidas de 10 minutos, gasta el tiempo en los momentos críticos y juega rápido en la apertura y en posiciones sencillas.
+224|No juegues rápido cuando vas ganando|Las posiciones ganadas piden cuidado. Tómate unos segundos más para mirar sus jaques y capturas.
+225|Recupérate tras un error|Después de un error grave, respira. Valora de nuevo la posición; muchas veces aún se puede jugar.
+226|Juega la posición, no la puntuación|La puntuación de tu rival no cambia el tablero. Haz la mejor jugada que veas.
+227|Complica cuando estás peor|Si vas perdiendo, crea complicaciones. Los jugadores más fuertes también fallan bajo presión.
+228|Simplifica cuando vas ganando|Con ventaja de material, cambia hasta un final que sepas ganado.
+229|Ten una rutina de pensamiento|En cada jugada: qué ha cambiado, qué amenaza, cuáles son mis jugadas candidatas, control de errores.
+230|Jugadas candidatas|Nombra dos o tres jugadas candidatas antes de calcular. No te enamores de la primera idea.
+231|Confía en tu preparación|En aperturas que conoces, haz tus jugadas. Guarda tiempo para el medio juego.
+232|Aprende de las derrotas|Tras una derrota, busca el momento en que cambió la partida. Una lección por partida es suficiente.
+233|No juegues en piloto automático|Incluso las recapturas evidentes merecen una mirada rápida por si hay una jugada intermedia mejor.
+234|Apuros de tiempo|En apuros de tiempo, mantén la posición simple y segura. Evita complicaciones que no puedas calcular.
+235|Unas tablas no son una derrota|Si la posición es igualada y sencilla, las tablas están bien. Forzar demasiado pierde partidas.
+236|Descanso entre partidas|Si una derrota te molesta, haz una pausa. Jugar frustrado cuesta más partidas.
+237|Abandona solo si no hay esperanza|En el nivel de club, los rivales a menudo no ven la victoria. Sigue jugando mientras haya trucos.

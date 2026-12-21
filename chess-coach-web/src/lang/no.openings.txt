@@ -1,0 +1,331 @@
+#0 Siciliansk forsvar
+Svart kjemper om d4 fra siden i stedet for å svare med e5. Bestem deg tidlig: åpen siciliansk med Nf3 og d4, eller en antisicilianer (Alapin c3, lukket med Nc3, Grand Prix med f4).
+I åpen siciliansk får du utviklingsforsprang og plass; svart får den halvåpne c-linjen og bondeflertall i sentrum.
+Etter ...cxd4 har svart to sentrumsbønder (d og e) mot én. På lang sikt er det flertallet svarts trumfkort.
+Bruk den halvåpne c-linjen: tårn på c8 og press på c3/c2.
+Nøkkelfeltet er d5. Får hvit en brikke der gratis, står svart passivt.
+#1 Åpen siciliansk
+Utvikle raskt og hold springeren på d4 sentralt. Typiske oppstillinger: Be3, f3, Qd2 og lang rokade (engelsk/jugoslavisk stil), eller Be2 og kort rokade.
+Ved motsatt rokade blir det et bondekappløp: spill raskt g4-g5 eller h4-h5.
+Følg med på feltet d5: Nd5 er ofte sterkt når svart ikke kan slå uten å gi fra seg løperparet eller åpne e-linjen.
+Spill ...a6, ...b5 for å gå frem på dronningfløyen, der hvits konge ofte havner.
+c-linjen er motorveien din: Rc8, ...Qc7 og ofte kvalitetsofferet ...Rxc3 for å ødelegge hvits bønder.
+Bruddet ...d5 frigjør stillingen din; forbered det og spill det når hvit ikke kan straffe det med e5 eller exd5.
+Etter ...Nf6 må du ikke la e4-bonden stå i slag; dekk den først med Nc3.
+Svart: ikke spill ...e5 hvis hvit får en springer på d5 gratis; du sitter igjen med et hull og en dårlig bonde på d6.
+#2 Najdorf
+Hovedplaner: engelsk angrep (Be3, f3, Qd2, g4, O-O-O), Bg5 med f4 (skarpt), eller rolig Be2 med O-O.
+I engelsk angrep jager g4-g5 springeren på f6 bort fra sentrum; så kommer ofte Nd5.
+Ikke la svart spille ...b5-b4 mot springeren din på c3 uten eget motspill på kongefløyen.
+...a6 hindrer Nb5 og Bb5 og forbereder ...b5. Fortsett med ...e5 eller ...e6.
+Etter ...e5 dreier alt seg om d5. Kontroller feltet med ...Be6, ...Nbd7-b6, eller bytt springeren som vil dit.
+Fremrykk på dronningfløyen: ...b5, ...Bb7, ...Nbd7, ...Rc8. Ditt angrep går på dronningfløyen, hans på kongefløyen.
+Svart: etter ...e5 må du ikke la en hvit springer bli på d5, der ...Nxd5 exd5 gir deg en dårlig løper, med mindre du har en plan.
+I varianter med Bg5 er dronningutflukten ...Qb6 eller ...Qxb2 (den forgiftede bonden) svært skarp; kunne den eller unngå den.
+#3 Dragevarianten
+Det jugoslaviske angrepet: Be3, f3, Qd2, Bc4 (eller O-O-O først), lang rokade, så h4-h5 for å åpne h-linjen.
+Bytt av drageløperen med Bh6. Uten den er svarts konge svært svak på de svarte feltene.
+Det er et kappløp: åpne h-linjen før svart åpner c-linjen.
+Løperen på g7 på den lange diagonalen er din beste brikke. Behold den.
+Motangrep på dronningfløyen: ...Rc8, ...Ne5-c4 mot e3/d2, ...Qa5, ...b5.
+Kvalitetsofferet ...Rxc3 bxc3 åpner hvits konge og er et standardvåpen i Dragen.
+Svart: tidlig rokade når h-linjen er i ferd med å åpnes, er hovedfaren. Ha ...h5 klar for å bremse h4-h5.
+Hvit: å tillate ...d5 i ett trekk frigjør ofte svart; hindre det (Bc4 hjelper).
+#4 Klassisk siciliansk
+Bg5 (Richter-Rauzer) binder springeren og planlegger Qd2 og O-O-O; eller oppstillinger med Be2/Bc4.
+Bxf6 kan ødelegge svarts bønder på kongefløyen når ...gxf6 er tvunget.
+Utvikle naturlig: ...e6, ...Be7, ...O-O. Springeren på c6 presser på d4.
+Bytte på d4 (...Nxd4) fjerner press og henter hvits dronning til sentrum, men kan også koste tid.
+Svart: ...e5 gjør nå d5 svakt og d6-bonden tilbakestående; spill det bare med en klar plan.
+#5 Siciliansk med ...e6
+Etter d4 cxd4 Nxd4 spiller svart ofte ...a6 (Kan), ...Nc6 (Taimanov) eller ...Nf6 med ...d6 (Scheveningen). Hold et sterkt sentrum og utvikle.
+Typiske oppstillinger: Bd3, O-O, c4 (Maroczy-binding) for å begrense ...b5 og ...d5.
+Fleksibel oppstilling: ...a6, ...Qc7, ...Nc6, ...Nf6, ...Be7 eller ...Bb4. Slå til i sentrum med ...d5 når det går.
+Pinnsvinstrukturen (bønder på a6, b6, d6, e6) ser passiv ut, men skjuler bruddene ...b5 og ...d5.
+Svart: med ...e6 og d-bonden hjemme kan d6 bli et hull. Pass på Nb5-d6.
+#6 Alapin-varianten
+c3 forbereder d4 for å bygge et fullt bondesentrum uten å tillate ...cxd4 Nxd4.
+Etter 2...d5 3.exd5 Qxd5 4.d4 utvikler du Nf3, Be2/Bd3 og bruker strukturene med isolert bonde som ofte oppstår.
+Etter 2...Nf6 3.e5 Nd5 vinner du tid med d4 og Nf3; ikke gjør for mange bondetrekk.
+Angrip e4 med en gang: 2...Nf6 eller 2...d5, så hvit ikke får spille d4 med stort sentrum i fred.
+Får hvit en isolert dronningbonde, blokker på d5 og bytt brikker.
+Hvit: etter 2...d5 3.exd5 Qxd5 spiller du ikke Nc3; c3 er allerede opptatt av en bonde. Utvikle Nf3 og Be3.
+#7 Lukket siciliansk
+Typisk oppstilling: g3, Bg2, d3, Be3, Qd2, f4 og Nf3 eller Nge2. Planlegg et angrep på kongefløyen med f4-f5.
+Ikke åpne sentrum; angrepet ditt virker best når sentrum er lukket.
+Speil det med ...Nc6, ...g6, ...Bg7, ...d6. Gå frem på dronningfløyen med ...Rb8 og ...b5.
+Løperen på g7 presser på dronningfløyen; spill ...Nd4 for å sette en springer i sentrum.
+#8 Grand Prix-angrepet
+f4 forbereder et angrep på kongefløyen: Nf3, Bc4 eller Bb5, O-O, så f5 eller Qe1-h4.
+Bb5 og Bxc6 skader svarts bønder og bremser spillet hans på dronningfløyen.
+f-bonden støtter e5 og åpner f-linjen for tårnet ditt.
+Spill ...g6 og ...Bg7, eller slå til i sentrum med ...e6 og ...d5.
+...Nd4 setter en springer i sentrum og blokkerer hvits spill.
+Ikke roker rett inn i angrepet for tidlig; se først hvordan hvit utvikler.
+Svart: å ta materiell mens hvits brikker sikter mot f7 er risikabelt; fullfør utviklingen først.
+#9 Smith-Morra-gambit
+Hvit gir en bonde for rask utvikling: Nxc3, Nf3, Bc4, O-O, Qe2, Rd1.
+Bruk de åpne c- og d-linjene; rett brikkene mot f7 og feltet d6.
+Å ta imot er bra, men vær forsiktig: utvikle solid, ofte med ...Nc6, ...e6, ...a6, ...Nge7 eller ...d6.
+Å avslå med 3...Nf6 eller 3...d5 går over i stillinger som ligner Alapin.
+Sibirsk felle (svarts triks): 1.e4 c5 2.d4 cxd4 3.c3 dxc3 4.Nxc3 Nc6 5.Nf3 e6 6.Bc4 Qc7 7.O-O Nf6 8.Qe2 Ng4 9.h3?? Nd4! og dronningen går tapt på grunn av ...Qh2 matt.
+Svart: tidlig ...Nf6 kan løpe inn i e5, og springeren blir jaget rundt.
+#10 Rossolimo-varianten
+Bb5 unngår åpen siciliansk. Ofte skader Bxc6 svarts bønder, fulgt av O-O, Re1, c3 og d4.
+Dobbeltbonden på c-linjen kan bli et mål senere; spill for et stabilt sentrum.
+...g6 og ...Bg7 er solid; ...e6 med ...Nge7 er en annen vei.
+Løperparet kan veie opp for de skadde bøndene; åpne stillingen.
+#11 McDonnell-angrepet
+Straks f4 uten Nc3. Lignende planer som Grand Prix, men ...d5 er et sterkt svar.
+2...d5 slår til i sentrum med en gang og utnytter at e4 er svekket.
+#12 Dronninggambit
+c4 angriper d5 for å lokke bort svarts sentrumsbonde og ta sentrum. Det er ikke en ekte gambit: bonden får du som regel tilbake.
+Utvikling: Nc3, Nf3, Bg5 eller Bf4, e3. Tårn til c1 og d1.
+Hovedvalg: hold d5 med ...e6 (avslått) eller ...c6 (slavisk), eller slå med ...dxc4 (mottatt).
+Problembrikken til svart er den hvitfeltede løperen. Planlegg hvordan den kommer ut.
+#13 Mottatt dronninggambit
+Vinn bonden tilbake med e3 og Bxc4, eller ta sentrum med e4.
+Etter e3 og Bxc4 utvikler du raskt og spiller for e4 eller for en isolert d-bonde med aktive brikker.
+Slå på c4, men ikke prøv å beholde bonden. Bruk tiden til utvikling: ...Nf6, ...e6, ...c5, ...a6.
+Angrip d4 med ...c5 for å frigjøre spillet ditt.
+Svart: å holde bonden med ...b5 er en feil: 1.d4 d5 2.c4 dxc4 3.e3 b5? 4.a4 c6 5.axb5 cxb5 6.Qf3 vinner tårnet på a8.
+Hvit: e4 med en gang kan tillate ...e5, og svart får godt spill.
+#14 Avslått dronninggambit
+Typisk oppstilling: Nc3, Bg5 (binding), e3, Nf3, Rc1, Bd3. Press på c-linjen og d5.
+Bg5 binder springeren på f6 og øker presset på d5; Rc1 ser mot c7.
+En vanlig plan er å bytte på d5 og spille minoritetsangrepet (se avbyttevarianten).
+Solid og pålitelig. Utvikle ...Nf6, ...Be7, ...O-O, ...Nbd7.
+De frigjørende bruddene er ...c5 og ...e5. Uten et av dem blir svart stående passivt.
+Løperen på c8 er problembrikken: få den ut med ...b6 og ...Bb7, eller etter ...dxc4 og ...e5.
+Elefantfellen (svarts triks): 1.d4 d5 2.c4 e6 3.Nc3 Nf6 4.Bg5 Nbd7 5.cxd5 exd5 6.Nxd5?? Nxd5! 7.Bxd8 Bb4+ 8.Qd2 Bxd2+ 9.Kxd2 Kxd8 og svart har en brikke mer. Bonden på d5 ser bare løs ut.
+Hvit: Bg5 mens dronningspringeren fortsatt står på b1, kan tillate ideer med ...Bb4+; kunne trekkfølgen.
+#15 Dronninggambit, avbyttevarianten
+Den klassiske planen: minoritetsangrep. Rb1, b4, a4 og b5 for å lage en svak bonde på c6 etter ...cxb5 eller bxc6.
+Typisk oppstilling: Bg5, e3, Bd3, Qc2, Nge2 eller Nf3, O-O.
+Eller f3 og e4 for et fremstøt i sentrum når du rokerer kort med Nge2.
+Spill på kongefløyen: springer til e4, ideer med ...f5, tårn til e-linjen.
+Den hvitfeltede løperen din har nå diagonalen c8-h3; bytt den om mulig med ...Bf5 mot hvits gode løper.
+Møt minoritetsangrepet med ...a6 eller ...b6, avhengig av hvor du vil ha svakheten.
+#16 Dronninggambit, ortodokst forsvar
+Utvikle e3, Nf3, Rc1, Bd3. Press på c7 og d5.
+Ikke spill Bxf6 for tidlig; løperparet kan bety noe.
+Lett på presset med ...h6, ...Ne4 eller Laskers idé om å bytte brikker.
+Forbered ...c5, eller ...dxc4 fulgt av ...e5.
+#17 Slavisk forsvar
+Typisk oppstilling: Nf3, Nc3, e3 eller a4 mot ...dxc4 og ...b5.
+Mot ...Bf5 er Qb3 med angrep på b7 en standardidé.
+Hold den hvitfeltede løperen fri: utvikle den med ...Bf5 eller ...Bg4 før ...e6.
+...dxc4 fulgt av ...b5 går her, fordi ...c6 støtter b5.
+Svart: etter ...Bf5 må du passe på b7 når hvits dronning går til b3.
+#18 Halvslavisk
+Svært skarpe varianter (Botvinnik, Moskva) eller roligere med e3. Vit hva du vil ha.
+Fremstøtet e4 er typisk så snart hvit er utviklet.
+Solid struktur; ...dxc4 med ...b5 og ...Bb7 (Meran) gir aktivt spill på dronningfløyen.
+Løperen på c8 går til b7 etter ...b5.
+#19 Albins motgambit
+Ta bonden med dxe5 og utvikle Nf3, g3, Bg2, Nbd2. Vinn d4-bonden senere.
+Unngå for tidlig e3: d4-bonden kan slå på e3 med triks.
+Etter 3.dxe5 d4 gir bonden på d4 hvit lite plass. Utvikle ...Nc6, ...Bg4/...Be6, ...Qd7, ...O-O-O.
+Svart går etter rask utvikling og angrep.
+Lasker-fellen: 1.d4 d5 2.c4 e5 3.dxe5 d4 4.e3? Bb4+ 5.Bd2 dxe3! 6.Bxb4?? exf2+ 7.Ke2 fxg1=N+! vinner.
+Hvit: ikke la d4-bonden bli et monster; spill Nf3, g3, Bg2 og Nbd2-b3 for å angripe den.
+#20 Tsjigorin-forsvar
+cxd5 Qxd5 e3 og Nf3; eller Nf3 og Nc3. Vinn tid mot svarts dronning når det går.
+Aktivt brikkespill: ...Bg4 for å binde og presse d4, med bruddet ...e5.
+Svart gir fra seg sentrum for aktive brikker.
+#21 Italiensk parti
+Bc4 sikter mot f7, det svakeste punktet i svarts leir.
+To planer: rolig oppbygging med c3 og d3 (Giuoco Pianissimo), eller raskt sentrum med c3 og d4.
+Hovedsvar: 3...Bc5 (Giuoco Piano), 3...Nf6 (tospringerspill) eller 3...Be7 (ungarsk, solid).
+Hold f7 godt dekket og roker tidlig.
+Blackburne-fellen: 1.e4 e5 2.Nf3 Nc6 3.Bc4 Nd4!? 4.Nxe5? Qg5! 5.Nxf7?? Qxg2 6.Rf1 Qxe4+ 7.Be2 Nf3#. Hvit bør bare rokere eller spille c3.
+Svart: etter tidlig ...Bc5 og ...d6 kan du miste f7 hvis Ng5 kommer og du ikke følger med.
+#22 Giuoco Piano
+c3 forbereder d4 for å bygge et sterkt sentrum med tempo mot løperen på c5.
+Eller d3 med rolig oppbygging: Nbd2-f1-g3, h3, Re1, a4.
+Begge sider sikter mot f7/f2. Utvikle ...Nf6, ...d6, ...O-O.
+Spiller hvit c3 og d4, vær klar til å slå tilbake med ...d5.
+#23 Giuoco Pianissimo
+Rolig manøvrering: O-O, Re1, Nbd2-f1-g3, h3, a4 for plass på dronningfløyen, og d4 når du er klar.
+Bb3 og Bc2 holder løperen trygg for ...Na5.
+Pass på bindingen ...Bg4 mot springeren din på f3; h3 hindrer den.
+Speil planene: ...d6, ...O-O, ...a6, ...Ba7, ...h6, ...Re8.
+...Na5 for å bytte av hvits sterke løper på c4/b3.
+Spill ...d5 når hvits brikker ikke er klare til å straffe det.
+#24 Italiensk, hovedvarianten med c3 og d4
+Etter 5...exd4 6.cxd4 Bb4+ spiller du 7.Bd2 for et rolig parti eller 7.Nc3 (Møller) for skarpe komplikasjoner.
+Målet er det store sentrumet med bønder på e4 og d4.
+Møt sentrum med en gang: etter 6.cxd4 Bb4+ 7.Bd2 Bxd2+ 8.Nbxd2 spiller du 8...d5! for å bryte hvits sentrum.
+Ikke la hvit få spille e5 og d5 gratis; da står du trangt.
+Svart: ved passivt spill jager e5 springeren på f6 og d5 springeren på c6; slå til først med ...d5.
+#25 Evans-gambit
+b4 gir en bonde for å spille c3 og d4 med tempo mot løperen.
+Fortsett med c3, d4, O-O, Qb3 mot f7 og rask utvikling.
+Slå med ...Bxb4 og gå tilbake med ...Ba5 etter c3. Vær klar til å gi bonden tilbake.
+...d6 og solid utvikling nøytraliserer angrepet.
+Svart: å ta flere bønder med ...exd4 og ...dxc3 gir ofte hvit et knusende utviklingsforsprang.
+#26 Tospringerspill
+4.Ng5 angriper f7 direkte, 4.d4 åpner sentrum, 4.d3 er det rolige valget.
+Etter 4.Ng5 d5 5.exd5 må svart velge mellom ...Na5 (hovedvarianten) og ...Nxd5 (risikabelt).
+Angrip e4 i stedet for å forsvare deg passivt.
+Etter 4.Ng5 d5 5.exd5 Na5 gir svart en bonde for utvikling og angrep på hvits løper.
+Svart: 5...Nxd5 tillater Fried Liver (6.Nxf7) eller det sterkere Lolli-angrepet (6.d4).
+#27 Tospringerspill, hovedvarianten med 4.Ng5
+Etter 6.Bb5+ c6 7.dxc6 bxc6 trekker du løperen (varianter med Be2 eller Qf3). Du har en bonde mer, men ligger etter i utvikling.
+Få ro i stillingen først, og bruk så merbonden.
+Du har en bonde mindre, men får rask utvikling og angrep på hvits springer og løper.
+Spill ...h6 og ...e4 for å jage springeren og vinne plass.
+#28 Fried Liver-angrepet
+Etter 6...Kxf7 7.Qf3+ Ke6 8.Nc3 står svarts konge i midten. Angrip den bundne springeren på d5 med alt: Nc3, O-O, Re1 og d4.
+Fortsett å gi sjakk bare når det henter nye brikker inn i spillet.
+Å forsvare seg er mulig, men svært vanskelig i et 10-minuttersparti. Unngå det heller: spill 5...Na5 i stedet for 5...Nxd5.
+#29 Traxler-motangrepet
+Tryggest er 5.Bxf7+ Ke7 6.Bb3 (eller Bd5) og så løse komplikasjonene. 5.Nxf7 Bxf2+ er vilt.
+Kunne varianten, eller unngå Ng5 med 4.d3.
+Svart overser f7 og angriper f2. Svært skarpt; spill det bare hvis du kan variantene.
+#30 Ungarsk forsvar
+Ta sentrum med d4. Svart står solid, men passivt.
+Solid oppstilling med ...d6, ...Nf6, ...O-O. Unngår skarpe varianter, men gir hvit plass.
+#31 Mottatt kongegambit
+Spill Nf3 for å hindre ...Qh4+, så d4 og Bxf4 for å vinne bonden tilbake med et stort sentrum.
+Etter rokaden åpnes f-linjen for tårnet ditt; f7 er målet.
+Ikke flytt bønder frem før brikkene er ute.
+...g5 holder bonden, men svekker kongefløyen din; ...d5 eller ...Nf6 med ...d5 gir bonden tilbake for rask utvikling.
+Angrip e4 og sentrum i stedet for å klamre deg til f4.
+Hvit: Bc4 før d4 lar svart beholde bonden med ...g5; er ...Nc6 allerede spilt, er 4.d4 først renere.
+#32 Kongegambit med ...Nc6
+Fortsett med Nf3; etter ...exf4 spiller du d4 og Bxf4. Sentrum er poenget med f4.
+Unngå tidlig fxe5 Nxe5, som gir svart en sentral springer gratis.
+...exf4 går over i mottatt gambit; ...d6 eller ...Bc5 holder den avslått.
+#33 Falkbeers motgambit
+exd5 er hovedsvaret; etter ...e4 spiller du d3 for å løse opp den fremskutte bonden.
+Slå til i sentrum med en gang; e4-bonden gir hvit lite plass når den er støttet.
+#34 Avslått kongegambit, klassisk
+Ikke slå på e5 ennå: fxe5?? Qh4+ vinner. Spill Nf3 først.
+Forbered c3 og d4 for å sløve løperen på c5.
+Løperen på c5 gjør kort rokade vanskelig for hvit. La den stå der.
+Hvit: 3.fxe5?? Qh4+ 4.g3 Qxe4+ vinner tårnet på h1.
+#35 Wienerparti
+Nc3 holder f4 i reserve (wienergambit) eller spiller Bc4 mot f7.
+Mot ...Nf6 slår f4 til i sentrum.
+...Nf6 og ...d5 er det aktive svaret; ...Bc5 og ...Nc6 er solid.
+#36 Spansk parti
+Bb5 angriper forsvareren av e5. Planen er rolig oppbygging: O-O, Re1, c3, d4.
+Hold den hvitfeltede løperen (tilbake til a4, b3, c2) rettet mot kongefløyen.
+Springerveien Nbd2-f1-g3 er typisk.
+Hovedsvar: 3...a6 (Morphy), 3...Nf6 (Berlin).
+Svart vinner ofte plass med ...a6, ...b5 og spiller ...d6, ...Be7, ...O-O.
+Hvit: Bxc6 og Nxe5 vinner ingen bonde ennå så lenge ...Qd4 eller ...Qg5 gafler.
+#37 Spansk, Morphy-forsvar
+Ba4 holder presset; Bxc6 (avbyttevarianten) gir svart en dobbeltbonde.
+Hovedvariant: Ba4 Nf6 O-O Be7 Re1 b5 Bb3 d6 c3 O-O h3, så d4.
+...b5 driver løperen tilbake; ...Na5 bytter den av senere.
+Spill ...d6, ...Be7, ...O-O og en plan på dronningfløyen med ...c5.
+Noas ark-fellen (svarts triks): står hvits løper på b3 etter ...a6, ...b5, kan ...c5-c4 fange den.
+#38 Spansk, avbyttevarianten
+Du ga løperen for å skade svarts bønder. Sikt mot sluttspillet: flertallet ditt på kongefløyen er sunt, svarts på dronningfløyen er lammet.
+Du får løperparet. Hold brikkene aktive og unngå enkle sluttspill.
+#39 Spansk, Berlin-forsvar
+O-O og Re1 eller d3 er hovedvalgene; varianter med Nxe5 fører til Berlin-sluttspillet.
+Solid og vanskelig å knekke. I Berlin-sluttspillet har svart løperparet og må bruke kongen godt.
+#40 Skotsk parti
+Åpne sentrum med en gang. Etter ...exd4 Nxd4 utvikler du raskt og bruker plassen.
+Mot ...Nf6 kan e5 jage springeren.
+Slå tilbake med ...Nf6 eller ...Bc5. Etter Nxc6 bxc6 blir sentrumsbøndene dine bevegelige med ...d5.
+#41 Russisk parti
+Etter Nxe5 d6 går du tilbake med Nf3 og slår først deretter på e4.
+Symmetrisk og solid. Ikke kopier hvits trekk i blinde.
+Svart: 3.Nxe5 Nxe4? 4.Qe2! Nf6?? 5.Nc6+ vinner dronningen med avdekkersjakk. Spill 3...d6 først.
+#42 Philidors forsvar
+d4 tar sentrum; svart står litt passivt. Utvikle naturlig og bruk plassen.
+Solid, men trangt. Hold e5 med ...Nd7, ...Ngf6, ...Be7.
+Légals matt: 1.e4 e5 2.Nf3 d6 3.Bc4 Bg4 4.Nc3 g6? 5.Nxe5! Bxd1?? 6.Bxf7+ Ke7 7.Nd5# - en binding er ikke alltid en binding.
+#43 Caro-Kann
+Etter d4 d5 velger du fremstøt (e5), avbytte (exd5) eller klassisk (Nc3).
+Svarts hvitfeltede løper kommer ut før ...e6, så ikke regn med at den blir passiv.
+Deretter ...d5. Solid struktur; utvikle den hvitfeltede løperen til f5 eller g4 før ...e6.
+Bruddene er ...c5 og ...e5.
+#44 Caro-Kann med 2.f4
+Etter 2...d5 3.e5 får du en struktur som i fremstøtsvarianten med f4 som støtte for e5; planlegg Nf3, d4 og plass på kongefløyen.
+3.exd5 cxd5 gir svart lett spill; å holde e4 med 3.d3 eller 3.Nc3 er mer ambisiøst.
+2...d5 angriper e4 med en gang. Etter 3.e5 utvikler du ...Bf5, ...e6 og slår til med ...c5.
+Bonden på f4 svekker de svarte feltene på hvits kongefløy og diagonalen e1-h4.
+#45 Caro-Kann, fremstøtsvarianten
+Plass på kongefløyen; planer med Nf3, Be2, O-O, c3 eller skarpt h4.
+Hold e5-bonden støttet.
+Først ...Bf5, så ...e6, ...c5 for å angripe kjeden ved d4.
+...Nd7, ...Ne7 og ...c5 er standardoppstillingen.
+#46 Caro-Kann, avbyttevarianten
+Symmetrisk. Bd3, c3, Bf4 og press på b7/h7 er typisk (Panov med c4 er skarpere).
+Utvikle ...Nc6, ...Nf6, ...Bg4 og bruk den halvåpne c-linjen.
+#47 Caro-Kann, klassisk variant
+Ng3 vinner tid mot løperen; h4-h5 vinner plass og driver løperen til h7.
+Solid: ...e6, ...Nd7, ...Ngf6, ...Be7, ofte med lang rokade.
+#48 Fransk forsvar
+Etter d4 d5: fremstøt (e5), avbytte (exd5), Tarrasch (Nd2) eller Nc3.
+Svarts hvitfeltede løper er ofte stengt inne; la den være det.
+Deretter ...d5. Svart angriper sentrum med ...c5 og ...f6.
+Løperen på c8 er problembrikken: planlegg ...b6 og ...Ba6, eller ...Bd7-b5.
+#49 Fransk, fremstøtsvarianten
+Hold d4 med c3 og Nf3; du har plass på kongefløyen til et angrep.
+Ikke la d4 falle under press fra ...c5, ...Nc6, ...Qb6.
+Angrip basen i kjeden: ...c5, ...Nc6, ...Qb6 og senere ...f6.
+Hvit: etter ...Qb6 og ...cxd4 slår du ikke tilbake med cxd4 hvis ...Bb4+ vinner materiell; kunne trekkfølgen.
+#50 Fransk, avbyttevarianten
+Symmetrisk og åpent. Utvikle og spill på små fordeler; c4 gjør det skarpere.
+Løperen på c8 er fri nå. Lett likt spill med naturlig utvikling.
+#51 Fransk, Winawer
+e5 og så a3 tvinger ...Bxc3; du får løperparet og de svarte feltene; Qg4 angriper g7.
+Gi hvit en dobbeltbonde med ...Bxc3 og angrip dronningfløyen med ...c5, ...Qa5, ...Nc6.
+#52 Fransk, Tarrasch
+Nd2 unngår Winawer-bindingen; støtten fra c3 holder d4 solid.
+...c5 eller ...Nf6 er hovedvariantene; det blir ofte en isolert d-bonde.
+#53 Skandinavisk forsvar
+exd5, og etter ...Qxd5 vinner du tid mot dronningen med Nc3.
+Utvikle raskt: Nf3, d4, Bc4 eller Be2, O-O.
+Etter ...Qxd5 Nc3 går du tilbake til a5 eller d6. Utvikle ...c6, ...Nf6, ...Bf5 eller ...Bg4.
+#54 Pirc-forsvar
+Stort sentrum; aggressivt med f4 (østerriksk angrep) eller Be3, Qd2, f3 og h4.
+La hvit bygge sentrum, og angrip det så med ...c5 eller ...e5. Løperen på g7 gjør jobben.
+#55 Aljekhins forsvar
+e5 jager springeren; vinn plass, men ikke strekk deg for langt.
+Lokk bøndene frem, og angrip dem så med ...d6 og brikker.
+#56 Dronningbonde, 1...e6
+c4 fører til avslått dronninggambit eller Nimzo-stillinger; e4 går over i fransk.
+Fleksibelt: deretter ...d5 eller ...Nf6.
+Mot rolig e3 er ...c5 bra, men la bonden bli på c5: tidlig ...c4 gir den bort til løperen på f1.
+Svart: ...c5 og ...c4 mot e3 mister c4-bonden til Bxc4.
+#57 London-systemet
+Oppstilling: Bf4, e3, Nf3, c3, Bd3, Nbd2, O-O. Ne5 og fremrykk på kongefløyen er typiske planer.
+Pass på ...Qb6 med angrep på b2.
+...c5 og ...Qb6 sikter mot b2; ...Bf5 eller ...Bd6 for å bytte av den sterke løperen på f4.
+Hvit: etter ...Qb6 koster det en bonde å overse b2; Qb3 eller Qc1 dekker den.
+#58 Colle-systemet
+Oppstilling: Bd3, O-O, Nbd2, c3, så bruddet e4. Ideer med Bxh7+ dukker opp når svart rokerer kort.
+Utvikle fritt; ...c5 og ...Nc6 presser på d4. Pass på e4 og det klassiske løperofferet.
+#59 Kongeindisk forsvar
+Stort sentrum. I den klassiske varianten (Nf3, Be2, O-O) er fremrykk med c5 på dronningfløyen hvits plan.
+Slå til med ...e5 eller ...c5; er sentrum lukket, angriper du på kongefløyen med ...f5.
+#60 Nimzoindisk forsvar
+Unngå en billig dobbeltbonde; Qc2 eller e3 er hovedtrekkene.
+Slår svart på c3, bruk løperparet.
+Bind og spill ofte ...Bxc3 for å gi hvit en dobbeltbonde; kjemp så om e4 og svakheten på c4.
+#61 Dronningindisk forsvar
+g3 og Bg2 kjemper om den lange diagonalen; eller a3 for å hindre ...Bb4.
+...Bb7 kontrollerer e4; en solid og fleksibel oppstilling.
+#62 Grünfeld-forsvar
+Ta sentrum med cxd5 Nxd5 e4; støtt d4 mot løperen på g7.
+La hvit bygge sentrum, og angrip det så med ...c5, ...Nc6 og løperen på g7.
+#63 Benoni-forsvar
+Plassfordel. Planer med e4 og fremstøtet e5 i sentrum.
+Flertall på dronningfløyen og løperen på g7; spill ...b5 og ...a6.
+#64 Hollandsk forsvar
+g3 og Bg2 mot f5-bonden; eller den skarpe Staunton-gambiten med e4.
+Kontroller e4; planer med ...Nf6, ...e6, ...d6/d5 (Stonewall) og spill på kongefløyen.
+#65 Englund-gambit
+Ta imot: dxe5. Utvikle Nf3 og Bf4, men pass på b2 etter ...Qe7 og ...Qb4+.
+Tvilsom gambit; sikt mot ...Nc6 og ...Qe7 for å vinne tilbake e5.
+Englund-fellen: 1.d4 e5 2.dxe5 Nc6 3.Nf3 Qe7 4.Bf4? Qb4+ 5.Bd2 Qxb2 6.Bc3 Bb4! 7.Qd2 Bxc3 8.Qxc3 Qc1#.
+#66 Engelsk åpning
+Kontroll over d5 fra fløyen; ofte g3, Bg2, Nc3 og omvendt siciliansk etter ...e5.
+...e5 (omvendt siciliansk), ...c5 (symmetrisk) eller ...Nf6 med overgang til oppstillinger mot 1.d4.

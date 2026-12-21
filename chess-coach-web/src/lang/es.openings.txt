@@ -1,0 +1,331 @@
+#0 Defensa Siciliana
+Las negras luchan por d4 desde el lado en vez de responder con e5. Decide pronto: Siciliana Abierta con Nf3 y d4, o una anti-Siciliana (Alapin c3, Cerrada con Nc3, Grand Prix con f4).
+En la Siciliana Abierta tienes ventaja de desarrollo y espacio; las negras tienen la columna c semiabierta y mayoría de peones en el centro.
+Después de ...cxd4 las negras tienen dos peones centrales (d y e) contra uno. A la larga, esa mayoría es su gran baza.
+Usa la columna c semiabierta: torre en c8 y presión sobre c3/c2.
+La casilla clave es d5. Si las blancas instalan ahí una pieza gratis, las negras quedan pasivas.
+#1 Siciliana Abierta
+Desarrolla rápido y mantén el caballo de d4 en el centro. Esquemas típicos: Be3, f3, Qd2 y enroque largo (estilo Inglés/Yugoslavo), o Be2 y enroque corto.
+Con enroques opuestos es una carrera de peones: juega rápido g4-g5 o h4-h5.
+Vigila la casilla d5: Nd5 suele ser fuerte cuando las negras no pueden tomar sin entregar la pareja de alfiles o abrir la columna e.
+Juega ...a6, ...b5 para expandirte en el flanco de dama, donde suele ir el rey blanco.
+La columna c es tu autopista: Rc8, ...Qc7 y a menudo el sacrificio de calidad ...Rxc3 para destrozar los peones blancos.
+La ruptura ...d5 libera tu posición; prepárala y juégala cuando las blancas no puedan castigarla con e5 o exd5.
+Después de ...Nf6 no dejes colgado el peón de e4; defiéndelo primero con Nc3.
+Negras: no juegues ...e5 si las blancas consiguen gratis un caballo en d5; te queda un agujero y un mal peón en d6.
+#2 Najdorf
+Planes principales: Ataque Inglés (Be3, f3, Qd2, g4, O-O-O), Bg5 con f4 (agudo), o tranquilo Be2 con O-O.
+En el Ataque Inglés, g4-g5 echa al caballo de f6 del centro; después suele venir Nd5.
+No dejes que las negras jueguen ...b5-b4 contra tu caballo de c3 sin contrajuego tuyo en el flanco de rey.
+...a6 impide Nb5 y Bb5 y prepara ...b5. Sigue con ...e5 o ...e6.
+Después de ...e5 todo gira en torno a d5. Contrólala con ...Be6, ...Nbd7-b6 o cambia el caballo que quiere llegar ahí.
+Expansión en el flanco de dama: ...b5, ...Bb7, ...Nbd7, ...Rc8. Tu ataque va por el flanco de dama, el suyo por el de rey.
+Negras: después de ...e5 no dejes un caballo blanco en d5, donde ...Nxd5 exd5 te deja un mal alfil, salvo que tengas un plan.
+En las líneas con Bg5, la salida de la dama negra con ...Qb6 o ...Qxb2 (peón envenenado) es muy aguda; apréndela o evítala.
+#3 Variante del Dragón
+El Ataque Yugoslavo: Be3, f3, Qd2, Bc4 (o antes O-O-O), enroque largo y luego h4-h5 para abrir la columna h.
+Cambia el alfil del Dragón con Bh6. Sin él, el rey negro es muy débil en las casillas negras.
+Es una carrera: abre la columna h antes de que las negras abran la c.
+El alfil de g7 en la gran diagonal es tu mejor pieza. Consérvalo.
+Contraataque en el flanco de dama: ...Rc8, ...Ne5-c4 contra e3/d2, ...Qa5, ...b5.
+El sacrificio de calidad ...Rxc3 bxc3 abre al rey blanco y es un arma habitual en el Dragón.
+Negras: enrocarse pronto cuando la columna h está a punto de abrirse es el mayor peligro. Ten listo ...h5 para frenar h4-h5.
+Blancas: permitir ...d5 de una vez suele liberar a las negras; impídelo (Bc4 ayuda).
+#4 Siciliana Clásica
+Bg5 (Richter-Rauzer) clava el caballo y planea Qd2 y O-O-O; o esquemas con Be2/Bc4.
+Bxf6 puede destrozar los peones negros del flanco de rey cuando ...gxf6 es forzado.
+Desarrolla con naturalidad: ...e6, ...Be7, ...O-O. El caballo de c6 presiona d4.
+Cambiar en d4 (...Nxd4) quita presión y lleva la dama blanca al centro, pero también puede costar tiempo.
+Negras: ...e5 ahora deja débil d5 y retrasado el peón de d6; juégalo solo con un plan claro.
+#5 Siciliana con ...e6
+Después de d4 cxd4 Nxd4 las negras suelen jugar ...a6 (Kan), ...Nc6 (Taimanov) o ...Nf6 con ...d6 (Scheveningen). Mantén un centro fuerte y desarrolla.
+Esquemas típicos: Bd3, O-O, c4 (Maroczy) para limitar ...b5 y ...d5.
+Esquema flexible: ...a6, ...Qc7, ...Nc6, ...Nf6, ...Be7 o ...Bb4. Golpea en el centro con ...d5 cuando puedas.
+La estructura Erizo (peones en a6, b6, d6, e6) parece pasiva pero esconde las rupturas ...b5 y ...d5.
+Negras: con ...e6 y el peón d en casa, d6 puede ser un agujero. Vigila Nb5-d6.
+#6 Variante Alapin
+c3 prepara d4 para formar un centro de peones completo sin permitir ...cxd4 Nxd4.
+Después de 2...d5 3.exd5 Qxd5 4.d4 desarrolla Nf3, Be2/Bd3 y usa las estructuras de peón aislado que suelen aparecer.
+Después de 2...Nf6 3.e5 Nd5 gana tiempo con d4 y Nf3; no hagas demasiadas jugadas de peón.
+Ataca e4 enseguida: 2...Nf6 o 2...d5, para que las blancas no jueguen d4 con gran centro tranquilamente.
+Si las blancas quedan con peón de dama aislado, bloquea en d5 y cambia piezas.
+Blancas: después de 2...d5 3.exd5 Qxd5 no juegues Nc3; en c3 ya hay un peón. Desarrolla Nf3 y Be3.
+#7 Siciliana Cerrada
+Esquema típico: g3, Bg2, d3, Be3, Qd2, f4 y Nf3 o Nge2. Planea un ataque en el flanco de rey con f4-f5.
+No abras el centro; tu ataque funciona mejor con el centro cerrado.
+Refléjalo con ...Nc6, ...g6, ...Bg7, ...d6. Expándete en el flanco de dama con ...Rb8 y ...b5.
+El alfil de g7 presiona el flanco de dama; juega ...Nd4 para poner un caballo en el centro.
+#8 Ataque Grand Prix
+f4 prepara un ataque en el flanco de rey: Nf3, Bc4 o Bb5, O-O, luego f5 o Qe1-h4.
+Bb5 y Bxc6 estropea los peones negros y frena su juego en el flanco de dama.
+El peón f apoya e5 y abre la columna f para tu torre.
+Juega ...g6 y ...Bg7, o golpea en el centro con ...e6 y ...d5.
+...Nd4 pone un caballo en el centro y bloquea el juego blanco.
+No te enroques demasiado pronto hacia el ataque; mira antes cómo se desarrollan las blancas.
+Negras: tomar material mientras las piezas blancas apuntan a f7 es arriesgado; termina antes el desarrollo.
+#9 Gambito Smith-Morra
+Las blancas dan un peón por desarrollo rápido: Nxc3, Nf3, Bc4, O-O, Qe2, Rd1.
+Usa las columnas c y d abiertas; apunta tus piezas a f7 y a la casilla d6.
+Aceptar está bien, pero con cuidado: desarrolla sólido, a menudo con ...Nc6, ...e6, ...a6, ...Nge7 o ...d6.
+Rechazar con 3...Nf6 o 3...d5 lleva a posiciones parecidas a la Alapin.
+Trampa Siberiana (truco de las negras): 1.e4 c5 2.d4 cxd4 3.c3 dxc3 4.Nxc3 Nc6 5.Nf3 e6 6.Bc4 Qc7 7.O-O Nf6 8.Qe2 Ng4 9.h3?? Nd4! y la dama se pierde por ...Qh2 mate.
+Negras: ...Nf6 pronto puede chocar con e5, y el caballo acaba perseguido.
+#10 Variante Rossolimo
+Bb5 evita la Siciliana Abierta. A menudo Bxc6 estropea los peones negros, seguido de O-O, Re1, c3 y d4.
+El peón doblado de la columna c puede ser un objetivo más tarde; juega por un centro estable.
+...g6 y ...Bg7 es sólido; ...e6 con ...Nge7 es otra manera.
+La pareja de alfiles puede compensar los peones estropeados; abre la posición.
+#11 Ataque McDonnell
+f4 directo sin Nc3. Planes parecidos al Grand Prix, pero ...d5 es una respuesta fuerte.
+2...d5 golpea enseguida en el centro y aprovecha que e4 está debilitado.
+#12 Gambito de Dama
+c4 ataca d5 para desviar el peón central negro y tomar el centro. No es un gambito de verdad: el peón casi siempre se recupera.
+Desarrollo: Nc3, Nf3, Bg5 o Bf4, e3. Torres a c1 y d1.
+Opciones principales: sostener d5 con ...e6 (rehusado) o ...c6 (Eslava), o tomar con ...dxc4 (aceptado).
+La pieza problemática de las negras es el alfil de casillas blancas. Planea cómo sacarlo.
+#13 Gambito de Dama Aceptado
+Recupera el peón con e3 y Bxc4, o toma el centro con e4.
+Después de e3 y Bxc4 desarrolla rápido y juega por e4 o por un peón d aislado con piezas activas.
+Toma en c4, pero no intentes quedarte el peón. Usa el tiempo para desarrollar: ...Nf6, ...e6, ...c5, ...a6.
+Ataca d4 con ...c5 para liberar tu juego.
+Negras: defender el peón con ...b5 es un error: 1.d4 d5 2.c4 dxc4 3.e3 b5? 4.a4 c6 5.axb5 cxb5 6.Qf3 gana la torre de a8.
+Blancas: e4 inmediato puede permitir ...e5, y las negras consiguen buen juego.
+#14 Gambito de Dama Rehusado
+Esquema típico: Nc3, Bg5 (clavada), e3, Nf3, Rc1, Bd3. Presión en la columna c y d5.
+Bg5 clava el caballo de f6 y aumenta la presión sobre d5; Rc1 mira a c7.
+Un plan común es cambiar en d5 y jugar el ataque de minorías (mira la variante del cambio).
+Sólido y fiable. Desarrolla ...Nf6, ...Be7, ...O-O, ...Nbd7.
+Las rupturas liberadoras son ...c5 y ...e5. Sin una de ellas las negras quedan pasivas.
+El alfil de c8 es la pieza problemática: sácalo con ...b6 y ...Bb7, o tras ...dxc4 y ...e5.
+Trampa del Elefante (truco de las negras): 1.d4 d5 2.c4 e6 3.Nc3 Nf6 4.Bg5 Nbd7 5.cxd5 exd5 6.Nxd5?? Nxd5! 7.Bxd8 Bb4+ 8.Qd2 Bxd2+ 9.Kxd2 Kxd8 y las negras tienen una pieza de más. El peón de d5 solo parece suelto.
+Blancas: Bg5 con el caballo de dama aún en b1 puede permitir ideas con ...Bb4+; conoce tu orden de jugadas.
+#15 Gambito de Dama, variante del cambio
+El plan clásico: ataque de minorías. Rb1, b4, a4 y b5 para crear un peón débil en c6 tras ...cxb5 o bxc6.
+Esquema típico: Bg5, e3, Bd3, Qc2, Nge2 o Nf3, O-O.
+O f3 y e4 para avanzar en el centro cuando te enrocas corto con Nge2.
+Juega en el flanco de rey: caballo a e4, ideas con ...f5, torres a la columna e.
+Tu alfil de casillas blancas tiene ahora la diagonal c8-h3; cámbialo si puedes con ...Bf5 por el alfil bueno blanco.
+Responde al ataque de minorías con ...a6 o ...b6, según dónde prefieras la debilidad.
+#16 Gambito de Dama, defensa Ortodoxa
+Desarrolla e3, Nf3, Rc1, Bd3. Presión sobre c7 y d5.
+No juegues Bxf6 demasiado pronto; la pareja de alfiles puede importar.
+Alivia la presión con ...h6, ...Ne4 o la idea de Lasker de cambiar piezas.
+Prepara ...c5, o ...dxc4 seguido de ...e5.
+#17 Defensa Eslava
+Esquema típico: Nf3, Nc3, e3 o a4 contra ...dxc4 y ...b5.
+Contra ...Bf5, Qb3 atacando b7 es una idea habitual.
+Mantén libre el alfil de casillas blancas: desarróllalo con ...Bf5 o ...Bg4 antes de ...e6.
+...dxc4 seguido de ...b5 es posible aquí, porque ...c6 apoya b5.
+Negras: después de ...Bf5 vigila b7 cuando la dama blanca va a b3.
+#18 Semieslava
+Líneas muy agudas (Botvinnik, Moscú) o más tranquilas con e3. Ten claro lo que quieres.
+El avance e4 es típico en cuanto las blancas están desarrolladas.
+Estructura sólida; ...dxc4 con ...b5 y ...Bb7 (Merano) da juego activo en el flanco de dama.
+El alfil de c8 va a b7 después de ...b5.
+#19 Contragambito Albin
+Toma el peón con dxe5 y desarrolla Nf3, g3, Bg2, Nbd2. Gana el peón de d4 más tarde.
+Evita e3 demasiado pronto: el peón de d4 puede capturar en e3 con trucos.
+Después de 3.dxe5 d4 el peón de d4 aprieta a las blancas. Desarrolla ...Nc6, ...Bg4/...Be6, ...Qd7, ...O-O-O.
+Las negras buscan desarrollo rápido y ataque.
+Trampa de Lasker: 1.d4 d5 2.c4 e5 3.dxe5 d4 4.e3? Bb4+ 5.Bd2 dxe3! 6.Bxb4?? exf2+ 7.Ke2 fxg1=N+! gana.
+Blancas: no dejes que el peón de d4 sea un monstruo; juega Nf3, g3, Bg2 y Nbd2-b3 para atacarlo.
+#20 Defensa Chigorin
+cxd5 Qxd5 e3 y Nf3; o Nf3 y Nc3. Gana tiempo contra la dama negra si puedes.
+Juego activo de piezas: ...Bg4 para clavar y presionar d4, con la ruptura ...e5.
+Las negras ceden el centro a cambio de piezas activas.
+#21 Apertura Italiana
+Bc4 apunta a f7, el punto más débil del campo negro.
+Dos planes: construir despacio con c3 y d3 (Giuoco Pianissimo), o centro rápido con c3 y d4.
+Respuestas principales: 3...Bc5 (Giuoco Piano), 3...Nf6 (Dos Caballos) o 3...Be7 (Húngara, sólida).
+Mantén f7 bien defendido y enrócate pronto.
+Trampa de Blackburne: 1.e4 e5 2.Nf3 Nc6 3.Bc4 Nd4!? 4.Nxe5? Qg5! 5.Nxf7?? Qxg2 6.Rf1 Qxe4+ 7.Be2 Nf3#. Las blancas deben enrocarse sin más o jugar c3.
+Negras: tras ...Bc5 y ...d6 tempranos puedes perder f7 si llega Ng5 y no estás atento.
+#22 Giuoco Piano
+c3 prepara d4 para formar un centro fuerte ganando tiempo sobre el alfil de c5.
+O d3 con construcción lenta: Nbd2-f1-g3, h3, Re1, a4.
+Los dos bandos apuntan a f7/f2. Desarrolla ...Nf6, ...d6, ...O-O.
+Si las blancas juegan c3 y d4, prepárate para contragolpear con ...d5.
+#23 Giuoco Pianissimo
+Maniobras lentas: O-O, Re1, Nbd2-f1-g3, h3, a4 para ganar espacio en el flanco de dama, y d4 cuando estés listo.
+Bb3 y Bc2 ponen el alfil a salvo de ...Na5.
+Vigila la clavada ...Bg4 contra tu caballo de f3; h3 la impide.
+Refleja los planes: ...d6, ...O-O, ...a6, ...Ba7, ...h6, ...Re8.
+...Na5 para cambiar el fuerte alfil blanco de c4/b3.
+Juega ...d5 cuando las piezas blancas no puedan castigarlo.
+#24 Italiana, línea principal con c3 y d4
+Después de 5...exd4 6.cxd4 Bb4+ juega 7.Bd2 para una partida tranquila o 7.Nc3 (Møller) para complicaciones agudas.
+El objetivo es el gran centro con peones en e4 y d4.
+Responde al centro enseguida: después de 6.cxd4 Bb4+ 7.Bd2 Bxd2+ 8.Nbxd2 juega 8...d5! para romper el centro blanco.
+No dejes que las blancas jueguen gratis e5 y d5; te aprieta mucho.
+Negras: con juego pasivo, e5 echa al caballo de f6 y d5 al de c6; golpea primero con ...d5.
+#25 Gambito Evans
+b4 da un peón para jugar c3 y d4 ganando tiempo sobre el alfil.
+Sigue con c3, d4, O-O, Qb3 contra f7 y desarrollo rápido.
+Toma con ...Bxb4 y retrocede con ...Ba5 después de c3. Prepárate para devolver el peón.
+...d6 y el desarrollo sólido neutralizan el ataque.
+Negras: tomar más peones con ...exd4 y ...dxc3 suele dar a las blancas una ventaja de desarrollo aplastante.
+#26 Defensa de los Dos Caballos
+4.Ng5 ataca f7 directamente, 4.d4 abre el centro, 4.d3 es la opción tranquila.
+Después de 4.Ng5 d5 5.exd5 las negras eligen entre ...Na5 (línea principal) y ...Nxd5 (arriesgado).
+Ataca e4 en vez de defender pasivamente.
+Después de 4.Ng5 d5 5.exd5 Na5 las negras dan un peón por desarrollo y ataque al alfil blanco.
+Negras: 5...Nxd5 permite el Fegatello (6.Nxf7) o el más fuerte Ataque Lolli (6.d4).
+#27 Dos Caballos, línea principal con 4.Ng5
+Después de 6.Bb5+ c6 7.dxc6 bxc6 retira el alfil (líneas con Be2 o Qf3). Tienes un peón de más, pero vas atrasado en desarrollo.
+Primero consolida, luego usa el peón de más.
+Tienes un peón de menos, pero consigues desarrollo rápido y ataque al caballo y al alfil blancos.
+Juega ...h6 y ...e4 para echar al caballo y ganar espacio.
+#28 Ataque Fegatello
+Después de 6...Kxf7 7.Qf3+ Ke6 8.Nc3 el rey negro está en el centro. Ataca el caballo clavado de d5 con todo: Nc3, O-O, Re1 y d4.
+Sigue dando jaques solo si traen nuevas piezas al juego.
+Defenderse es posible, pero muy difícil en una partida de 10 minutos. Mejor evitarlo: juega 5...Na5 en vez de 5...Nxd5.
+#29 Contraataque Traxler
+Lo más seguro es 5.Bxf7+ Ke7 6.Bb3 (o Bd5) y luego resolver las complicaciones. 5.Nxf7 Bxf2+ es salvaje.
+Conoce la línea o evita Ng5 con 4.d3.
+Las negras ignoran f7 y atacan f2. Muy agudo; juégalo solo si conoces las líneas.
+#30 Defensa Húngara
+Toma el centro con d4. Las negras están sólidas pero pasivas.
+Esquema sólido con ...d6, ...Nf6, ...O-O. Evita líneas agudas, pero da espacio a las blancas.
+#31 Gambito de Rey Aceptado
+Juega Nf3 para impedir ...Qh4+, luego d4 y Bxf4 para recuperar el peón con un gran centro.
+Tras el enroque se abre la columna f para tu torre; f7 es el objetivo.
+No avances los peones antes de sacar tus piezas.
+...g5 conserva el peón pero debilita tu flanco de rey; ...d5 o ...Nf6 con ...d5 devuelve el peón por desarrollo rápido.
+Ataca e4 y el centro en vez de aferrarte a f4.
+Blancas: Bc4 antes de d4 permite a las negras conservar el peón con ...g5; si ya se jugó ...Nc6, es más limpio 4.d4 primero.
+#32 Gambito de Rey con ...Nc6
+Sigue con Nf3; después de ...exf4 juega d4 y Bxf4. El centro es la razón de ser de f4.
+Evita fxe5 Nxe5 pronto, que da gratis a las negras un caballo central.
+...exf4 pasa al gambito aceptado; ...d6 o ...Bc5 lo mantiene rehusado.
+#33 Contragambito Falkbeer
+exd5 es la respuesta principal; después de ...e4 juega d3 para deshacer el peón avanzado.
+Golpea enseguida en el centro; el peón de e4 aprieta a las blancas si está apoyado.
+#34 Gambito de Rey Rehusado, clásico
+No tomes aún en e5: fxe5?? Qh4+ gana. Juega primero Nf3.
+Prepara c3 y d4 para cerrar el paso al alfil de c5.
+El alfil de c5 dificulta el enroque corto blanco. Déjalo ahí.
+Blancas: 3.fxe5?? Qh4+ 4.g3 Qxe4+ gana la torre de h1.
+#35 Apertura Vienesa
+Nc3 guarda f4 en reserva (Gambito Vienés) o juega Bc4 contra f7.
+Contra ...Nf6, f4 golpea en el centro.
+...Nf6 y ...d5 es la respuesta activa; ...Bc5 y ...Nc6 es sólida.
+#36 Apertura Española
+Bb5 ataca al defensor de e5. El plan es construir despacio: O-O, Re1, c3, d4.
+Mantén el alfil de casillas blancas (retirado a a4, b3, c2) apuntando al flanco de rey.
+La ruta del caballo Nbd2-f1-g3 es típica.
+Respuestas principales: 3...a6 (Morphy), 3...Nf6 (Berlinesa).
+Las negras suelen ganar espacio con ...a6, ...b5 y juegan ...d6, ...Be7, ...O-O.
+Blancas: Bxc6 y Nxe5 aún no gana un peón mientras ...Qd4 o ...Qg5 dé un doble ataque.
+#37 Española, defensa Morphy
+Ba4 mantiene la presión; Bxc6 (variante del cambio) da a las negras un peón doblado.
+Línea principal: Ba4 Nf6 O-O Be7 Re1 b5 Bb3 d6 c3 O-O h3, y luego d4.
+...b5 hace retroceder al alfil; ...Na5 lo cambia más tarde.
+Juega ...d6, ...Be7, ...O-O y un plan en el flanco de dama con ...c5.
+Trampa del Arca de Noé (truco de las negras): si el alfil blanco está en b3 tras ...a6, ...b5, ...c5-c4 puede atraparlo.
+#38 Española, variante del cambio
+Diste el alfil para estropear los peones negros. Busca el final: tu mayoría del flanco de rey está sana, la negra del flanco de dama está paralizada.
+Tienes la pareja de alfiles. Mantén las piezas activas y evita finales sencillos.
+#39 Española, defensa Berlinesa
+O-O y Re1 o d3 son las opciones principales; las líneas con Nxe5 llevan al final berlinés.
+Sólida y difícil de romper. En el final berlinés las negras tienen la pareja de alfiles y deben usar bien el rey.
+#40 Apertura Escocesa
+Abre el centro enseguida. Después de ...exd4 Nxd4 desarrolla rápido y usa el espacio.
+Contra ...Nf6, e5 puede echar al caballo.
+Contragolpea con ...Nf6 o ...Bc5. Después de Nxc6 bxc6 tus peones centrales ganan movilidad con ...d5.
+#41 Defensa Petrov
+Después de Nxe5 d6 vuelve con Nf3 y solo entonces toma en e4.
+Simétrica y sólida. No copies a ciegas las jugadas blancas.
+Negras: 3.Nxe5 Nxe4? 4.Qe2! Nf6?? 5.Nc6+ gana la dama con jaque a la descubierta. Juega primero 3...d6.
+#42 Defensa Philidor
+d4 toma el centro; las negras quedan algo pasivas. Desarrolla con naturalidad y usa el espacio.
+Sólida pero apretada. Sostén e5 con ...Nd7, ...Ngf6, ...Be7.
+Mate de Légal: 1.e4 e5 2.Nf3 d6 3.Bc4 Bg4 4.Nc3 g6? 5.Nxe5! Bxd1?? 6.Bxf7+ Ke7 7.Nd5# - una clavada no siempre es una clavada.
+#43 Defensa Caro-Kann
+Después de d4 d5 elige entre avance (e5), cambio (exd5) y clásica (Nc3).
+El alfil negro de casillas blancas sale antes de ...e6, así que no cuentes con que sea pasivo.
+Después ...d5. Estructura sólida; desarrolla el alfil de casillas blancas a f5 o g4 antes de ...e6.
+Las rupturas son ...c5 y ...e5.
+#44 Caro-Kann con 2.f4
+Después de 2...d5 3.e5 tienes una estructura como la variante del avance con f4 apoyando e5; planea Nf3, d4 y espacio en el flanco de rey.
+3.exd5 cxd5 da a las negras juego fácil; mantener e4 con 3.d3 o 3.Nc3 es más ambicioso.
+2...d5 ataca e4 enseguida. Después de 3.e5 desarrolla ...Bf5, ...e6 y golpea con ...c5.
+El peón de f4 debilita las casillas negras del flanco de rey blanco y la diagonal e1-h4.
+#45 Caro-Kann, variante del avance
+Espacio en el flanco de rey; planes con Nf3, Be2, O-O, c3 o el agudo h4.
+Mantén apoyado el peón de e5.
+Primero ...Bf5, luego ...e6, ...c5 para atacar la cadena en d4.
+...Nd7, ...Ne7 y ...c5 es el esquema habitual.
+#46 Caro-Kann, variante del cambio
+Simétrica. Bd3, c3, Bf4 y presión sobre b7/h7 es lo típico (Panov con c4 es más agudo).
+Desarrolla ...Nc6, ...Nf6, ...Bg4 y usa la columna c semiabierta.
+#47 Caro-Kann, variante clásica
+Ng3 gana tiempo sobre el alfil; h4-h5 gana espacio y empuja el alfil a h7.
+Sólida: ...e6, ...Nd7, ...Ngf6, ...Be7, a menudo con enroque largo.
+#48 Defensa Francesa
+Después de d4 d5: avance (e5), cambio (exd5), Tarrasch (Nd2) o Nc3.
+El alfil negro de casillas blancas suele estar encerrado; mantenlo así.
+Después ...d5. Las negras atacan el centro con ...c5 y ...f6.
+El alfil de c8 es la pieza problemática: planea ...b6 y ...Ba6, o ...Bd7-b5.
+#49 Francesa, variante del avance
+Sostén d4 con c3 y Nf3; tienes espacio en el flanco de rey para atacar.
+No dejes caer d4 bajo la presión de ...c5, ...Nc6, ...Qb6.
+Ataca la base de la cadena: ...c5, ...Nc6, ...Qb6 y más tarde ...f6.
+Blancas: tras ...Qb6 y ...cxd4 no recaptures con cxd4 si ...Bb4+ gana material; conoce tu orden de jugadas.
+#50 Francesa, variante del cambio
+Simétrica y abierta. Desarrolla y juega por pequeñas ventajas; c4 la hace más aguda.
+El alfil de c8 está libre ahora. Igualas fácilmente con desarrollo natural.
+#51 Francesa, Winawer
+e5 y luego a3 fuerza ...Bxc3; tienes la pareja de alfiles y las casillas negras; Qg4 ataca g7.
+Da a las blancas un peón doblado con ...Bxc3 y ataca el flanco de dama con ...c5, ...Qa5, ...Nc6.
+#52 Francesa, Tarrasch
+Nd2 evita la clavada Winawer; el apoyo de c3 mantiene sólido d4.
+...c5 o ...Nf6 son las líneas principales; suele aparecer un peón d aislado.
+#53 Defensa Escandinava
+exd5 y, tras ...Qxd5, gana tiempo sobre la dama con Nc3.
+Desarrolla rápido: Nf3, d4, Bc4 o Be2, O-O.
+Después de ...Qxd5 Nc3 retira la dama a a5 o d6. Desarrolla ...c6, ...Nf6, ...Bf5 o ...Bg4.
+#54 Defensa Pirc
+Gran centro; agresivo con f4 (Ataque Austriaco) o Be3, Qd2, f3 y h4.
+Deja que las blancas formen el centro y luego atácalo con ...c5 o ...e5. El alfil de g7 hace el trabajo.
+#55 Defensa Alekhine
+e5 persigue al caballo; gana espacio, pero no te excedas.
+Atrae los peones hacia delante y luego atácalos con ...d6 y piezas.
+#56 Peón de Dama, 1...e6
+c4 lleva al Gambito de Dama Rehusado o a posiciones tipo Nimzo; e4 pasa a la Francesa.
+Flexible: después ...d5 o ...Nf6.
+Contra un e3 tranquilo, ...c5 es bueno, pero deja el peón en c5: ...c4 pronto se lo regala al alfil de f1.
+Negras: ...c5 y ...c4 contra e3 pierde el peón de c4 por Bxc4.
+#57 Sistema Londres
+Esquema: Bf4, e3, Nf3, c3, Bd3, Nbd2, O-O. Ne5 y la expansión en el flanco de rey son planes típicos.
+Vigila ...Qb6 atacando b2.
+...c5 y ...Qb6 apunta a b2; ...Bf5 o ...Bd6 para cambiar el fuerte alfil de f4.
+Blancas: ignorar b2 después de ...Qb6 pierde un peón; Qb3 o Qc1 lo defiende.
+#58 Sistema Colle
+Esquema: Bd3, O-O, Nbd2, c3, luego la ruptura e4. Aparecen ideas con Bxh7+ cuando las negras se enrocan corto.
+Desarrolla libremente; ...c5 y ...Nc6 presionan d4. Vigila e4 y el sacrificio clásico de alfil.
+#59 Defensa India de Rey
+Gran centro. En la variante clásica (Nf3, Be2, O-O), el plan blanco es avanzar en el flanco de dama con c5.
+Golpea con ...e5 o ...c5; con el centro cerrado, ataca en el flanco de rey con ...f5.
+#60 Defensa Nimzoindia
+Evita un peón doblado barato; Qc2 o e3 son las jugadas principales.
+Si las negras toman en c3, usa la pareja de alfiles.
+Clava y a menudo juega ...Bxc3 para dar a las blancas un peón doblado; luego lucha por e4 y la debilidad de c4.
+#61 Defensa India de Dama
+g3 y Bg2 disputan la gran diagonal; o a3 para impedir ...Bb4.
+...Bb7 controla e4; un esquema sólido y flexible.
+#62 Defensa Grünfeld
+Toma el centro con cxd5 Nxd5 e4; apoya d4 contra el alfil de g7.
+Deja que las blancas formen el centro y luego atácalo con ...c5, ...Nc6 y el alfil de g7.
+#63 Defensa Benoni
+Ventaja de espacio. Planes con e4 y el avance e5 en el centro.
+Mayoría en el flanco de dama y el alfil de g7; juega ...b5 y ...a6.
+#64 Defensa Holandesa
+g3 y Bg2 contra el peón de f5; o el agudo Gambito Staunton con e4.
+Controla e4; planes con ...Nf6, ...e6, ...d6/d5 (Stonewall) y juego en el flanco de rey.
+#65 Gambito Englund
+Acepta: dxe5. Desarrolla Nf3 y Bf4, pero vigila b2 después de ...Qe7 y ...Qb4+.
+Gambito dudoso; busca ...Nc6 y ...Qe7 para recuperar e5.
+Trampa Englund: 1.d4 e5 2.dxe5 Nc6 3.Nf3 Qe7 4.Bf4? Qb4+ 5.Bd2 Qxb2 6.Bc3 Bb4! 7.Qd2 Bxc3 8.Qxc3 Qc1#.
+#66 Apertura Inglesa
+Control de d5 desde el flanco; a menudo g3, Bg2, Nc3 y una Siciliana invertida después de ...e5.
+...e5 (Siciliana invertida), ...c5 (simétrica) o ...Nf6 pasando a esquemas contra 1.d4.

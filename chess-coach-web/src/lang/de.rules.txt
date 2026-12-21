@@ -1,0 +1,238 @@
+0|Schwache Grundreihe|Dein König stand auf der Grundreihe ohne Fluchtfeld. Gib dem König Luft (h6/h3) oder lass einen Turm auf der Grundreihe, bevor du Bauern vorrückst oder Material nimmst.
+1|Tausche die Damen, wenn du vorn liegst|Du standest klar auf Gewinn und der Damentausch war möglich. Liegst du vorn, zählt dein Mehrmaterial nach jedem Tausch mehr und sein Gegenspiel verschwindet. Nimm den Tausch an.
+2|Lose Figuren gehen verloren|Nach deinem Zug war eine deiner Figuren ungedeckt (oder von etwas Billigerem angegriffen) und er konnte sie einfach nehmen. Frag dich vor jedem Zug: Was lässt dieser Zug ungedeckt?
+3|Gabel zugelassen|Seine Antwort griff zwei deiner Figuren zugleich an. Prüfe, auf welche Felder seine Springer und seine Dame kommen, vor allem neben deinem König und deiner Dame.
+4|Fesselung zugelassen|Seine Antwort fesselte eine deiner Figuren an den König. Achte auf Figuren, die auf derselben Linie wie dein König stehen.
+5|Schau zuerst auf seine Schachs|Seine stärkste Antwort begann mit einem Schach. Sieh dir vor jedem Zug zuerst alle seine Schachs und Schlagzüge an.
+6|König in der Schusslinie|Dein König ging auf ein Feld, wo er mit Tempo Schach geben konnte. Halte den König von offenen Linien fern, solange Damen auf dem Brett sind.
+7|Bauer auf ein Feld, das er nicht hält|Dein Bauer ging auf ein Feld, das er öfter angreift, als du es deckst. Zähle Angreifer und Verteidiger, bevor du vorrückst.
+8|Erzwungenes Matt verpasst|Es gab ein erzwungenes Matt. Steht sein König offen, prüfe jedes Schach, auch die mit Opfer.
+9|Kostenloses Material verpasst|Er ließ etwas ungedeckt stehen und du konntest es nehmen. Geh bei jedem Zug seine Figuren durch: Ist etwas ungedeckt oder mehr wert als der Angreifer?
+10|Gabel verpasst|Du hattest einen Zug, der zwei seiner Figuren zugleich angreift. Suche Felder, von denen eine Figur König, Dame oder Turm gemeinsam trifft.
+11|Beantworte seine Drohung|Eine deiner Figuren war schon angegriffen und dein Zug hat nichts dagegen getan. Prüfe vor deinem eigenen Plan, was sein letzter Zug angreift.
+12|Spieß zugelassen|Seine Antwort stellte zwei deiner Figuren auf eine Linie: Die wertvolle vorn musste weg und die dahinter ging verloren. Halte König, Dame und Türme von gemeinsamen Linien mit deinen anderen Figuren fern.
+13|Abzugsangriff zugelassen|Seine Antwort zog eine Figur weg und öffnete den Angriff einer anderen. Achte auf Türme, Läufer und Dame, die hinter seinen eigenen Figuren stehen.
+14|Beende deine Entwicklung|Ein besserer Zug brachte eine weitere Figur ins Spiel. Bring in der Eröffnung alle Leichtfiguren heraus, bevor du etwas unternimmst.
+15|Achte auf Mattdrohungen|Nach deinem Zug konnte er dich mattsetzen oder Matt in einem Zug drohen. Frag dich vor jedem Zug: Wenn ich nichts tue, kann er mich mattsetzen? Eine Dame nahe deinem König ist die erste Warnung.
+16|Läuferopfer auf h7 zugelassen|Sein Läufer konnte sich auf h7 (h2) opfern, gefolgt von Ng5 und Qh5. Lass deinen Springer auf f6 (f3) oder halte ...h6 / ...g6 bereit, wenn sein Läufer auf deinen rochierten König zielt.
+17|Dame auf Bauernjagd|Deine Dame ging weit weg vom König, um einen Bauern zu holen, und seine Figuren nutzten die Zeit zum Angriff. Prüfe vorher, was er tun kann, während deine Dame fort ist.
+18|Gewinnschlag verpasst|Du standest besser und ein Schlagzug oder Schach hätte den Vorteil vergrößert. Liegst du vorn, sieh dir zuerst die Zwangszüge an: Dort steckt meist der Gewinn.
+19|Nimm mit der richtigen Figur zurück|Du hast mit der falschen Figur zurückgenommen. Vergleiche vorher die Möglichkeiten: Welche Figur steht danach am besten, und was hält Bauern und König sicher?
+20|Schachs, die nichts bringen|Dein Schach hat nichts erreicht: Sein König ging weg und deine Figur stand schlechter. Gib nur Schach, wenn es etwas gewinnt, Matt erzwingt oder eine weitere Figur zum Angriff bringt.
+21|Prüfe die Stellung vor dem Tausch|Dein Zug bot einen Tausch an und danach standest du schlechter (oft ein verlorenes Endspiel). Sieh dir vorher die Stellung an, die übrig bleibt: Wessen König ist aktiver, wessen Bauern sind schwächer?
+22|Seine Figuren sammeln sich bei deinem König|Seine Figuren zielten auf die Felder um deinen König. Hol einen Verteidiger, tausche einen seiner Angreifer oder antworte mit einer Gegendrohung, bevor du deinen Plan fortsetzt.
+23|Vermeide Patt|Du standest auf Gewinn, aber dein Zug ließ Patt zu. Hat sein König wenige Felder, prüfe, ob er nach deinem Zug noch einen Zug hat.
+24|Kämpfe um das Zentrum|Beginne mit einem Zentrumsbauern (e4/d4 oder e5/d5) oder einem Zug, der das Zentrum kontrolliert. Wer das Zentrum beherrscht, hat mehr Raum für seine Figuren.
+25|Springer vor Läufern|Springer haben weniger gute Felder als Läufer, also stelle sie zuerst auf (f3/c3, f6/c6). Warte mit den Läufern, bis du siehst, wo sie hingehören.
+26|Rochiere früh|Rochiere in den ersten 8 bis 10 Zügen, wenn sich das Zentrum öffnen kann. Ein König in der Mitte ist der häufigste Grund, warum Partien in der Eröffnung verloren gehen.
+27|Zieh keine Figur zweimal|In der Eröffnung zählt jedes Tempo. Ziehst du dieselbe Figur ohne guten Grund zweimal, entwickelt er umsonst eine Figur.
+28|Bring die Dame nicht früh heraus|Eine frühe Dame wird von Leichtfiguren gejagt, und jedes Mal bekommt er einen Entwicklungszug geschenkt.
+29|Entwickle mit Drohung|Greift ein Entwicklungszug auch etwas an, muss er reagieren und du gewinnst Zeit.
+30|Verbinde deine Türme|Die Eröffnung ist fertig, wenn deine Türme sich sehen: Leichtfiguren heraus, König rochiert, Dame weg von der Grundreihe.
+31|Keine Bauern nehmen, wenn du unentwickelt bist|Einen Bauern zu nehmen kostet Tempo. Liegst du in der Entwicklung zurück, kostet der Bauer oft mehr, als er wert ist.
+32|Wenige Bauernzüge|Mach nur die Bauernzüge, die deine Figuren befreien und um das Zentrum kämpfen. Jeder weitere Bauernzug ist ein verpasster Entwicklungszug.
+33|Blockiere deine Zentrumsbauern nicht|Ein Läufer auf d3 vor dem Bauern d2, oder auf d6 vor d7, hindert diesen Bauern daran, je das Zentrum zu stützen.
+34|Lass den f-Bauern anfangs stehen|Ein früher Zug mit dem f-Bauern öffnet die Diagonale zu deinem König (e1-h4 oder e8-h5) und schwächt f7/f2. Mach es nur, wenn es zum Plan gehört, wie im Königsgambit.
+35|Achte auf f7 und f2|In der Eröffnung wird f7 (f2) nur vom König gedeckt. Viele frühe Angriffe, etwa Bc4 mit Ng5 oder Qh5, zielen auf dieses Feld.
+36|Reagiere auf vorrückende Zentrumsbauern|Greift sein Bauer eine deiner Figuren an, entscheide schnell: zurückgehen, decken oder Gegenangriff. Ignoriere es nicht.
+37|Entwickle zum Zentrum hin|Ein Springer am Rand bringt Kummer und Schand. Ein Springer auf f3 kontrolliert doppelt so viele Felder wie einer auf h3.
+38|Tausche keine entwickelte Figur gegen eine unentwickelte|Tauschst du deine aktive Figur gegen eine, die er noch nicht gezogen hat, gibst du ihm das Tempo zurück.
+39|Erst seine Drohung, dann dein Plan|Prüfe vor deinem Eröffnungszug, was sein letzter Zug droht. Viele Eröffnungen gehen verloren, weil man den eigenen Plan spielt und seinen übersieht.
+40|Ein Gambit lebt von der Entwicklung|Nimmst du ein Gambit an, gib den Bauern zurück, wenn es nötig ist, um die Entwicklung zu beenden. Spielst du selbst ein Gambit, greif weiter an; der Bauer lohnt sich nur, solange die Initiative hält.
+41|Kenne die Ideen, nicht nur die Züge|Merk dir, warum jeder Eröffnungszug gespielt wird. Weicht er ab, sagt dir die Idee, was zu tun ist; der auswendig gelernte Zug nicht.
+42|Erkenne das Ende der Eröffnung|Ist die Entwicklung fertig, hör mit Eröffnungszügen auf. Mach einen Plan nach der Bauernstruktur.
+43|Rochiere auf die sichere Seite|Rochiere dorthin, wo deine Bauern noch nicht gezogen haben und seine Figuren nicht hinzielen.
+44|Schachs, Schlagzüge, Drohungen|Geh bei jedem Zug diese Reihenfolge durch: alle deine Schachs, alle Schlagzüge, alle Drohungen. Dann dasselbe für ihn.
+45|Springergabel|Ein Springer greift Felder der anderen Farbe an als der, auf der er steht. Suche Felder, von denen er König und Dame oder zwei Türme zugleich trifft.
+46|Bauerngabel|Ein Bauernzug, der zwei Figuren angreift, gewinnt Material, denn der Bauer ist der billigste Angreifer. Achte auf Figuren, die nebeneinander schräg vor einem Bauern stehen.
+47|Damengabel|Die Dame greift in acht Richtungen an. Ein Damenschach, das auch eine lose Figur trifft, ist einer der häufigsten Wege zum Materialgewinn.
+48|Absolute Fesselung|Eine an den König gefesselte Figur darf gar nicht ziehen. Greif sie mit weiteren Figuren an oder mit einem Bauern.
+49|Relative Fesselung|Eine an die Dame gefesselte Figur darf ziehen, aber es kostet etwas. Rechne nach, ob es sich lohnt.
+50|Spieß|Greif eine wertvolle Figur an, hinter der auf derselben Linie eine weniger wertvolle steht. Geht die vordere weg, nimmst du die hintere.
+51|Abzugsangriff|Eine Figur, die wegzieht, kann die Linie einer anderen öffnen. Die ziehende Figur bekommt einen Zug geschenkt, also lass auch sie etwas drohen.
+52|Abzugsschach|Das Abzugsschach ist der stärkste Abzugsangriff. Die ziehende Figur kann überall hin und sogar eine gedeckte Figur schlagen.
+53|Doppelschach|Beim Doppelschach muss der König ziehen. Dazwischenstellen oder Schlagen geht nicht, deshalb führt es überraschend oft zum Matt.
+54|Beseitige den Verteidiger|Ist eine Figur nur einmal gedeckt, schlage oder vertreibe den Verteidiger. Dann hängt die Figur.
+55|Überlastete Figur|Eine Figur, die zwei Dinge deckt, kann nur eine Aufgabe erfüllen. Greif das eine an, und das andere fällt.
+56|Ablenkung|Zwinge einen Verteidiger von seiner Aufgabe weg, oft mit einem Opfer oder Schach, und schlag dann dort zu, was er bewacht hat.
+57|Hinlenkung|Locke eine Figur (oft König oder Dame) mit einem Opfer auf ein schlechtes Feld und triff sie dort mit Gabel oder Spieß.
+58|Unterbrechung|Stelle eine Figur zwischen zwei seiner Figuren, damit sie sich nicht mehr decken.
+59|Zwischenzug|Prüfe vor dem Zurücknehmen, ob du einen Zwischenzug hast, meist ein Schach oder eine größere Drohung, der erst deine Stellung verbessert.
+60|Desperado|Eine Figur, die sowieso verloren geht, soll vorher noch so viel wie möglich mitnehmen.
+61|Gefangene Figur|Eine Figur ohne sichere Felder gewinnt man, indem man sie angreift. Läufer auf a7/h7 (a2/h2) und Springer am Rand sind klassische Opfer.
+62|Röntgenwirkung|Ein Turm oder eine Dame wirkt durch eine andere Figur auf derselben Linie hindurch. Auch ein Verteidiger hinter einer gegnerischen Figur zählt.
+63|Räumung|Zieh oder opfere deine eigene Figur, um ein Feld oder eine Linie für eine andere, stärkere Figur frei zu machen.
+64|Grundreihenmatt|Hat sein König keine Fluchtfelder und bewacht nur eine Figur die Grundreihe, kann ein Turm- oder Damenschach dort matt sein. Lenke diesen Wächter zuerst ab.
+65|Ersticktes Matt|Ein König, den die eigenen Figuren einsperren, kann von einem einzigen Springer mattgesetzt werden. Achte auf das Muster Qg8+ Rxg8 Nf7# mit dem König auf h8.
+66|Das klassische Läuferopfer|Bxh7+ gefolgt von Ng5+ und Qh5 funktioniert, wenn sein König kurz rochiert hat, sein Springer f6 verlassen hat und deine Dame und dein Springer schnell mitmachen können.
+67|Opfer auf f7/f2|Bxf7+ oder Nxf7 früh in der Partie zerrt seinen König heraus. Prüfe es immer, wenn nur der König f7 deckt.
+68|Batterie aus Dame und Läufer|Eine Dame hinter einem Läufer auf der Diagonale nach h7 (oder h2) ist eine Mattdrohung. Prüfe immer, ob h7 genug gedeckt ist.
+69|Turm auf der siebten Reihe|Ein Turm auf der siebten Reihe greift Bauern an und sperrt den König auf der achten ein. Zwei Türme dort bedeuten oft Matt oder Dauerschach.
+70|Mattnetz mit wenigen Figuren|Für ein Matt braucht man nicht viele Figuren. Zähle die Fluchtfelder seines Königs und sieh, welche deiner Figuren sie abdecken können.
+71|Zähle die Schlagzüge|Zähle vor einem Abtausch auf einem Feld die Angreifer, die Verteidiger und den Wert jeder Figur. Schlage zuerst mit der billigsten Figur.
+72|Suche eine zweite Drohung|Eine Drohung lässt sich abwehren. Zwei Drohungen zugleich gewinnen meist etwas. Verbinde Angriffe.
+73|Zwangszüge zuerst|Sieh dir beim Rechnen zuerst die Zwangszüge an: Sie begrenzen seine Antworten, sodass du die Variante leichter zu Ende siehst.
+74|Taktik rund um die Umwandlung|Ein Freibauer auf der siebten Reihe ist eine taktische Waffe. Lenke die Figur ab, die das Umwandlungsfeld blockiert, oder opfere, um den Weg frei zu machen.
+75|Unterverwandlung|Führt eine Dame zum Patt oder verpasst du damit eine Springergabel mit Schach, denk an Springer oder Turm.
+76|Dauerschach|Stehst du auf Verlust, suche eine Stellung, in der du ewig Schach geben kannst. Stehst du auf Gewinn, sorge dafür, dass er es nicht kann.
+77|Patt-Trick|Stehst du mit wenigen Figuren auf Verlust, bring deinen König in eine Lage ohne Züge und biete deine restlichen Figuren an.
+78|Greif den ungeschützten König an|Einen König ohne Bauernschutz kann man mit Schachs angreifen. Bring vorher mehr Figuren heran, damit die Schachs auch zu etwas führen.
+79|Erst eine Figur heranholen, dann Schach|Bei einer Königsjagd lässt ein zu frühes Schach den König entkommen. Bring zuerst eine weitere Figur in den Angriff.
+80|Damenopfer zum Matt|Folgt Matt, spielt Material keine Rolle. Prüfe Damenopfer, die den letzten Verteidiger seines Königs beseitigen.
+81|Zwickmühle|Ein Turm, der mit einem Läufer dahinter immer wieder Abzugsschach gibt, kann Zug für Zug Material einsammeln.
+82|Angriff auf der langen Diagonale|Ein Läufer auf der langen Diagonale (b2-g7 oder a1-h8), der auf einen rochierten König zielt, ist gefährlich, sobald der g-Bauer zieht oder der Springer f6/f3 verlässt.
+83|Die h-Linie öffnen|Hat sein König kurz rochiert und kommt dein Turm auf die h-Linie, kann ein Opfer auf h7 oder h4-h5 eine tödliche Linie öffnen.
+84|Bauernsturm bei entgegengesetzten Rochaden|Stehen die Könige auf verschiedenen Seiten, stürme schnell mit den Bauern gegen seinen König. Tempo zählt mehr als Material.
+85|Hängende Figur nach einem Tausch|Prüfe nach jedem Abtausch: Ist dadurch eine seiner (oder deiner) Figuren ungedeckt?
+86|Einmal gedeckt, zweimal angegriffen|Zähle: Greifst du eine Figur zweimal an und ist sie einmal gedeckt, kannst du sie gewinnen. Bring Angreifer heran, bevor du schlägst.
+87|Batterie auf einer Linie|Zwei Türme, oder Dame und Turm, auf einer Linie verstärken sich. Richte die Batterie auf eine gefesselte oder schwache Figur.
+88|Matt auf g7/g2 mit Dame und Läufer|Eine Dame, gestützt von einem Läufer auf der langen Diagonale, setzt auf g7 matt, wenn nichts das Feld deckt. Achte darauf, wenn sein Fianchettoläufer weg ist.
+89|Schwache Felder um den König|Ist der Läufer getauscht, der die Felder um seinen König schützt, greif diese Felder mit Dame und Springer an.
+90|Rechne bis zur ruhigen Stellung|Hör nicht mitten im Schlagabtausch auf zu rechnen. Geh weiter, bis die Stellung ruhig ist, und bewerte dann.
+91|Taktik entsteht aus guten Stellungen|Kombinationen entstehen, wenn deine Figuren aktiv und seine lose stehen. Findest du keine Taktik, verbessere deine schlechteste Figur.
+92|Prüfe nach seinem Zug neu|Frag dich nach jedem seiner Züge, was sich geändert hat: neue Angriffe, neue Verteidiger, neue offene Linien.
+93|Patzerkontrolle vor jedem Zug|Sieh dir das Brett von seiner Seite an, bevor du eine Figur berührst: Was kann er nach meinem Zug tun?
+94|Gib dem König Luft|Ist die Partie ruhig, gibt h3/h6 oder g3/g6 deinem König ein Fluchtfeld und verhindert Grundreihenmatts.
+95|Schwäche deine Königsbauern nicht ohne Grund|Jeder Bauernzug vor deinem König schafft Löcher. Mach sie nur, wenn es nötig ist.
+96|Behalte einen Verteidiger beim König|Ein Springer auf f3/f6 ist der beste Freund deines Königs. Überleg es dir zweimal, bevor du ihn tauschst oder wegziehst.
+97|Verteidige mit Tempo|Musst du verteidigen, suche einen Zug, der auch angreift.
+98|Tausche Angreifer, wenn du verteidigst|Wirst du angegriffen, tausche seine gefährlichsten Angreifer, vor allem die Dame.
+99|Gegenangriff statt passiver Verteidigung|Manchmal ist die beste Verteidigung eine Drohung an anderer Stelle, die größer ist als seine.
+100|Keine Panik, finde die echte Drohung|Greift er an, stelle genau fest, was er droht. Oft hält ein einziger genauer Zug alles auf.
+101|Decke Schwächen, bevor sie angegriffen werden|Einen schwachen Bauern oder ein schwaches Feld schützt man leichter im Voraus als unter Beschuss.
+102|Keine Figuren auf einer Linie mit deinem König|Steht ein Turm, ein Läufer oder die Dame auf einer Linie mit deinem König, lädst du zu Fesselungen und Spießen ein.
+103|Achte auf die langen Diagonalen|Damen und Läufer auf langen Diagonalen treffen Figuren am anderen Ende des Bretts. Prüfe sie bei jedem Zug.
+104|Halte deine Figuren gedeckt|Lose Figuren sind Ziele für Gabeln und Doppelangriffe. Wähle Felder, auf denen deine Figuren einander decken.
+105|Vorsicht vor seiner Dame in deinem Lager|Eine gegnerische Dame nahe deinem König schafft Mattdrohungen und Gabeln. Vertreibe oder tausche sie.
+106|Öffne keine Linien zu deinem eigenen König|Schlägst du dorthin, wohin seine Figuren zielen, kannst du Linien und Diagonalen für seinen Angriff öffnen.
+107|Wisse, wann du Material zurückgibst|Bringt dich ein Bauerngewinn unter schweren Angriff, ist es oft am besten, das Material zurückzugeben und den Angriff zu stoppen.
+108|Suche die Drohung in seinem letzten Zug|Frag dich nach jedem seiner Züge: Warum hat er das gespielt? Was greift er an?
+109|Bleib wachsam, wenn du auf Gewinn stehst|Gewonnene Stellungen gehen durch Nachlässigkeit verloren. Mach deine Patzerkontrolle weiter, gerade wenn es leicht aussieht.
+110|Erst dein König sicher, dann angreifen|Stelle sicher, dass nicht dein König in Gefahr ist, bevor du auf seinen losgehst.
+111|Verteidige nur im Endspiel mit dem König|Halte den König im Mittelspiel versteckt. Hol ihn im Endspiel heraus: Dann ist er eine starke Figur.
+112|Fessle dich nicht selbst|Ziehst du eine Figur vor deinen König auf eine Linie, die sein Turm, Läufer oder seine Dame erreicht, schaffst du selbst eine Fesselung.
+113|Verbessere deine schlechteste Figur|Siehst du weder Taktik noch Plan, suche deine am wenigsten aktive Figur und bring sie ins Spiel.
+114|Leite den Plan aus der Bauernstruktur ab|Die Bauern sagen dir, wo du spielen sollst: Greif dort an, wohin deine Bauern zeigen und wo du mehr Raum hast.
+115|Türme gehören auf offene Linien|Ein Turm auf einer Linie ohne Bauern beherrscht sie und kann auf die siebte Reihe eindringen. Besetze offene Linien zuerst.
+116|Halboffene Linien für Türme|Eine Linie, auf der nur sein Bauer steht, ist ein Ziel. Stell einen Turm dorthin und greif den Bauern an.
+117|Verdopple die Türme|Zwei Türme auf einer offenen Linie gewinnen meist die Kontrolle. Der vordere Turm kann eindringen.
+118|Springer brauchen Vorposten|Stell einen Springer auf ein Feld in seiner Hälfte, das seine Bauern nie angreifen können, am besten von deinem Bauern gestützt.
+119|Läufer brauchen offene Diagonalen|Läufer lieben offene Stellungen. Öffne die Stellung, wenn du die Läufer hast; halte sie geschlossen, wenn er sie hat.
+120|Vorteil des Läuferpaars|Zwei Läufer zusammen sind in offenen Stellungen stark. Tausche keinen davon ohne Grund gegen einen Springer.
+121|Guter und schlechter Läufer|Ein Läufer, den eigene Bauern auf seiner Farbe blockieren, ist schlecht. Stell deine Bauern auf die andere Farbe, oder tausche den schlechten Läufer.
+122|Raumvorteil|Mehr Raum heißt mehr Felder für deine Figuren. Hast du weniger Raum, tausche Figuren, um dich zu befreien.
+123|Schränke seine Figuren ein|Nimm seinen Figuren mit deinen Bauern Felder weg. Eine Figur mit wenigen Zügen ist fast so schlimm wie eine fehlende.
+124|Prophylaxe|Frag dich, was er als Nächstes will, und verhindere es, bevor du deinen eigenen Plan spielst.
+125|Schwache Felder|Ein Feld, das kein Bauer mehr decken kann, ist eine dauerhafte Schwäche. Besetze es mit einer Figur.
+126|Spiele dort, wo du stärker bist|Greif an, wo du mehr Figuren und Raum hast. Öffnest du die Stellung dort, wo er stärker ist, hilfst du ihm.
+127|Im Zweifel zentralisieren|Eine Figur im Zentrum erreicht beide Flügel. Zentralisieren ist selten falsch.
+128|Tausche, wenn du beengt stehst|Stehen sich deine Figuren im Weg, tausche ein paar. Jeder Tausch gibt den übrigen mehr Raum.
+129|Tausche nicht, wenn er beengt steht|Fehlt ihm der Raum, lass die Figuren auf dem Brett. Er soll mit seiner schlechten Stellung leben.
+130|Tausche seine guten Figuren, behalte deine|Vergleiche vor dem Tausch die beiden Figuren. Tausche seine aktivste gegen deine am wenigsten aktive.
+131|Initiative|Mach weiter Züge, auf die er reagieren muss. Sobald du aufhörst, übernimmt er.
+132|In offenen Stellungen zählt das Tempo|In offenen Stellungen entscheiden Entwicklung und Tempo. In geschlossenen darfst du langsam manövrieren.
+133|Öffne die Stellung bei Entwicklungsvorsprung|Ein Vorsprung in der Entwicklung vergeht. Öffne schnell Linien, bevor er aufholt.
+134|Halte es geschlossen, wenn du zurückliegst|Liegst du in der Entwicklung zurück, öffne die Stellung erst, wenn deine Figuren draußen sind.
+135|Zwei Schwächen|Eine Schwäche lässt sich verteidigen. Schaffe eine zweite auf der anderen Seite des Bretts, um seine Verteidigung zu überlasten.
+136|Keine Eile in besserer Stellung|Hat er kein Gegenspiel, verbessere dich in Ruhe. Eile gibt ihm Chancen.
+137|Zentralisiere die Dame mit Vorsicht|Die Dame ist im Zentrum am stärksten, aber nur, wenn seine Leichtfiguren sie nicht jagen können.
+138|Springer oder Läufer|Springer sind gut in geschlossenen Stellungen mit festen Bauern; Läufer sind gut in offenen Stellungen mit Bauern auf beiden Flügeln.
+139|Türme gehören hinter Freibauern|Türme stehen am besten hinter Freibauern, hinter deinen eigenen wie hinter seinen.
+140|Qualitätsopfer|Einen Turm für eine Leichtfigur zu geben kann sich lohnen, wenn es seine Bauern zerstört oder dir eine dominante Figur bringt.
+141|Aktivität vor Material|Eine aktive Figur kann mehr wert sein als ein Bauer. Klammere dich nicht an Material, wenn es dich alle Aktivität kostet.
+142|Ungleichfarbige Läufer helfen dem Angreifer|Mit ungleichfarbigen Läufern und weiteren Figuren steht der Angreifer stärker: Sein Läufer kann die Felder deines Läufers nicht decken.
+143|Minoritätsangriff|Mit Bauern a2/b2 gegen a7/b7/c7 (oder in der Abtauschvariante des Damengambits) rückst du den b-Bauern vor, um einen schwachen Bauern in seiner Struktur zu schaffen.
+144|Bauernhebel|Dein Plan läuft meist auf einen Bauernhebel hinaus (wie d4-d5, f4-f5, c4-c5). Bereite ihn mit Figuren vor und führe ihn dann aus.
+145|Kämpfe um ein Schlüsselfeld|Viele Stellungen drehen sich um ein Feld (wie d5 im Sizilianer). Zähle, wer es kontrolliert, und richte weitere Figuren darauf.
+146|Löse die Spannung nicht zu früh auf|Stehen sich Bauern gegenüber, hilft der, der zuerst schlägt, oft dem anderen bei der Entwicklung. Halte die Spannung, bis das Schlagen etwas bringt.
+147|Jeder Zug hat einen Zweck|Sag dir vor dem Zug in einem Satz, was er bewirkt. Gelingt das nicht, suche einen besseren.
+148|Erst bewerten, dann planen|Vergleiche Material, Königssicherheit, Figurenaktivität und Bauernstruktur. Der größte Unterschied sagt dir, was zu tun ist.
+149|Lass deine Figuren zusammenarbeiten|Figuren, die zusammenarbeiten, sind stärker als die Summe ihrer Teile. Richte sie auf dasselbe Ziel.
+150|Vermeide passive Figuren|Eine Figur, die nur verteidigt, ist eine halbe Figur. Suche Wege, aktiv zu verteidigen.
+151|Schlag zu, wo er sich gerade geschwächt hat|Jeder seiner Bauernzüge hinterlässt ein Loch. Sieh, wo deine Figuren es nutzen können.
+152|Erobere die siebte Reihe|Ein Turm oder eine Dame auf der siebten Reihe bindet seine Figuren. Strebe danach, sobald sich Linien öffnen.
+153|Isolierte Bauern sind im Endspiel schwach|Einen isolierten Bauern können nur Figuren decken. Tausche Figuren, wenn er einen hat.
+154|Ein isolierter Damenbauer gibt Aktivität|Hast du einen isolierten d-Bauern, lass die Figuren auf dem Brett und greif an; der Bauer gibt dir offene Linien und Vorposten auf e5/c5.
+155|Blockiere einen isolierten Bauern|Stell einen Springer auf das Feld vor seinem isolierten Bauern. Bauern können ihn nicht vertreiben und der Bauer steht still.
+156|Doppelbauern|Doppelbauern decken einander nicht und sind schwer zu nutzen. Aber sie öffnen auch eine Linie für deinen Turm.
+157|Rückständige Bauern|Ein Bauer, der nicht sicher vorrücken kann und keinen Nachbarn als Stütze hat, ist ein Ziel. Greif ihn an und besetze das Feld davor.
+158|Freibauern müssen laufen|Ein Freibauer wird mit jedem Schritt stärker. Stütze ihn mit Figuren und rücke ihn vor.
+159|Blockiere Freibauern|Halte seinen Freibauern mit einer Figur direkt davor auf, am besten mit einem Springer.
+160|Verbundene Freibauern|Zwei Freibauern nebeneinander sind sehr stark; sie decken einander und eine Figur allein hält sie nicht auf.
+161|Gedeckter Freibauer|Ein Freibauer, den ein anderer Bauer deckt, reicht oft zum Gewinn des Endspiels.
+162|Bauernketten: Greif die Basis an|Greif in einer Bauernkette den hintersten Bauern an; er hält den Rest zusammen.
+163|Hängende Bauern|Zwei Bauern nebeneinander auf c und d ohne Nachbarn sind stark, wenn sie vorrücken können, und schwach, wenn sie blockiert sind.
+164|Bauernmehrheit|Rücke dort vor, wo du mehr Bauern hast, um einen Freibauern zu bilden, vor allem im Endspiel.
+165|Rücke keine Bauern vor, die Felder decken|Ein Bauer, der vorrückt, bewacht die Felder hinter sich nicht mehr. Denk an die Löcher, die du hinterlässt.
+166|Bauerninseln|Je weniger Bauerninseln, desto besser. Jede Insel ist eine Gruppe, die für sich verteidigt werden muss.
+167|Feste Bauern auf der Farbe deines Läufers|Bauern, die auf der Farbe deines Läufers feststehen, machen ihn schlecht. Stimme deine Bauernzüge auf deine Läufer ab.
+168|Spiele dort, wohin die Bauern zeigen|Ist das Zentrum geschlossen, zeigt die Bauernkette, wo du angreifst: Weiß mit Bauern auf d4/e5 greift am Königsflügel an.
+169|Bauernduo im Zentrum|Zwei Bauern auf e4 und d4 (oder e5/d5) kontrollieren wichtige Felder. Stütze sie, bevor du einen vorrückst.
+170|Zu weit vorgerückte Bauern|Weit vorgerückte Bauern ohne Stütze werden zu Zielen. Rücke keine Bauern vor, denen deine Figuren nicht folgen können.
+171|Schaffe einen Freibauern|Suche im Endspiel einen Bauerntausch oder ein Bauernopfer, nach dem dir ein Freibauer bleibt.
+172|Entfernter Freibauer|Ein Freibauer weit weg von den anderen lockt seinen König fort, sodass dein König auf der anderen Seite seine Bauern holen kann.
+173|Springer auf der sechsten Reihe|Ein gestützter Springer auf der sechsten Reihe (d6/e6 für Weiß) lähmt seine Stellung.
+174|Springer brauchen eine Stütze|Ein weit vorgerückter Springer ohne Bauernstütze kann vertrieben werden. Stütze ihn mit einem Bauern.
+175|Läufer auf der langen Diagonale|Ein fianchettierter Läufer auf g2/b2 (g7/b7) drückt auf das Zentrum und die ferne Ecke.
+176|Läufer hinter Bauern|Ein Läufer ist aktiv, wenn deine Bauern auf der anderen Farbe stehen. Sonst ist er ein großer Bauer.
+177|Turmschwenk|Ein Turm kann über die dritte Reihe in den Angriff eingreifen (Re1-e3-g3/h3). Nutze das, wenn die Linien geschlossen sind.
+178|Als Erster auf der offenen Linie|Besetze die offene Linie, bevor er sie dir streitig macht. Der erste Turm gewinnt sie meist.
+179|Die Dame braucht Gesellschaft|Die Dame allein setzt selten matt. Bring zuerst andere Figuren heran.
+180|Greif nicht nur mit der Dame an|Ein Angriff mit der Dame allein wird mit Tempo abgewehrt. Setze sie zusammen mit Leichtfiguren oder Türmen ein.
+181|Der König kämpft im Endspiel mit|Sind die Damen getauscht, zentralisiere den König. Im Endspiel ist er etwa so viel wert wie eine Leichtfigur.
+182|Springer am Rand|Ein Springer auf der a- oder h-Linie kontrolliert nur die Hälfte seiner üblichen Felder. Bring ihn zurück zum Zentrum.
+183|Springerumgruppierungen dauern|Ein Springer braucht mehrere Züge über das Brett. Plane seinen Weg rechtzeitig.
+184|Läufer gegen Springer im Endspiel|Mit Bauern auf beiden Flügeln ist der Läufer besser. Mit Bauern auf einem Flügel ist der Springer oft gleichwertig.
+185|Zwei Türme gegen Dame|Zwei Türme, die zusammenarbeiten, können es mit einer Dame aufnehmen, vor allem gegen schwache Bauern.
+186|Turm gegen Leichtfigur|Ein Turm ist etwa zwei Bauern mehr wert als eine Leichtfigur. Gib ihn nicht ohne Ausgleich her.
+187|Dame gegen Turm und Leichtfigur|Turm, Leichtfigur und ein Bauer sind zusammen etwa so viel wert wie eine Dame, wenn sie gut zusammenarbeiten.
+188|Drei Leichtfiguren gegen Dame|Drei zusammenwirkende Leichtfiguren sind meist stärker als eine Dame.
+189|Aktiviere die Türme früh|Türme kommen oft als Letzte ins Spiel. Öffne Linien oder schwenke sie, um sie einzusetzen.
+190|Schlechte Figuren tauschen|Hast du eine Figur ohne Zukunft, tausche sie gegen eine seiner guten.
+191|Behalte die Damen, wenn du angreifst|Ein Angriff braucht die Dame. Greifst du an, vermeide den Damentausch.
+192|Keinen Läufer für einen Springer geben, wenn es geschlossen bleibt|Prüfe, ob sich die Stellung öffnet, bevor du Läufer gegen Springer tauschst. Bleibt sie geschlossen, ist der Springer oft besser.
+193|Aktiviere den König|Bring im Endspiel den König zum Zentrum und zu den Bauern. Jedes Tempo zählt.
+194|Opposition|Stehen sich die Könige im Bauernendspiel gegenüber, gewinnt oft der König, der nicht ziehen muss. Lerne die Opposition.
+195|Schlüsselfelder|Erreicht dein König im Bauernendspiel die Schlüsselfelder vor deinem Bauern, wandelt der Bauer um.
+196|Quadratregel|Zeichne ein Quadrat vom Bauern bis zur Umwandlungsreihe. Kann sein König hineintreten, holt er den Bauern ein.
+197|Turmendspiele sind oft remis|Viele Turmendspiele mit einem Mehrbauern sind remis. Halte deinen Turm aktiv, um zu gewinnen; verteidige aktiv, um remis zu halten.
+198|Turm hinter den Freibauern|Stell im Turmendspiel deinen Turm hinter Freibauern: hinter deine, um sie zu schieben, hinter seine, um sie aufzuhalten.
+199|Lucena-Stellung|Baue eine Brücke, um mit Turm und Bauer gegen Turm umzuwandeln: Turm auf die vierte Reihe, um deinen König vor Schachs zu schützen.
+200|Philidor-Stellung|Halte bei Turm gegen Turm und Bauer deinen Turm auf der dritten Reihe, bis der Bauer vorrückt, und gib dann Schach von hinten.
+201|Schneide den König ab|Schneide im Turmendspiel seinen König mit deinem Turm über eine Reihe oder Linie von den Bauern ab.
+202|Falscher Läufer|Läufer und Randbauer gewinnen nicht, wenn der Läufer das Umwandlungsfeld nicht kontrolliert und sein König die Ecke erreicht.
+203|Dame gegen Bauer auf der siebten Reihe|Die Dame gewinnt meist gegen einen Bauern auf der siebten Reihe, außer bei Rand- und Läuferbauern, wo Patt-Tricks remis halten können.
+204|Grundlegende Matts|Kenne König und Dame gegen König und König und Turm gegen König auswendig. Dränge den König mit Hilfe deines Königs an den Rand.
+205|Tausche Figuren, nicht Bauern, wenn du vorn liegst|Hast du mehr Material, tausche Figuren. Hast du weniger, tausche Bauern: Weniger Bauern bedeuten mehr Remischancen.
+206|Freibauer im Endspiel|Im Endspiel kann ein Freibauer mehr wert sein als eine Figur. Rücke ihn mit Hilfe des Königs vor.
+207|Keine Eile im gewonnenen Endspiel|Verbessere erst alle Figuren und rücke dann vor. Achte auf Patt-Tricks.
+208|Zugzwang|Im Endspiel kann der Zwang zu ziehen tödlich sein. Suche Stellungen, in denen jeder Zug seine Lage verschlechtert.
+209|Dreiecksmanöver|Nutze im Bauernendspiel drei Felder mit deinem König, um ein Tempo zu verlieren und ihm den Zug zu überlassen.
+210|Abdrängen|Dränge seinen König mit deinem König von den Bauern oder den Schlüsselfeldern ab.
+211|Springerendspiele ähneln Bauernendspielen|Springer sind langsam; Tempi zählen ist entscheidend. Ein entfernter Freibauer ist sehr stark.
+212|Ungleichfarbige Läufer: oft remis|Endspiele mit ungleichfarbigen Läufern und wenigen Bauern sind meist remis, selbst mit ein oder zwei Mehrbauern.
+213|Gleichfarbige Läufer: Lege Bauern fest|Lege bei gleichfarbigen Läufern seine Bauern auf der Farbe deines Läufers fest und greif sie dann an.
+214|Zwei verbundene Freibauern gegen Turm|Zwei verbundene Freibauern auf der sechsten Reihe gewinnen meist gegen einen Turm.
+215|Zähle die Tempi im Bauernwettlauf|Zähle vor einem Bauernwettlauf die Züge bis zur Umwandlung für beide Seiten, auch die Schachs danach.
+216|Damenendspiele: zentralisieren und Schach geben|Im Damenendspiel zählen eine zentralisierte Dame und ein geschützter König mehr als Bauern.
+217|Bauern auf einem Flügel helfen dem Verteidiger|Stehen alle Bauern auf einem Flügel, kann die stärkere Seite oft nicht gewinnen. Behalte Bauern auf beiden Flügeln, wenn du vorn liegst.
+218|Turm auf der siebten Reihe im Endspiel|Ein Turm auf der siebten Reihe schneidet den König ab und greift Bauern von der Seite an.
+219|Erst aktivieren, dann vorrücken|Sorge für einen aktiven König und Turm, bevor du Freibauern vorrückst. Ein einsamer Bauer wird eingesammelt.
+220|Erkenne remise Endspiele|Stehst du auf Verlust, steuere bekannte Remisstellungen an: falscher Läufer, ungleichfarbige Läufer, Turm gegen Turm mit allen Bauern auf einem Flügel.
+221|Matt mit Läufer und Springer|Läufer und Springer können mattsetzen, aber nur in einer Ecke von der Farbe des Läufers. Das braucht Übung.
+222|Verteidige Turmendspiele aktiv|Ein passiver Turm verliert. Halte deinen Turm aktiv, auch wenn es einen Bauern kostet.
+223|Teile dir die Zeit gut ein|Verwende in 10-Minuten-Partien deine Zeit für kritische Momente und spiele schnell in der Eröffnung und in einfachen Stellungen.
+224|Spiele nicht schnell, wenn du auf Gewinn stehst|Gewonnene Stellungen brauchen Sorgfalt. Nimm dir ein paar Sekunden mehr, um seine Schachs und Schlagzüge zu prüfen.
+225|Fang dich nach einem Fehler|Atme nach einem Patzer durch. Bewerte die neue Stellung neu; oft ist sie noch spielbar.
+226|Spiele die Stellung, nicht die Wertungszahl|Die Wertungszahl deines Gegners ändert das Brett nicht. Spiele den besten Zug, den du siehst.
+227|Mach es ihm schwer, wenn du schlechter stehst|Stehst du auf Verlust, schaffe Verwicklungen. Auch stärkere Spieler patzen unter Druck.
+228|Vereinfache, wenn du vorn liegst|Hast du mehr Material, wickle in ein Endspiel ab, von dem du weißt, dass es gewonnen ist.
+229|Hab einen festen Denkablauf|Bei jedem Zug: Was hat sich geändert, was droht er, was sind meine Kandidatenzüge, Patzerkontrolle.
+230|Kandidatenzüge|Nenne zwei oder drei Kandidatenzüge, bevor du rechnest. Verlieb dich nicht in die erste Idee.
+231|Vertraue deiner Vorbereitung|Spiele in Eröffnungen, die du kennst, deine Züge. Spare Zeit für das Mittelspiel.
+232|Lerne aus Niederlagen|Suche nach einer Niederlage den Moment, in dem die Partie kippte. Eine Lehre pro Partie genügt.
+233|Spiele nicht auf Autopilot|Auch selbstverständliches Zurücknehmen verdient einen kurzen Blick auf einen besseren Zwischenzug.
+234|Umgang mit Zeitnot|Halte die Stellung in Zeitnot einfach und sicher. Vermeide Verwicklungen, die du nicht berechnen kannst.
+235|Ein Remis ist keine Niederlage|Ist die Stellung ausgeglichen und einfach, ist ein Remis in Ordnung. Wer überzieht, verliert Partien.
+236|Pausen zwischen den Partien|Ärgert dich eine Niederlage, mach eine Pause. Wer frustriert spielt, verliert noch mehr.
+237|Gib erst auf, wenn es hoffnungslos ist|Auf Vereinsniveau übersehen Gegner oft den Gewinn. Spiele weiter, solange es Tricks gibt.

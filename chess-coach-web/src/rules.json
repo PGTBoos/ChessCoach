@@ -1,0 +1,1909 @@
+{
+  "_comment": "Advice rules. 'detector': true means detectors.py has a function with this id. The others are reference rules, ready for a detector or positional feature later. 'my_ideas' can hold numbers from your own tactics document.",
+  "rules": [
+    {
+      "id": "back_rank",
+      "category": "Safety",
+      "title": "Back rank weakness",
+      "advice": "Your king sat on the back rank without an escape square. Before pushing pawns or grabbing material, give the king air (h6/h3) or keep a rook on the back rank.",
+      "detector": true,
+      "my_ideas": []
+    },
+    {
+      "id": "trade_when_ahead",
+      "category": "Strategy",
+      "title": "Trade queens when ahead",
+      "advice": "You were clearly winning and a queen trade was on the board. When ahead, every trade makes your extra material count for more and removes his counterplay. Take the trade.",
+      "detector": true,
+      "my_ideas": []
+    },
+    {
+      "id": "loose_piece",
+      "category": "Safety",
+      "title": "Loose pieces drop off",
+      "advice": "After your move one of your pieces was undefended (or attacked by something cheaper) and he could simply take it. Before moving, ask: what does this move leave unprotected?",
+      "detector": true,
+      "my_ideas": []
+    },
+    {
+      "id": "fork_allowed",
+      "category": "Safety",
+      "title": "Fork allowed",
+      "advice": "His reply attacked two of your pieces at once. Check the squares his knights and queen can jump to, especially next to your king and queen.",
+      "detector": true,
+      "my_ideas": []
+    },
+    {
+      "id": "pin_allowed",
+      "category": "Safety",
+      "title": "Pin allowed",
+      "advice": "His reply pinned one of your pieces to your king. Watch pieces standing on the same line as your king.",
+      "detector": true,
+      "my_ideas": []
+    },
+    {
+      "id": "checks_first",
+      "category": "Safety",
+      "title": "Look at his checks first",
+      "advice": "His strongest reply started with a check. Before every move, look at all his checks and captures first.",
+      "detector": true,
+      "my_ideas": []
+    },
+    {
+      "id": "king_walk",
+      "category": "Safety",
+      "title": "King into the line of fire",
+      "advice": "Your king moved to a square where he could check it with tempo. Keep the king away from open lines while queens are on the board.",
+      "detector": true,
+      "my_ideas": []
+    },
+    {
+      "id": "pawn_to_attacked_square",
+      "category": "Safety",
+      "title": "Pawn pushed onto a square it can't hold",
+      "advice": "Your pawn went to a square that he attacks more often than you defend it. Count attackers and defenders before pushing.",
+      "detector": true,
+      "my_ideas": []
+    },
+    {
+      "id": "missed_mate",
+      "category": "Tactics",
+      "title": "Missed forced mate",
+      "advice": "There was a forced mate. When his king is exposed, look at every check, including the ones that sacrifice material.",
+      "detector": true,
+      "my_ideas": []
+    },
+    {
+      "id": "missed_free_material",
+      "category": "Tactics",
+      "title": "Missed free material",
+      "advice": "He left something loose and you could take it. Each move, scan his pieces: is anything undefended or worth more than what attacks it?",
+      "detector": true,
+      "my_ideas": []
+    },
+    {
+      "id": "missed_fork",
+      "category": "Tactics",
+      "title": "Missed fork",
+      "advice": "You had a move that attacked two of his pieces at once. Look for squares where one piece hits king, queen or rook together.",
+      "detector": true,
+      "my_ideas": []
+    },
+    {
+      "id": "ignored_threat",
+      "category": "Safety",
+      "title": "Answer his threat",
+      "advice": "One of your pieces was already under attack and your move didn't deal with it. Before your own plan, check what his last move attacks.",
+      "detector": true,
+      "my_ideas": []
+    },
+    {
+      "id": "skewer_allowed",
+      "category": "Safety",
+      "title": "Skewer allowed",
+      "advice": "His reply lined up two of your pieces: the valuable one in front had to move and the one behind fell. Keep king, queen and rooks off shared lines with your other pieces.",
+      "detector": true,
+      "my_ideas": []
+    },
+    {
+      "id": "discovered_attack_allowed",
+      "category": "Safety",
+      "title": "Discovered attack allowed",
+      "advice": "His reply moved one piece and uncovered an attack by another. Watch his rooks, bishops and queen standing behind his own pieces.",
+      "detector": true,
+      "my_ideas": []
+    },
+    {
+      "id": "develop_your_pieces",
+      "category": "Opening principles",
+      "title": "Finish your development",
+      "advice": "A better move brought another piece into play. In the opening, get every minor piece out before starting operations.",
+      "detector": true,
+      "my_ideas": []
+    },
+    {
+      "id": "mate_threat_allowed",
+      "category": "Safety",
+      "title": "Watch for mate threats",
+      "advice": "After your move he could mate you, or threaten mate in one. Before every move, ask: if I do nothing, can he mate me? Queens close to your king are the first warning.",
+      "detector": true,
+      "my_ideas": []
+    },
+    {
+      "id": "greek_gift_allowed",
+      "category": "Safety",
+      "title": "Greek gift allowed",
+      "advice": "His bishop could sacrifice on h7 (h2) and his knight and queen follow with Ng5 and Qh5. Keep your f6 (f3) knight home or have ...h6 / ...g6 ready when his bishop aims at your castled king.",
+      "detector": true,
+      "my_ideas": []
+    },
+    {
+      "id": "queen_pawn_grab",
+      "category": "Safety",
+      "title": "Queen pawn grab",
+      "advice": "Your queen went far from your king to grab a pawn, and his pieces used the time to attack. Before grabbing, check what he can do while your queen is away.",
+      "detector": true,
+      "my_ideas": []
+    },
+    {
+      "id": "missed_winning_move",
+      "category": "Tactics",
+      "title": "Missed a winning blow",
+      "advice": "You were better and a capture or check would have increased the advantage. When ahead, look first at the forcing moves: that is where the win usually is.",
+      "detector": true,
+      "my_ideas": []
+    },
+    {
+      "id": "recapture_right_piece",
+      "category": "Tactics",
+      "title": "Recapture with the right piece",
+      "advice": "You took back with the wrong piece. Before recapturing, compare the options: which piece is best placed afterwards, and which recapture keeps your pawns and king safe?",
+      "detector": true,
+      "my_ideas": []
+    },
+    {
+      "id": "pointless_check",
+      "category": "Tactics",
+      "title": "Checks that lead nowhere",
+      "advice": "Your check didn't achieve anything: his king stepped away and your piece was worse placed. Check only when it wins something, forces mate, or brings another piece into the attack.",
+      "detector": true,
+      "my_ideas": []
+    },
+    {
+      "id": "trade_into_worse",
+      "category": "Strategy",
+      "title": "Check the position before trading",
+      "advice": "Your move offered a trade, and after it your position was worse (often a lost endgame). Before trading, look at the position that remains: whose king is more active, whose pawns are weaker?",
+      "detector": true,
+      "my_ideas": []
+    },
+    {
+      "id": "king_under_fire",
+      "category": "Safety",
+      "title": "His pieces gather at your king",
+      "advice": "His pieces were aiming at the squares around your king. Bring a defender, trade one of his attackers, or break the attack with a counter-threat before going on with your plan.",
+      "detector": true,
+      "my_ideas": []
+    },
+    {
+      "id": "avoid_stalemate",
+      "category": "Endgame",
+      "title": "Avoid stalemate",
+      "advice": "You were winning, but your move allowed a stalemate. When his king has few squares, check that he still has a legal move after yours.",
+      "detector": true,
+      "my_ideas": []
+    },
+    {
+      "id": "fight_for_the_center",
+      "category": "Opening principles",
+      "title": "Fight for the center",
+      "advice": "Start with a center pawn (e4/d4 or e5/d5) or a move that controls the center. The side with more central control gets more room for its pieces.",
+      "detector": true,
+      "my_ideas": []
+    },
+    {
+      "id": "knights_before_bishops",
+      "category": "Opening principles",
+      "title": "Knights before bishops",
+      "advice": "Knights have fewer good squares than bishops, so place them first (f3/c3, f6/c6). Wait with the bishops until you see where they belong.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "castle_early",
+      "category": "Opening principles",
+      "title": "Castle early",
+      "advice": "Castle within the first 8 to 10 moves when the center can open. A king in the middle is the most common reason games are lost in the opening.",
+      "detector": true,
+      "my_ideas": []
+    },
+    {
+      "id": "don_t_move_a_piece_twice",
+      "category": "Opening principles",
+      "title": "Don't move a piece twice",
+      "advice": "In the opening every tempo counts. Moving the same piece twice without a good reason lets him develop a piece for free.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "don_t_bring_the_queen_out_early",
+      "category": "Opening principles",
+      "title": "Don't bring the queen out early",
+      "advice": "An early queen gets chased by minor pieces, and every chase gives him a free developing move.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "develop_with_a_threat",
+      "category": "Opening principles",
+      "title": "Develop with a threat",
+      "advice": "When a developing move also attacks something, he has to react and you gain time.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "connect_your_rooks",
+      "category": "Opening principles",
+      "title": "Connect your rooks",
+      "advice": "The opening is done when your rooks see each other: minor pieces out, king castled, queen off the back rank.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "don_t_grab_pawns_while_undeveloped",
+      "category": "Opening principles",
+      "title": "Don't grab pawns while undeveloped",
+      "advice": "Taking a pawn costs tempo. If you are behind in development, the pawn often costs more than it is worth.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "limit_pawn_moves",
+      "category": "Opening principles",
+      "title": "Limit pawn moves",
+      "advice": "Make only the pawn moves needed to free your pieces and fight for the center. Every extra pawn move is a developing move missed.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "don_t_block_your_center_pawns",
+      "category": "Opening principles",
+      "title": "Don't block your center pawns",
+      "advice": "A bishop on d3 in front of the d2 pawn, or on d6 in front of d7, stops that pawn from ever supporting the center.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "leave_the_f_pawn_alone_early",
+      "category": "Opening principles",
+      "title": "Leave the f-pawn alone early",
+      "advice": "Moving the f-pawn early opens the diagonal to your king (e1-h4 or e8-h5) and the f7/f2 square. Only do it when it is part of the plan, like the King's Gambit.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "watch_f7_and_f2",
+      "category": "Opening principles",
+      "title": "Watch f7 and f2",
+      "advice": "In the opening f7 (f2) is only guarded by the king. Many early attacks, like Bc4 with Ng5 or Qh5, target that square.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "respond_to_center_pawns_in_front_of_your_pieces",
+      "category": "Opening principles",
+      "title": "Respond to center pawns in front of your pieces",
+      "advice": "When he pushes a pawn that attacks one of your pieces, decide quickly: retreat, defend, or counterattack. Don't ignore it.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "develop_toward_the_center",
+      "category": "Opening principles",
+      "title": "Develop toward the center",
+      "advice": "Knights on the rim are dim. A knight on f3 controls twice as many squares as a knight on h3.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "don_t_trade_a_developed_piece_for_an_undeveloped_one",
+      "category": "Opening principles",
+      "title": "Don't trade a developed piece for an undeveloped one",
+      "advice": "Trading your active piece for a piece he hasn't moved yet hands him the tempo back.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "have_a_reply_to_his_threat_before_your_plan",
+      "category": "Opening principles",
+      "title": "Have a reply to his threat before your plan",
+      "advice": "Before you make your opening move, check what his last move threatens. Many opening losses come from playing your own plan and ignoring his.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "gambit_pawn_means_development_lead",
+      "category": "Opening principles",
+      "title": "Gambit pawn means development lead",
+      "advice": "When you accept a gambit, give the pawn back if needed to finish development. When you play a gambit, keep attacking; the pawn is only worth it if the initiative lasts.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "know_the_first_ideas_not_only_the_moves",
+      "category": "Opening principles",
+      "title": "Know the first ideas, not only the moves",
+      "advice": "Remember why each opening move is played. If he deviates, the idea tells you what to do; the memorized move doesn't.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "recognize_when_the_opening_has_ended",
+      "category": "Opening principles",
+      "title": "Recognize when the opening has ended",
+      "advice": "Once development is done, stop playing opening moves. Make a plan based on the pawn structure.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "castle_on_the_side_where_you_are_safe",
+      "category": "Opening principles",
+      "title": "Castle on the side where you are safe",
+      "advice": "Castle on the side where your pawns are still unmoved and his pieces aren't pointed at.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "checks_captures_threats",
+      "category": "Tactics",
+      "title": "Checks, captures, threats",
+      "advice": "Every move, scan in this order: all your checks, all your captures, all your threats. Then do the same for him.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "knight_fork",
+      "category": "Tactics",
+      "title": "Knight fork",
+      "advice": "A knight attacks squares of the opposite color it stands on. Look for squares where it hits king and queen, or two rooks, at once.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "pawn_fork",
+      "category": "Tactics",
+      "title": "Pawn fork",
+      "advice": "A pawn push that attacks two pieces wins material because a pawn is the cheapest attacker. Watch pieces standing side by side one rank ahead of a pawn.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "queen_fork",
+      "category": "Tactics",
+      "title": "Queen fork",
+      "advice": "The queen can attack in eight directions. A queen check that also hits a loose piece is one of the most common ways to win material.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "absolute_pin",
+      "category": "Tactics",
+      "title": "Absolute pin",
+      "advice": "A piece pinned to the king cannot move at all. Pile up on it with more attackers, or attack it with a pawn.",
+      "detector": true,
+      "my_ideas": []
+    },
+    {
+      "id": "relative_pin",
+      "category": "Tactics",
+      "title": "Relative pin",
+      "advice": "A piece pinned to the queen can move, but at a cost. Check if breaking the pin is worth it before you do.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "skewer",
+      "category": "Tactics",
+      "title": "Skewer",
+      "advice": "Attack a valuable piece that has a less valuable piece behind it on the same line. When the front piece moves, take the one behind.",
+      "detector": true,
+      "my_ideas": []
+    },
+    {
+      "id": "discovered_attack",
+      "category": "Tactics",
+      "title": "Discovered attack",
+      "advice": "Moving one piece out of the way can open a line for another. The moving piece gets a free move, so make it a threat too.",
+      "detector": true,
+      "my_ideas": []
+    },
+    {
+      "id": "discovered_check",
+      "category": "Tactics",
+      "title": "Discovered check",
+      "advice": "A discovered check is the strongest discovered attack. The moving piece can go anywhere, even capture a defended piece.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "double_check",
+      "category": "Tactics",
+      "title": "Double check",
+      "advice": "In a double check the king must move. Blocking or capturing is impossible, which makes double checks lead to mate surprisingly often.",
+      "detector": true,
+      "my_ideas": []
+    },
+    {
+      "id": "remove_the_defender",
+      "category": "Tactics",
+      "title": "Remove the defender",
+      "advice": "If a piece is defended only once, capture or chase away the defender. Then the piece hangs.",
+      "detector": true,
+      "my_ideas": []
+    },
+    {
+      "id": "overloaded_piece",
+      "category": "Tactics",
+      "title": "Overloaded piece",
+      "advice": "A piece that defends two things can only do one job. Attack one of them and the other falls.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "deflection",
+      "category": "Tactics",
+      "title": "Deflection",
+      "advice": "Force a defending piece away from its duty, often with a sacrifice or a check, then strike at what it was guarding.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "decoy",
+      "category": "Tactics",
+      "title": "Decoy",
+      "advice": "Lure a piece (often the king or queen) to a bad square with a sacrifice, then hit it there with a fork or skewer.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "interference",
+      "category": "Tactics",
+      "title": "Interference",
+      "advice": "Put a piece between two of his pieces so they stop defending each other.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "zwischenzug",
+      "category": "Tactics",
+      "title": "Zwischenzug",
+      "advice": "Before recapturing, check whether you have an in-between move, usually a check or a bigger threat, that improves your position first.",
+      "detector": true,
+      "my_ideas": []
+    },
+    {
+      "id": "desperado",
+      "category": "Tactics",
+      "title": "Desperado",
+      "advice": "A piece that is lost anyway should take as much as possible on its way out.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "trapped_piece",
+      "category": "Tactics",
+      "title": "Trapped piece",
+      "advice": "A piece with no safe squares can be won by attacking it. Bishops on a7/h7 (a2/h2) and knights on the rim are classic victims.",
+      "detector": true,
+      "my_ideas": []
+    },
+    {
+      "id": "x_ray",
+      "category": "Tactics",
+      "title": "X-ray",
+      "advice": "A rook or queen can work through another piece on the same line. A defender behind an enemy piece still counts.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "clearance",
+      "category": "Tactics",
+      "title": "Clearance",
+      "advice": "Move or sacrifice your own piece to free a square or line for another, stronger piece.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "back_rank_mate",
+      "category": "Tactics",
+      "title": "Back rank mate",
+      "advice": "When his king has no escape squares and only one piece guards the back rank, a rook or queen check there can be mate. Deflect that guard first.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "smothered_mate",
+      "category": "Tactics",
+      "title": "Smothered mate",
+      "advice": "A king boxed in by its own pieces can be mated by a single knight. Watch the Qg8+ Rxg8 Nf7# pattern with king on h8.",
+      "detector": true,
+      "my_ideas": []
+    },
+    {
+      "id": "greek_gift_sacrifice",
+      "category": "Tactics",
+      "title": "Greek gift sacrifice",
+      "advice": "Bxh7+ followed by Ng5+ and Qh5 works when his king is castled short, his knight has left f6, and your queen and knight can join fast.",
+      "detector": true,
+      "my_ideas": []
+    },
+    {
+      "id": "sacrifice_on_f7_f2",
+      "category": "Tactics",
+      "title": "Sacrifice on f7/f2",
+      "advice": "Bxf7+ or Nxf7 early in the game drags his king into the open. Check it whenever f7 is defended only by the king.",
+      "detector": true,
+      "my_ideas": []
+    },
+    {
+      "id": "queen_and_bishop_battery",
+      "category": "Tactics",
+      "title": "Queen and bishop battery",
+      "advice": "A queen behind a bishop on the diagonal toward h7 (or h2) is a mating threat. Always check if h7 is defended enough.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "rook_on_the_seventh",
+      "category": "Tactics",
+      "title": "Rook on the seventh",
+      "advice": "A rook on the seventh rank attacks pawns and traps the king on the eighth. Two rooks there often mean mate or a perpetual.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "mating_net_with_few_pieces",
+      "category": "Tactics",
+      "title": "Mating net with few pieces",
+      "advice": "Mate doesn't need many pieces. Count the escape squares of his king, then see which of your pieces can cover them.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "count_the_captures",
+      "category": "Tactics",
+      "title": "Count the captures",
+      "advice": "Before starting an exchange on a square, count attackers and defenders and the value of each piece involved. Capture with the cheapest piece first.",
+      "detector": true,
+      "my_ideas": []
+    },
+    {
+      "id": "look_for_a_second_threat",
+      "category": "Tactics",
+      "title": "Look for a second threat",
+      "advice": "One threat can be parried. Two threats at once usually win something. Combine attacks.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "forcing_moves_first",
+      "category": "Tactics",
+      "title": "Forcing moves first",
+      "advice": "When calculating, look at forcing moves first: they limit his replies, which makes the line easier to see to the end.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "promotion_tactics",
+      "category": "Tactics",
+      "title": "Promotion tactics",
+      "advice": "A passed pawn on the seventh is a tactical weapon. Deflect the piece blocking the promotion square, or sacrifice to clear the path.",
+      "detector": true,
+      "my_ideas": []
+    },
+    {
+      "id": "underpromotion",
+      "category": "Tactics",
+      "title": "Underpromotion",
+      "advice": "When promoting to a queen gives stalemate or misses a knight fork with check, consider a knight or rook.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "perpetual_check",
+      "category": "Tactics",
+      "title": "Perpetual check",
+      "advice": "When you are losing, look for a position where you can check forever. When winning, make sure he can't.",
+      "detector": true,
+      "my_ideas": []
+    },
+    {
+      "id": "stalemate_trick",
+      "category": "Tactics",
+      "title": "Stalemate trick",
+      "advice": "When you are lost with few pieces, try to get your king with no moves and offer your remaining pieces.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "attack_the_unprotected_king",
+      "category": "Tactics",
+      "title": "Attack the unprotected king",
+      "advice": "A king that has lost its pawn shield can be attacked with checks. Bring in more pieces before checking, so the checks lead somewhere.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "bring_another_piece_before_checking",
+      "category": "Tactics",
+      "title": "Bring another piece before checking",
+      "advice": "In a king hunt, one check too early lets the king escape. Add a piece to the attack first, then check.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "queen_sacrifice_for_mate",
+      "category": "Tactics",
+      "title": "Queen sacrifice for mate",
+      "advice": "When mate follows, material doesn't matter. Look at queen sacrifices that remove the last defender of his king.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "windmill",
+      "category": "Tactics",
+      "title": "Windmill",
+      "advice": "A rook giving repeated discovered checks with a bishop behind it can collect material move after move.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "long_diagonal_attack",
+      "category": "Tactics",
+      "title": "Long diagonal attack",
+      "advice": "A bishop on the long diagonal (b2-g7 or a1-h8) pointing at a castled king is dangerous once the g-pawn moves or the knight leaves f6/f3.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "opening_the_h_file",
+      "category": "Tactics",
+      "title": "Opening the h-file",
+      "advice": "When his king castled short and your rook can reach the h-file, sacrificing on h7 or pushing h4-h5 can open a lethal file.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "pawn_storm_with_opposite_castling",
+      "category": "Tactics",
+      "title": "Pawn storm with opposite castling",
+      "advice": "When kings are castled on opposite sides, push your pawns against his king fast. Speed matters more than material.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "hanging_piece_after_a_capture",
+      "category": "Tactics",
+      "title": "Hanging piece after a capture",
+      "advice": "After every exchange, check: did the capture leave one of his (or your) pieces undefended?",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "defended_once_attacked_twice",
+      "category": "Tactics",
+      "title": "Defended once, attacked twice",
+      "advice": "Count: if you attack a piece twice and it is defended once, you can win it. Add attackers before capturing.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "battery_on_a_file",
+      "category": "Tactics",
+      "title": "Battery on a file",
+      "advice": "Doubling rooks, or queen and rook, on a file multiplies their power. Aim the battery at a pinned or weak piece.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "mate_on_g7_g2_with_queen_and_bishop",
+      "category": "Tactics",
+      "title": "Mate on g7/g2 with queen and bishop",
+      "advice": "A queen supported by a bishop on the long diagonal mates on g7 if nothing covers it. Watch for this when his fianchetto bishop is gone.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "weak_dark_or_light_squares_around_the_king",
+      "category": "Tactics",
+      "title": "Weak dark or light squares around the king",
+      "advice": "When the bishop that protects squares around his king is traded, attack those squares with queen and knight.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "calculate_to_a_quiet_position",
+      "category": "Tactics",
+      "title": "Calculate to a quiet position",
+      "advice": "Don't stop calculating in the middle of captures. Go until the position is quiet, then judge.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "tactics_come_from_good_positions",
+      "category": "Tactics",
+      "title": "Tactics come from good positions",
+      "advice": "Combinations appear when your pieces are active and his are loose. If you find no tactic, improve your worst piece.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "re_check_after_his_move",
+      "category": "Tactics",
+      "title": "Re-check after his move",
+      "advice": "After each of his moves, ask what it changed: new attacks, new defenders, new lines opened.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "blunder_check_before_every_move",
+      "category": "Safety",
+      "title": "Blunder check before every move",
+      "advice": "Before touching a piece, look at the board from his side: what can he do after my move?",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "give_the_king_luft",
+      "category": "Safety",
+      "title": "Give the king luft",
+      "advice": "Once the game is quiet, h3/h6 or g3/g6 gives your king an escape square and prevents back rank mates.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "don_t_weaken_your_king_s_pawns_without_reason",
+      "category": "Safety",
+      "title": "Don't weaken your king's pawns without reason",
+      "advice": "Every pawn move in front of your king creates holes. Make them only when necessary.",
+      "detector": true,
+      "my_ideas": []
+    },
+    {
+      "id": "keep_a_defender_near_the_king",
+      "category": "Safety",
+      "title": "Keep a defender near the king",
+      "advice": "A knight on f3/f6 is your king's best friend. Think twice before trading or moving it away.",
+      "detector": true,
+      "my_ideas": []
+    },
+    {
+      "id": "answer_threats_with_tempo",
+      "category": "Safety",
+      "title": "Answer threats with tempo",
+      "advice": "If you must defend, try to defend with a move that also attacks.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "trade_attacking_pieces_when_defending",
+      "category": "Safety",
+      "title": "Trade attacking pieces when defending",
+      "advice": "When under attack, trade his most dangerous attackers, especially the queen.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "counterattack_instead_of_passive_defense",
+      "category": "Safety",
+      "title": "Counterattack instead of passive defense",
+      "advice": "Sometimes the best defense is a threat elsewhere that is bigger than his.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "don_t_panic_find_the_real_threat",
+      "category": "Safety",
+      "title": "Don't panic, find the real threat",
+      "advice": "When he attacks, determine exactly what he threatens. Often one precise move stops everything.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "defend_weaknesses_before_they_are_attacked",
+      "category": "Safety",
+      "title": "Defend weaknesses before they are attacked",
+      "advice": "A weak pawn or square is easier to protect in advance than under fire.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "avoid_pieces_on_the_same_line_as_your_king",
+      "category": "Safety",
+      "title": "Avoid pieces on the same line as your king",
+      "advice": "Rook, bishop or queen alignment with your king invites pins and skewers.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "watch_the_long_diagonals",
+      "category": "Safety",
+      "title": "Watch the long diagonals",
+      "advice": "Queens and bishops on long diagonals can hit pieces on the other side of the board. Check them every move.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "keep_pieces_protected",
+      "category": "Safety",
+      "title": "Keep pieces protected",
+      "advice": "Loose pieces are targets for forks and double attacks. Prefer squares where your pieces defend each other.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "beware_of_his_queen_in_your_camp",
+      "category": "Safety",
+      "title": "Beware of his queen in your camp",
+      "advice": "An enemy queen near your king creates mating threats and forks. Chase it or trade it.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "don_t_open_lines_toward_your_own_king",
+      "category": "Safety",
+      "title": "Don't open lines toward your own king",
+      "advice": "Capturing toward the side where his pieces aim can open files and diagonals for his attack.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "know_when_to_give_material_back",
+      "category": "Safety",
+      "title": "Know when to give material back",
+      "advice": "If a pawn grab leaves you under heavy attack, returning the material to kill the attack is often best.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "check_his_last_move_for_a_threat",
+      "category": "Safety",
+      "title": "Check his last move for a threat",
+      "advice": "Ask after every move he makes: why did he play that? What does it attack?",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "stay_alert_when_winning",
+      "category": "Safety",
+      "title": "Stay alert when winning",
+      "advice": "Winning positions are lost by carelessness. Keep doing your blunder check, especially when the win seems easy.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "make_your_king_safe_before_attacking",
+      "category": "Safety",
+      "title": "Make your king safe before attacking",
+      "advice": "Before going for his king, make sure yours is not the one in danger.",
+      "detector": true,
+      "my_ideas": []
+    },
+    {
+      "id": "defend_with_the_king_in_the_endgame_only",
+      "category": "Safety",
+      "title": "Defend with the king in the endgame only",
+      "advice": "In the middlegame keep the king hidden. In the endgame bring it out: it becomes a strong piece.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "avoid_self_pins",
+      "category": "Safety",
+      "title": "Avoid self-pins",
+      "advice": "Moving a piece in front of your king along a line his rook, bishop or queen can reach creates a pin he can exploit.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "improve_your_worst_piece",
+      "category": "Strategy",
+      "title": "Improve your worst piece",
+      "advice": "When no tactic or plan is clear, find your least active piece and bring it into play.",
+      "detector": true,
+      "my_ideas": []
+    },
+    {
+      "id": "make_a_plan_from_the_pawn_structure",
+      "category": "Strategy",
+      "title": "Make a plan from the pawn structure",
+      "advice": "The pawns tell you where to play: attack on the side where your pawns point and where you have more space.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "rooks_belong_on_open_files",
+      "category": "Strategy",
+      "title": "Rooks belong on open files",
+      "advice": "A rook on a file without pawns controls it and can enter the seventh rank. Take open files first.",
+      "detector": true,
+      "my_ideas": []
+    },
+    {
+      "id": "half_open_files_for_rooks",
+      "category": "Strategy",
+      "title": "Half-open files for rooks",
+      "advice": "A file with only his pawn on it is a target. Put a rook there and attack that pawn.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "double_rooks_on_the_file",
+      "category": "Strategy",
+      "title": "Double rooks on the file",
+      "advice": "Two rooks on an open file usually win control of it. The rook in front can invade.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "knights_need_outposts",
+      "category": "Strategy",
+      "title": "Knights need outposts",
+      "advice": "Put a knight on a square in his half that his pawns can never attack, ideally supported by your pawn.",
+      "detector": true,
+      "my_ideas": []
+    },
+    {
+      "id": "bishops_need_open_diagonals",
+      "category": "Strategy",
+      "title": "Bishops need open diagonals",
+      "advice": "Bishops love open positions. Open the position when you have the bishops, keep it closed when he has them.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "bishop_pair_advantage",
+      "category": "Strategy",
+      "title": "Bishop pair advantage",
+      "advice": "Two bishops together are strong in open positions. Avoid trading one of them for a knight without reason.",
+      "detector": true,
+      "my_ideas": []
+    },
+    {
+      "id": "good_bishop_vs_bad_bishop",
+      "category": "Strategy",
+      "title": "Good bishop vs bad bishop",
+      "advice": "A bishop blocked by its own pawns on its color is bad. Put your pawns on the opposite color of your bishop, or trade the bad bishop.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "space_advantage",
+      "category": "Strategy",
+      "title": "Space advantage",
+      "advice": "More space means more squares for your pieces. With less space, trade pieces to relieve cramping.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "restrict_his_pieces",
+      "category": "Strategy",
+      "title": "Restrict his pieces",
+      "advice": "Take squares away from his pieces with pawns. A piece with few moves is almost as bad as a missing piece.",
+      "detector": true,
+      "my_ideas": []
+    },
+    {
+      "id": "prophylaxis",
+      "category": "Strategy",
+      "title": "Prophylaxis",
+      "advice": "Ask what he wants to do next, and prevent it before playing your own plan.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "weak_squares",
+      "category": "Strategy",
+      "title": "Weak squares",
+      "advice": "A square that can no longer be defended by a pawn is a permanent weakness. Occupy it with a piece.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "play_on_the_side_where_you_are_stronger",
+      "category": "Strategy",
+      "title": "Play on the side where you are stronger",
+      "advice": "Attack where you have more pieces and space. Opening the position where he is stronger helps him.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "when_in_doubt_centralize",
+      "category": "Strategy",
+      "title": "When in doubt, centralize",
+      "advice": "A piece in the center reaches both wings. Centralizing is rarely wrong.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "trade_when_cramped",
+      "category": "Strategy",
+      "title": "Trade when cramped",
+      "advice": "If your pieces are stepping on each other, trade a few. Each trade gives the remaining pieces more room.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "don_t_trade_when_he_is_cramped",
+      "category": "Strategy",
+      "title": "Don't trade when he is cramped",
+      "advice": "If he lacks space, keep the pieces on. Make him live with his bad position.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "trade_his_good_pieces_keep_your_good_pieces",
+      "category": "Strategy",
+      "title": "Trade his good pieces, keep your good pieces",
+      "advice": "Before exchanging, compare the two pieces. Trade his most active piece for your least active one.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "initiative",
+      "category": "Strategy",
+      "title": "Initiative",
+      "advice": "Keep making moves he has to respond to. Once you stop, he takes over.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "tempo_matters_in_open_positions",
+      "category": "Strategy",
+      "title": "Tempo matters in open positions",
+      "advice": "In open positions development and speed decide. In closed positions slow maneuvering is fine.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "open_the_position_when_ahead_in_development",
+      "category": "Strategy",
+      "title": "Open the position when ahead in development",
+      "advice": "A lead in development is temporary. Open lines quickly before he catches up.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "keep_it_closed_when_behind_in_development",
+      "category": "Strategy",
+      "title": "Keep it closed when behind in development",
+      "advice": "If you are behind, avoid opening the position until your pieces are out.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "two_weaknesses",
+      "category": "Strategy",
+      "title": "Two weaknesses",
+      "advice": "One weakness can be defended. Create a second weakness on the other side of the board to overload his defense.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "don_t_hurry_in_a_better_position",
+      "category": "Strategy",
+      "title": "Don't hurry in a better position",
+      "advice": "When he has no counterplay, improve slowly. Rushing gives him chances.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "centralize_the_queen_carefully",
+      "category": "Strategy",
+      "title": "Centralize the queen carefully",
+      "advice": "The queen is strongest in the center, but only when his minor pieces can't chase it.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "knight_vs_bishop",
+      "category": "Strategy",
+      "title": "Knight vs bishop",
+      "advice": "Knights are good in closed positions with fixed pawns; bishops are good in open positions with pawns on both sides.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "major_pieces_belong_behind_passed_pawns",
+      "category": "Strategy",
+      "title": "Major pieces belong behind passed pawns",
+      "advice": "Rooks are best behind passed pawns, both your own and his.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "exchange_sacrifice",
+      "category": "Strategy",
+      "title": "Exchange sacrifice",
+      "advice": "Giving a rook for a minor piece can be worth it if it wrecks his pawns or gives you a dominant piece.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "activity_over_material",
+      "category": "Strategy",
+      "title": "Activity over material",
+      "advice": "An active piece can be worth more than a pawn. Don't hold onto material at the cost of all your activity.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "opposite_colored_bishops_attack",
+      "category": "Strategy",
+      "title": "Opposite colored bishops attack",
+      "advice": "With opposite colored bishops and other pieces on, the attacker is stronger: his bishop can't defend your bishop's squares.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "minority_attack",
+      "category": "Strategy",
+      "title": "Minority attack",
+      "advice": "With pawns a2/b2 against a7/b7/c7 (or the QGD Exchange structure), push your b-pawn to create a weak pawn in his structure.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "pawn_breaks",
+      "category": "Strategy",
+      "title": "Pawn breaks",
+      "advice": "Your plan usually comes down to one pawn break (like d4-d5, f4-f5, c4-c5). Prepare it with pieces, then execute.",
+      "detector": true,
+      "my_ideas": []
+    },
+    {
+      "id": "fight_for_a_key_square",
+      "category": "Strategy",
+      "title": "Fight for a key square",
+      "advice": "Many positions revolve around one square (like d5 in the Sicilian). Count who controls it and add pieces to it.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "don_t_release_tension_too_early",
+      "category": "Strategy",
+      "title": "Don't release tension too early",
+      "advice": "When pawns face each other, the side that captures first often helps the other develop. Keep tension until capturing gains something.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "every_move_should_have_a_purpose",
+      "category": "Strategy",
+      "title": "Every move should have a purpose",
+      "advice": "Before moving, say in one sentence what the move does. If you can't, look for a better one.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "evaluate_before_you_plan",
+      "category": "Strategy",
+      "title": "Evaluate before you plan",
+      "advice": "Compare material, king safety, piece activity and pawn structure. The biggest difference tells you what to do.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "coordinate_your_pieces",
+      "category": "Strategy",
+      "title": "Coordinate your pieces",
+      "advice": "Pieces that work together are stronger than the sum of their parts. Aim them at the same target.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "avoid_passive_pieces",
+      "category": "Strategy",
+      "title": "Avoid passive pieces",
+      "advice": "A piece only defending is half a piece. Look for ways to defend actively.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "hit_him_where_he_just_weakened",
+      "category": "Strategy",
+      "title": "Hit him where he just weakened",
+      "advice": "Each pawn move he makes leaves a hole. Look for where your pieces can use it.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "win_the_seventh_rank",
+      "category": "Strategy",
+      "title": "Win the seventh rank",
+      "advice": "Rook or queen on the seventh rank ties his pieces down. Aim for it once files open.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "isolated_pawns_are_weak_in_the_endgame",
+      "category": "Pawn structure",
+      "title": "Isolated pawns are weak in the endgame",
+      "advice": "An isolated pawn can only be defended by pieces. Trade pieces when he has one.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "isolated_queen_pawn_gives_activity",
+      "category": "Pawn structure",
+      "title": "Isolated queen pawn gives activity",
+      "advice": "With an isolated d-pawn, keep pieces on and attack; the pawn gives you open files and outposts on e5/c5.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "blockade_an_isolated_pawn",
+      "category": "Pawn structure",
+      "title": "Blockade an isolated pawn",
+      "advice": "Put a knight on the square in front of his isolated pawn. It can't be chased by pawns and stops the pawn.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "doubled_pawns",
+      "category": "Pawn structure",
+      "title": "Doubled pawns",
+      "advice": "Doubled pawns can't defend each other and are hard to use. But they also open a file for your rook.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "backward_pawns",
+      "category": "Pawn structure",
+      "title": "Backward pawns",
+      "advice": "A pawn that can't advance safely and has no neighbor support is a target. Attack it and occupy the square in front.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "passed_pawns_must_be_pushed",
+      "category": "Pawn structure",
+      "title": "Passed pawns must be pushed",
+      "advice": "A passed pawn becomes stronger as it advances. Support it with pieces and push it.",
+      "detector": true,
+      "my_ideas": []
+    },
+    {
+      "id": "blockade_passed_pawns",
+      "category": "Pawn structure",
+      "title": "Blockade passed pawns",
+      "advice": "Stop his passed pawn with a piece, preferably a knight, directly in front of it.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "connected_passed_pawns",
+      "category": "Pawn structure",
+      "title": "Connected passed pawns",
+      "advice": "Two passed pawns side by side are very strong; they protect each other and can't be stopped by one piece.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "protected_passed_pawn",
+      "category": "Pawn structure",
+      "title": "Protected passed pawn",
+      "advice": "A passed pawn protected by another pawn is often enough to win the endgame.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "pawn_chains_attack_the_base",
+      "category": "Pawn structure",
+      "title": "Pawn chains: attack the base",
+      "advice": "In a pawn chain, attack the rearmost pawn; it is the one that holds the rest.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "hanging_pawns",
+      "category": "Pawn structure",
+      "title": "Hanging pawns",
+      "advice": "Two pawns side by side on c and d without neighbors are strong when they can advance, weak when blockaded.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "pawn_majority",
+      "category": "Pawn structure",
+      "title": "Pawn majority",
+      "advice": "Where you have more pawns, push them to create a passed pawn, especially in the endgame.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "don_t_push_pawns_that_defend_squares",
+      "category": "Pawn structure",
+      "title": "Don't push pawns that defend squares",
+      "advice": "A pawn that moves forward no longer guards the squares behind it. Think about the holes you leave.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "pawn_islands",
+      "category": "Pawn structure",
+      "title": "Pawn islands",
+      "advice": "Fewer pawn islands is better. Each island is a group that must be defended separately.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "fixed_pawns_on_your_bishop_s_color",
+      "category": "Pawn structure",
+      "title": "Fixed pawns on your bishop's color",
+      "advice": "Pawns fixed on the same color as your bishop make it bad. Plan pawn moves around your bishops.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "advance_on_the_side_the_pawns_point",
+      "category": "Pawn structure",
+      "title": "Advance on the side the pawns point",
+      "advice": "In a locked center the pawn chain shows where to attack: White with pawns on d4/e5 attacks kingside.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "central_pawn_duo",
+      "category": "Pawn structure",
+      "title": "Central pawn duo",
+      "advice": "Two pawns on e4 and d4 (or e5/d5) control key squares. Support them before pushing one.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "overextended_pawns",
+      "category": "Pawn structure",
+      "title": "Overextended pawns",
+      "advice": "Pawns far up the board without support become targets. Don't push pawns that your pieces can't follow.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "create_a_passed_pawn",
+      "category": "Pawn structure",
+      "title": "Create a passed pawn",
+      "advice": "In the endgame, look for a pawn exchange or pawn sacrifice that leaves you with a passed pawn.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "outside_passed_pawn",
+      "category": "Pawn structure",
+      "title": "Outside passed pawn",
+      "advice": "A passed pawn far from the other pawns deflects his king, letting your king eat his pawns on the other side.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "knight_on_the_sixth",
+      "category": "Pieces",
+      "title": "Knight on the sixth",
+      "advice": "A knight supported on the sixth rank (d6/e6 for White) paralyzes his position.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "knights_need_support",
+      "category": "Pieces",
+      "title": "Knights need support",
+      "advice": "A knight far forward without pawn support can be chased away. Support it with a pawn.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "bishop_on_the_long_diagonal",
+      "category": "Pieces",
+      "title": "Bishop on the long diagonal",
+      "advice": "A fianchettoed bishop on g2/b2 (g7/b7) pressures the center and the far corner.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "bishop_behind_pawns",
+      "category": "Pieces",
+      "title": "Bishop behind pawns",
+      "advice": "A bishop is active when your pawns are on the other color. Otherwise it is a big pawn.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "rook_lift",
+      "category": "Pieces",
+      "title": "Rook lift",
+      "advice": "A rook can join the attack via the third rank (Re1-e3-g3/h3). Use this when files are closed.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "rook_on_the_open_file_before_minor_pieces_arrive",
+      "category": "Pieces",
+      "title": "Rook on the open file before minor pieces arrive",
+      "advice": "Claim the open file before he challenges it. The first rook to arrive usually wins it.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "queen_needs_company",
+      "category": "Pieces",
+      "title": "Queen needs company",
+      "advice": "The queen alone rarely mates. Bring other pieces first.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "don_t_attack_with_only_the_queen",
+      "category": "Pieces",
+      "title": "Don't attack with only the queen",
+      "advice": "A lone queen attack gets repelled with tempo. Use it with minor pieces or rooks.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "king_is_a_fighting_piece_in_the_endgame",
+      "category": "Pieces",
+      "title": "King is a fighting piece in the endgame",
+      "advice": "When queens are off, centralize the king. It's worth about a minor piece in the endgame.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "knight_on_the_rim",
+      "category": "Pieces",
+      "title": "Knight on the rim",
+      "advice": "A knight on the a- or h-file controls only half its normal squares. Bring it back toward the center.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "knight_reroutes_take_time",
+      "category": "Pieces",
+      "title": "Knight reroutes take time",
+      "advice": "A knight needs several moves to cross the board. Plan its route early.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "bishop_vs_knight_in_the_endgame",
+      "category": "Pieces",
+      "title": "Bishop vs knight in the endgame",
+      "advice": "With pawns on both wings, the bishop is better. With pawns on one wing, the knight is often fine.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "two_rooks_vs_queen",
+      "category": "Pieces",
+      "title": "Two rooks vs queen",
+      "advice": "Two rooks working together can match a queen, especially against weak pawns.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "rook_vs_minor_piece",
+      "category": "Pieces",
+      "title": "Rook vs minor piece",
+      "advice": "A rook is worth about two pawns more than a minor piece. Avoid giving it up without compensation.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "queen_vs_rook_and_minor",
+      "category": "Pieces",
+      "title": "Queen vs rook and minor",
+      "advice": "Rook, minor piece and a pawn together are about equal to a queen when they work together.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "three_minors_vs_queen",
+      "category": "Pieces",
+      "title": "Three minors vs queen",
+      "advice": "Three coordinated minor pieces are usually stronger than a queen.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "activate_the_rooks_early",
+      "category": "Pieces",
+      "title": "Activate the rooks early",
+      "advice": "Rooks are often the last pieces to join. Open files or lift them to bring them into play.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "bad_pieces_should_be_traded",
+      "category": "Pieces",
+      "title": "Bad pieces should be traded",
+      "advice": "If you have a piece with no future, trade it for one of his good ones.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "keep_the_queens_on_when_attacking",
+      "category": "Pieces",
+      "title": "Keep the queens on when attacking",
+      "advice": "Attacks need the queen. If you are attacking, avoid queen trades.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "bishops_trade_badly_for_knights_in_closed_positions",
+      "category": "Pieces",
+      "title": "Bishops trade badly for knights in closed positions",
+      "advice": "Before trading bishop for knight, check if the position will open. If it stays closed, the knight is often better.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "activate_the_king",
+      "category": "Endgame",
+      "title": "Activate the king",
+      "advice": "In the endgame, bring the king toward the center and the pawns. Every tempo counts.",
+      "detector": true,
+      "my_ideas": []
+    },
+    {
+      "id": "opposition",
+      "category": "Endgame",
+      "title": "Opposition",
+      "advice": "In king and pawn endings, the king that doesn't have to move when kings face each other often wins. Learn the opposition.",
+      "detector": true,
+      "my_ideas": []
+    },
+    {
+      "id": "key_squares",
+      "category": "Endgame",
+      "title": "Key squares",
+      "advice": "In king and pawn endings, if your king reaches the key squares in front of your pawn, the pawn promotes.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "rule_of_the_square",
+      "category": "Endgame",
+      "title": "Rule of the square",
+      "advice": "Draw a square from the pawn to the promotion rank. If his king can step into it, he catches the pawn.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "rook_endgames_are_often_drawn",
+      "category": "Endgame",
+      "title": "Rook endgames are often drawn",
+      "advice": "Many rook endgames with an extra pawn are drawn. Keep your rook active to win; defend actively to draw.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "rook_behind_the_passed_pawn",
+      "category": "Endgame",
+      "title": "Rook behind the passed pawn",
+      "advice": "In rook endgames, place your rook behind passed pawns: yours to push them, his to stop them.",
+      "detector": true,
+      "my_ideas": []
+    },
+    {
+      "id": "lucena_position",
+      "category": "Endgame",
+      "title": "Lucena position",
+      "advice": "To promote with rook and pawn against rook, build a bridge: rook to the fourth rank to shield your king from checks.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "philidor_position",
+      "category": "Endgame",
+      "title": "Philidor position",
+      "advice": "To defend rook vs rook and pawn, keep your rook on the third rank until the pawn advances, then check from behind.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "cut_off_the_king",
+      "category": "Endgame",
+      "title": "Cut off the king",
+      "advice": "In rook endgames, use your rook to cut his king off along a rank or file away from the pawns.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "wrong_bishop",
+      "category": "Endgame",
+      "title": "Wrong bishop",
+      "advice": "Bishop and rook pawn can't win if the bishop doesn't control the promotion square and his king reaches the corner.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "queen_vs_pawn_on_the_seventh",
+      "category": "Endgame",
+      "title": "Queen vs pawn on the seventh",
+      "advice": "Queen usually wins against a pawn on the seventh, except rook and bishop pawns where stalemate tricks can draw.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "basic_mates",
+      "category": "Endgame",
+      "title": "Basic mates",
+      "advice": "Know king and queen vs king and king and rook vs king by heart. Push the king to the edge with your king's help.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "trade_pieces_not_pawns_when_ahead",
+      "category": "Endgame",
+      "title": "Trade pieces, not pawns, when ahead",
+      "advice": "When up material, trade pieces. When behind, trade pawns: fewer pawns means more drawing chances.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "passed_pawn_in_the_endgame",
+      "category": "Endgame",
+      "title": "Passed pawn in the endgame",
+      "advice": "In the endgame a passed pawn can be worth more than a piece. Push it with king support.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "don_t_hurry_in_won_endgames",
+      "category": "Endgame",
+      "title": "Don't hurry in won endgames",
+      "advice": "In a winning endgame, first improve all pieces, then push. Avoid stalemate tricks.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "zugzwang",
+      "category": "Endgame",
+      "title": "Zugzwang",
+      "advice": "In endgames the obligation to move can be fatal. Look for positions where any move he makes worsens his position.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "triangulation",
+      "category": "Endgame",
+      "title": "Triangulation",
+      "advice": "Use three squares with your king to lose a tempo and hand him the move in king and pawn endings.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "shouldering",
+      "category": "Endgame",
+      "title": "Shouldering",
+      "advice": "Use your king to push his king away from the pawns or the key squares.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "knight_endgames_are_like_pawn_endgames",
+      "category": "Endgame",
+      "title": "Knight endgames are like pawn endgames",
+      "advice": "Knights move slowly; counting tempi is critical. An outside passed pawn is very strong.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "opposite_colored_bishop_endings_draw",
+      "category": "Endgame",
+      "title": "Opposite colored bishop endings draw",
+      "advice": "Bishops of opposite color with few pawns are usually drawn even with one or two extra pawns.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "same_colored_bishops_fix_pawns",
+      "category": "Endgame",
+      "title": "Same colored bishops: fix pawns",
+      "advice": "With same colored bishops, fix his pawns on your bishop's color, then attack them.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "two_connected_passers_vs_rook",
+      "category": "Endgame",
+      "title": "Two connected passers vs rook",
+      "advice": "Two connected passed pawns on the sixth rank usually beat a rook.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "count_tempi_in_pawn_races",
+      "category": "Endgame",
+      "title": "Count tempi in pawn races",
+      "advice": "Before entering a pawn race, count moves to promotion for both sides, including checks after promotion.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "queen_endings_centralize_and_check",
+      "category": "Endgame",
+      "title": "Queen endings: centralize and check",
+      "advice": "In queen endings, a centralized queen and a sheltered king matter more than pawns.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "pawns_on_one_side_favor_the_defender",
+      "category": "Endgame",
+      "title": "Pawns on one side favor the defender",
+      "advice": "With all pawns on one wing, the stronger side often can't win. Keep pawns on both wings when ahead.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "rook_on_the_seventh_in_the_endgame",
+      "category": "Endgame",
+      "title": "Rook on the seventh in the endgame",
+      "advice": "A rook on the seventh rank cuts off the king and attacks pawns from the side.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "activate_before_you_push",
+      "category": "Endgame",
+      "title": "Activate before you push",
+      "advice": "Before pushing passed pawns, make sure your king and rook are active. A lone pawn gets rounded up.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "recognize_drawn_endings",
+      "category": "Endgame",
+      "title": "Recognize drawn endings",
+      "advice": "When losing, steer toward known draws: wrong bishop, opposite bishops, rook vs rook with all pawns on one side.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "bishop_and_knight_mate",
+      "category": "Endgame",
+      "title": "Bishop and knight mate",
+      "advice": "Bishop and knight can mate, but only in the corner of the bishop's color. It takes practice.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "defend_rook_endgames_actively",
+      "category": "Endgame",
+      "title": "Defend rook endgames actively",
+      "advice": "A passive rook loses. Keep your rook active, even at the cost of a pawn.",
+      "detector": true,
+      "my_ideas": []
+    },
+    {
+      "id": "use_your_clock_wisely",
+      "category": "Practical",
+      "title": "Use your clock wisely",
+      "advice": "In 10-minute games, spend time on critical moments and play quickly in the opening and simple positions.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "don_t_play_fast_when_winning",
+      "category": "Practical",
+      "title": "Don't play fast when winning",
+      "advice": "Winning positions need care. Take a few extra seconds to check his checks and captures.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "recover_after_a_mistake",
+      "category": "Practical",
+      "title": "Recover after a mistake",
+      "advice": "After a blunder, take a breath. Re-evaluate the new position; it is often still playable.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "play_the_position_not_the_rating",
+      "category": "Practical",
+      "title": "Play the position, not the rating",
+      "advice": "Your opponent's rating doesn't change the board. Play the best move in front of you.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "make_it_hard_when_worse",
+      "category": "Practical",
+      "title": "Make it hard when worse",
+      "advice": "When losing, create complications. Stronger players blunder too under pressure.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "simplify_when_ahead",
+      "category": "Practical",
+      "title": "Simplify when ahead",
+      "advice": "When ahead in material, trade into an endgame you know is won.",
+      "detector": true,
+      "my_ideas": []
+    },
+    {
+      "id": "have_a_thinking_routine",
+      "category": "Practical",
+      "title": "Have a thinking routine",
+      "advice": "Every move: what changed, what does he threaten, what are my candidate moves, blunder check.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "candidate_moves",
+      "category": "Practical",
+      "title": "Candidate moves",
+      "advice": "List two or three candidate moves before calculating. Don't fall in love with the first idea.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "trust_your_preparation",
+      "category": "Practical",
+      "title": "Trust your preparation",
+      "advice": "In openings you know, play your moves. Save time for the middlegame.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "learn_from_losses",
+      "category": "Practical",
+      "title": "Learn from losses",
+      "advice": "After a loss, find the moment the game turned. One lesson per game is enough.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "don_t_play_on_autopilot",
+      "category": "Practical",
+      "title": "Don't play on autopilot",
+      "advice": "Even obvious recaptures deserve a quick check for a better in-between move.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "handle_time_trouble",
+      "category": "Practical",
+      "title": "Handle time trouble",
+      "advice": "In time trouble, keep the position simple and safe. Avoid complications you can't calculate.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "draws_aren_t_failures",
+      "category": "Practical",
+      "title": "Draws aren't failures",
+      "advice": "If the position is equal and simple, a draw is fine. Overpressing loses games.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "rest_between_games",
+      "category": "Practical",
+      "title": "Rest between games",
+      "advice": "If you feel tilted after a loss, take a break. Playing frustrated leads to more losses.",
+      "detector": false,
+      "my_ideas": []
+    },
+    {
+      "id": "resign_only_when_it_s_hopeless",
+      "category": "Practical",
+      "title": "Resign only when it's hopeless",
+      "advice": "At club level, opponents miss wins often. Keep playing as long as there are tricks.",
+      "detector": false,
+      "my_ideas": []
+    }
+  ]
+}

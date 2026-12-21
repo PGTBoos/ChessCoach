@@ -1,0 +1,331 @@
+#0 Siciliaanse verdediging
+Zwart vecht van opzij om d4 in plaats van e5 te antwoorden. Beslis vroeg: open Siciliaans met Nf3 en d4, of een anti-Siciliaan (Alapin c3, gesloten met Nc3, Grand Prix met f4).
+In het open Siciliaans krijg je ontwikkelingsvoorsprong en ruimte; zwart krijgt de halfopen c-lijn en een pionnenmeerderheid in het centrum.
+Na ...cxd4 heeft zwart twee centrumpionnen (d en e) tegen één. Op de lange duur is die meerderheid de troef van zwart.
+Gebruik de halfopen c-lijn: toren op c8 en druk op c3/c2.
+Het sleutelveld is d5. Krijgt wit daar gratis een stuk, dan staat zwart passief.
+#1 Open Siciliaans
+Ontwikkel snel en houd het paard op d4 centraal. Typische opstellingen: Be3, f3, Qd2 en lang rokeren (Engelse/Joegoslavische stijl), of Be2 en kort rokeren.
+Bij tegengestelde rokade wordt het een pionnenrace: speel snel g4-g5 of h4-h5.
+Let op veld d5: Nd5 is vaak sterk als zwart niet kan slaan zonder het loperpaar op te geven of de e-lijn te openen.
+Speel ...a6, ...b5 om ruimte te winnen op de damevleugel, waar de witte koning vaak heen gaat.
+De c-lijn is je snelweg: Rc8, ...Qc7, en vaak het kwaliteitsoffer ...Rxc3 om de witte pionnen te slopen.
+De opstoot ...d5 bevrijdt je stelling; bereid hem voor en speel hem als wit hem niet kan afstraffen met e5 of exd5.
+Laat na ...Nf6 de pion op e4 niet instaan; dek hem eerst met Nc3.
+Zwart: speel geen ...e5 als wit gratis een paard op d5 krijgt; je houdt een gat en een slechte pion op d6 over.
+#2 Najdorf
+Hoofdplannen: de Engelse aanval (Be3, f3, Qd2, g4, O-O-O), Bg5 met f4 (scherp), of rustig Be2 met O-O.
+In de Engelse aanval verjaagt g4-g5 het paard op f6 uit het centrum; daarna komt vaak Nd5.
+Laat zwart niet ...b5-b4 tegen je paard op c3 spelen zonder eigen tegenspel op de koningsvleugel.
+...a6 voorkomt Nb5 en Bb5 en bereidt ...b5 voor. Ga verder met ...e5 of ...e6.
+Na ...e5 draait het om veld d5. Beheers het met ...Be6, ...Nbd7-b6 of ruil het paard dat daar wil landen.
+Uitbreiden op de damevleugel: ...b5, ...Bb7, ...Nbd7, ...Rc8. Jouw aanval loopt over de damevleugel, de zijne over de koningsvleugel.
+Zwart: laat na ...e5 geen wit paard op d5 staan, waarna ...Nxd5 exd5 je met een slechte loper opzadelt, tenzij je een plan hebt.
+In de varianten met Bg5 is het uitstapje van de zwarte dame met ...Qb6 of ...Qxb2 (vergiftigde pion) heel scherp; ken het of vermijd het.
+#3 Drakenvariant
+De Joegoslavische aanval: Be3, f3, Qd2, Bc4 (of eerst O-O-O), lang rokeren, en dan h4-h5 om de h-lijn te openen.
+Ruil de drakenloper met Bh6. Zonder die loper is de zwarte koning erg zwak op de zwarte velden.
+Het is een race om snelheid: open de h-lijn voordat zwart de c-lijn opent.
+De loper op g7 op de lange diagonaal is je beste stuk. Houd hem.
+Tegenaanval op de damevleugel: ...Rc8, ...Ne5-c4 tegen e3/d2, ...Qa5, ...b5.
+Het kwaliteitsoffer ...Rxc3 bxc3 legt de witte koning open en is een standaardwapen in de Draak.
+Zwart: vroeg rokeren terwijl de h-lijn bijna opengaat is het grootste gevaar. Houd ...h5 klaar om h4-h5 af te remmen.
+Wit: ...d5 in één keer toelaten bevrijdt zwart vaak; voorkom het (Bc4 helpt).
+#4 Klassiek Siciliaans
+Bg5 (Richter-Rauzer) pent het paard en bereidt Qd2 en O-O-O voor; of kies Be2/Bc4.
+Bxf6 kan de zwarte pionnen op de koningsvleugel slopen als ...gxf6 gedwongen is.
+Ontwikkel natuurlijk: ...e6, ...Be7, ...O-O. Het paard op c6 drukt op d4.
+Ruilen op d4 (...Nxd4) haalt druk weg en brengt de witte dame naar het centrum, maar kan ook tijd kosten.
+Zwart: ...e5 laat nu d5 zwak en de pion op d6 achtergebleven; speel het alleen met een duidelijk plan.
+#5 Siciliaans met ...e6
+Na d4 cxd4 Nxd4 speelt zwart vaak ...a6 (Kan), ...Nc6 (Taimanov) of ...Nf6 met ...d6 (Scheveningen). Houd een sterk centrum en ontwikkel.
+Typische opstellingen: Bd3, O-O, c4 (Maroczy-binding) om ...b5 en ...d5 te beperken.
+Flexibele opstelling: ...a6, ...Qc7, ...Nc6, ...Nf6, ...Be7 of ...Bb4. Sla toe in het centrum met ...d5 als het kan.
+De egelstructuur (pionnen op a6, b6, d6, e6) lijkt passief, maar verbergt de opstoten ...b5 en ...d5.
+Zwart: met ...e6 en de d-pion nog thuis kan d6 een gat worden. Let op Nb5-d6.
+#6 Alapin-variant
+c3 bereidt d4 voor om een vol pionnencentrum te bouwen zonder ...cxd4 Nxd4 toe te laten.
+Ontwikkel na 2...d5 3.exd5 Qxd5 4.d4 met Nf3, Be2/Bd3 en gebruik de geïsoleerde pion die vaak ontstaat.
+Win na 2...Nf6 3.e5 Nd5 tijd met d4 en Nf3; doe niet te veel pionzetten.
+Val e4 meteen aan: 2...Nf6 of 2...d5, zodat wit niet rustig d4 met een groot centrum kan spelen.
+Krijgt wit een geïsoleerde damepion, blokkeer dan op d5 en ruil stukken.
+Wit: speel na 2...d5 3.exd5 Qxd5 geen Nc3; op c3 staat al een pion. Ontwikkel met Nf3 en Be3.
+#7 Gesloten Siciliaans
+Typische opstelling: g3, Bg2, d3, Be3, Qd2, f4 en Nf3 of Nge2. Plan een aanval op de koningsvleugel met f4-f5.
+Open het centrum niet; je aanval werkt het best als het centrum dicht is.
+Doe hetzelfde met ...Nc6, ...g6, ...Bg7, ...d6. Win ruimte op de damevleugel met ...Rb8 en ...b5.
+De loper op g7 drukt op de damevleugel; speel ...Nd4 om een paard in het centrum te zetten.
+#8 Grand Prix-aanval
+f4 bereidt een aanval op de koningsvleugel voor: Nf3, Bc4 of Bb5, O-O, dan f5 of Qe1-h4.
+Bb5 en Bxc6 beschadigt de zwarte pionnen en vertraagt zijn spel op de damevleugel.
+De f-pion steunt e5 en opent de f-lijn voor je toren.
+Speel ...g6 en ...Bg7, of sla toe in het centrum met ...e6 en ...d5.
+...Nd4 zet een paard in het centrum en blokkeert het witte spel.
+Rokeer niet te vroeg de aanval in; kijk eerst hoe wit zich ontwikkelt.
+Zwart: materiaal pakken terwijl de witte stukken op f7 gericht staan is riskant; maak eerst je ontwikkeling af.
+#9 Smith-Morra-gambiet
+Wit geeft een pion voor snelle ontwikkeling: Nxc3, Nf3, Bc4, O-O, Qe2, Rd1.
+Gebruik de open c- en d-lijn; richt je stukken op f7 en veld d6.
+Aannemen kan prima, maar wees voorzichtig: ontwikkel stevig, vaak met ...Nc6, ...e6, ...a6, ...Nge7 of ...d6.
+Weigeren met 3...Nf6 of 3...d5 leidt tot stellingen die op de Alapin lijken.
+Siberische val (truc van zwart): 1.e4 c5 2.d4 cxd4 3.c3 dxc3 4.Nxc3 Nc6 5.Nf3 e6 6.Bc4 Qc7 7.O-O Nf6 8.Qe2 Ng4 9.h3?? Nd4! en de dame gaat verloren vanwege ...Qh2 mat.
+Zwart: een vroeg ...Nf6 kan op e5 stuiten, en dan wordt het paard rondgejaagd.
+#10 Rossolimo-variant
+Bb5 vermijdt het open Siciliaans. Vaak beschadigt Bxc6 de zwarte pionnen, gevolgd door O-O, Re1, c3 en d4.
+De dubbelpion op de c-lijn kan later een doelwit zijn; speel voor een stabiel centrum.
+...g6 en ...Bg7 is stevig; ...e6 met ...Nge7 is een andere manier.
+Het loperpaar kan de beschadigde pionnen goedmaken; open de stelling.
+#11 McDonnell-aanval
+Direct f4 zonder Nc3. De plannen lijken op de Grand Prix, maar ...d5 is een sterk antwoord.
+2...d5 slaat meteen toe in het centrum en gebruikt dat e4 verzwakt is.
+#12 Damegambiet
+c4 valt d5 aan om de zwarte centrumpion weg te lokken en het centrum te veroveren. Het is geen echt gambiet: de pion win je meestal terug.
+Ontwikkeling: Nc3, Nf3, Bg5 of Bf4, e3. Torens naar c1 en d1.
+Hoofdkeuzes: houd d5 met ...e6 (geweigerd) of ...c6 (Slavisch), of sla met ...dxc4 (aangenomen).
+Het probleemstuk van zwart is de witveldige loper. Bedenk hoe die naar buiten komt.
+#13 Aangenomen Damegambiet
+Win de pion terug met e3 en Bxc4, of pak het centrum met e4.
+Ontwikkel na e3 en Bxc4 snel en speel op e4 of op een geïsoleerde d-pion met actieve stukken.
+Sla op c4, maar probeer de pion niet te houden. Gebruik de tijd om te ontwikkelen: ...Nf6, ...e6, ...c5, ...a6.
+Val d4 aan met ...c5 om je spel te bevrijden.
+Zwart: de pion houden met ...b5 is een fout: 1.d4 d5 2.c4 dxc4 3.e3 b5? 4.a4 c6 5.axb5 cxb5 6.Qf3 wint de toren op a8.
+Wit: meteen e4 kan ...e5 toelaten, waarna zwart goed spel krijgt.
+#14 Geweigerd Damegambiet
+Typische opstelling: Nc3, Bg5 (penning), e3, Nf3, Rc1, Bd3. Druk op de c-lijn en d5.
+Bg5 pent het paard op f6 en voert de druk op d5 op; Rc1 kijkt naar c7.
+Een bekend plan is ruilen op d5 en de minderheidsaanval spelen (zie de ruilvariant).
+Stevig en betrouwbaar. Ontwikkel met ...Nf6, ...Be7, ...O-O, ...Nbd7.
+De bevrijdende opstoten zijn ...c5 en ...e5. Zonder een van beide blijft zwart passief.
+De loper op c8 is het probleemstuk: haal hem naar buiten met ...b6 en ...Bb7, of na ...dxc4 en ...e5.
+Olifantenval (truc van zwart): 1.d4 d5 2.c4 e6 3.Nc3 Nf6 4.Bg5 Nbd7 5.cxd5 exd5 6.Nxd5?? Nxd5! 7.Bxd8 Bb4+ 8.Qd2 Bxd2+ 9.Kxd2 Kxd8 en zwart staat een stuk voor. De pion op d5 lijkt alleen maar los te staan.
+Wit: op Bg5 met het damepaard nog op b1 kan zwart ideeën met ...Bb4+ hebben; ken je zetvolgorde.
+#15 Damegambiet, ruilvariant
+Het klassieke plan: de minderheidsaanval. Rb1, b4, a4 en b5 om een zwakke pion op c6 te maken na ...cxb5 of bxc6.
+Typische opstelling: Bg5, e3, Bd3, Qc2, Nge2 of Nf3, O-O.
+Of speel f3 en e4 voor een opmars in het centrum als je kort rokeert met Nge2.
+Speel op de koningsvleugel: paard naar e4, ideeën met ...f5, torens naar de e-lijn.
+Je witveldige loper heeft nu de diagonaal c8-h3; ruil hem als het kan met ...Bf5 tegen de goede loper van wit.
+Beantwoord de minderheidsaanval met ...a6 of ...b6, afhankelijk van waar je de zwakte wilt hebben.
+#16 Damegambiet, orthodoxe variant
+Ontwikkel met e3, Nf3, Rc1, Bd3. Druk op c7 en d5.
+Speel Bxf6 niet te vroeg; het loperpaar kan ertoe doen.
+Haal druk weg met ...h6, ...Ne4 of het idee van Lasker om stukken te ruilen.
+Bereid ...c5 voor, of ...dxc4 gevolgd door ...e5.
+#17 Slavische verdediging
+Typische opstelling: Nf3, Nc3, e3 of a4 tegen ...dxc4 en ...b5.
+Tegen ...Bf5 is Qb3 met een aanval op b7 een standaardidee.
+Houd de witveldige loper vrij: ontwikkel hem met ...Bf5 of ...Bg4 voor ...e6.
+...dxc4 gevolgd door ...b5 kan hier, omdat ...c6 b5 steunt.
+Zwart: let na ...Bf5 op b7 als de witte dame naar b3 gaat.
+#18 Half-Slavisch
+Heel scherpe varianten (Botvinnik, Moskou) of rustiger met e3. Weet wat je wilt.
+De opstoot e4 is typisch zodra wit ontwikkeld is.
+Stevige structuur; ...dxc4 met ...b5 en ...Bb7 (Meran) geeft actief spel op de damevleugel.
+De loper op c8 gaat na ...b5 naar b7.
+#19 Albins tegengambiet
+Neem de pion met dxe5 en ontwikkel met Nf3, g3, Bg2, Nbd2. Win de pion op d4 later.
+Speel e3 niet te vroeg: de pion op d4 kan met trucs op e3 slaan.
+Na 3.dxe5 d4 zit de pion op d4 wit in de weg. Ontwikkel met ...Nc6, ...Bg4/...Be6, ...Qd7, ...O-O-O.
+Zwart wil snel ontwikkelen en aanvallen.
+Lasker-val: 1.d4 d5 2.c4 e5 3.dxe5 d4 4.e3? Bb4+ 5.Bd2 dxe3! 6.Bxb4?? exf2+ 7.Ke2 fxg1=N+! wint.
+Wit: laat de pion op d4 geen monster worden; speel Nf3, g3, Bg2 en Nbd2-b3 om hem aan te vallen.
+#20 Chigorin-verdediging
+cxd5 Qxd5 e3 en Nf3; of Nf3 en Nc3. Win tijd tegen de zwarte dame als het kan.
+Actief spel met stukken: ...Bg4 om te pennen en d4 onder druk te zetten, met de opstoot ...e5.
+Zwart geeft het centrum op voor actieve stukken.
+#21 Italiaanse partij
+Bc4 richt zich op f7, het zwakste punt in het zwarte kamp.
+Twee plannen: rustig opbouwen met c3 en d3 (Giuoco Pianissimo), of snel een centrum met c3 en d4.
+Hoofdantwoorden: 3...Bc5 (Giuoco Piano), 3...Nf6 (Tweepaardenspel) of 3...Be7 (Hongaars, stevig).
+Houd f7 goed gedekt en rokeer vroeg.
+Val van Blackburne: 1.e4 e5 2.Nf3 Nc6 3.Bc4 Nd4!? 4.Nxe5? Qg5! 5.Nxf7?? Qxg2 6.Rf1 Qxe4+ 7.Be2 Nf3#. Wit moet gewoon rokeren of c3 spelen.
+Zwart: na een vroeg ...Bc5 en ...d6 kun je f7 verliezen als Ng5 komt en je niet oplet.
+#22 Giuoco Piano
+c3 bereidt d4 voor om met tempo op de loper op c5 een sterk centrum te bouwen.
+Of d3 met een rustige opbouw: Nbd2-f1-g3, h3, Re1, a4.
+Beide kanten richten zich op f7/f2. Ontwikkel met ...Nf6, ...d6, ...O-O.
+Speelt wit c3 en d4, wees dan klaar om terug te slaan met ...d5.
+#23 Giuoco Pianissimo
+Rustig manoeuvreren: O-O, Re1, Nbd2-f1-g3, h3, a4 om ruimte te winnen op de damevleugel, en d4 als je klaar bent.
+Bb3 en Bc2 houden de loper veilig voor ...Na5.
+Let op de penning ...Bg4 tegen je paard op f3; h3 voorkomt die.
+Doe hetzelfde: ...d6, ...O-O, ...a6, ...Ba7, ...h6, ...Re8.
+...Na5 om de sterke witte loper op c4/b3 te ruilen.
+Speel ...d5 als de witte stukken er niet klaar voor zijn om het af te straffen.
+#24 Italiaans, hoofdvariant met c3 en d4
+Speel na 5...exd4 6.cxd4 Bb4+ 7.Bd2 voor een rustige partij of 7.Nc3 (Møller) voor scherpe verwikkelingen.
+Het doel is het grote centrum met pionnen op e4 en d4.
+Pak het centrum meteen aan: speel na 6.cxd4 Bb4+ 7.Bd2 Bxd2+ 8.Nbxd2 de zet 8...d5! om het witte centrum te breken.
+Laat wit niet gratis e5 en d5 spelen; dan kom je heel krap te staan.
+Zwart: bij passief spel verjaagt e5 het paard op f6 en d5 het paard op c6; sla als eerste toe met ...d5.
+#25 Evans-gambiet
+b4 geeft een pion om c3 en d4 met tempo op de loper te spelen.
+Ga verder met c3, d4, O-O, Qb3 gericht op f7, en ontwikkel snel.
+Sla met ...Bxb4 en ga na c3 terug met ...Ba5. Wees bereid de pion terug te geven.
+...d6 en stevig ontwikkelen neutraliseert de aanval.
+Zwart: nog meer pionnen pakken met ...exd4 en ...dxc3 loopt vaak op een verpletterende ontwikkelingsvoorsprong uit.
+#26 Tweepaardenspel
+4.Ng5 valt f7 direct aan, 4.d4 opent het centrum, 4.d3 is de rustige keuze.
+Na 4.Ng5 d5 5.exd5 moet zwart kiezen tussen ...Na5 (hoofdvariant) en ...Nxd5 (riskant).
+Val e4 aan in plaats van passief te verdedigen.
+Na 4.Ng5 d5 5.exd5 Na5 geeft zwart een pion voor ontwikkeling en een aanval op de witte loper.
+Zwart: 5...Nxd5 laat de Fried Liver (6.Nxf7) of de nog sterkere Lolli-aanval (6.d4) toe.
+#27 Tweepaardenspel, hoofdvariant met 4.Ng5
+Ga na 6.Bb5+ c6 7.dxc6 bxc6 terug met de loper (varianten met Be2 of Qf3). Je staat een pion voor, maar achter in ontwikkeling.
+Zet eerst alles stevig en gebruik dan pas de extra pion.
+Je staat een pion achter, maar krijgt snelle ontwikkeling en een aanval op het witte paard en de loper.
+Speel ...h6 en ...e4 om het paard te verjagen en ruimte te winnen.
+#28 Fried Liver-aanval
+Na 6...Kxf7 7.Qf3+ Ke6 8.Nc3 staat de zwarte koning in het midden. Val het gepende paard op d5 met alles aan: Nc3, O-O, Re1 en d4.
+Geef alleen verder schaak als dat nieuwe stukken in het spel brengt.
+Verdedigen kan, maar is in een partij van 10 minuten heel moeilijk. Vermijd het liever: speel 5...Na5 in plaats van 5...Nxd5.
+#29 Traxler-tegenaanval
+Het veiligst is 5.Bxf7+ Ke7 6.Bb3 (of Bd5) en daarna de verwikkelingen oplossen. 5.Nxf7 Bxf2+ is een wilde boel.
+Ken de variant of vermijd Ng5 met 4.d3.
+Zwart negeert f7 en valt f2 aan. Heel scherp; speel het alleen als je de varianten kent.
+#30 Hongaarse verdediging
+Pak het centrum met d4. Zwart staat stevig maar passief.
+Stevige opstelling met ...d6, ...Nf6, ...O-O. Vermijdt scherpe varianten, maar geeft wit ruimte.
+#31 Aangenomen Koningsgambiet
+Speel Nf3 om ...Qh4+ te voorkomen, daarna d4 en Bxf4 om de pion terug te winnen met een groot centrum.
+Na de rokade gaat de f-lijn open voor je toren; f7 is het doelwit.
+Schuif de pionnen niet op voordat je stukken buiten staan.
+...g5 houdt de pion maar verzwakt je koningsvleugel; ...d5 of ...Nf6 met ...d5 geeft de pion terug voor snelle ontwikkeling.
+Val e4 en het centrum aan in plaats van je aan f4 vast te klampen.
+Wit: Bc4 voor d4 laat zwart de pion houden met ...g5; is ...Nc6 al gespeeld, dan is eerst 4.d4 zuiverder.
+#32 Koningsgambiet met ...Nc6
+Ga verder met Nf3; na ...exf4 speel je d4 en Bxf4. Het centrum is de bedoeling van f4.
+Vermijd vroeg fxe5 Nxe5: dat geeft zwart gratis een centraal paard.
+...exf4 gaat over in het aangenomen gambiet; ...d6 of ...Bc5 houdt het geweigerd.
+#33 Falkbeer-tegengambiet
+exd5 is het hoofdantwoord; speel na ...e4 d3 om de opgeschoven pion af te breken.
+Sla meteen toe in het centrum; de pion op e4 zit wit in de weg als hij gesteund wordt.
+#34 Geweigerd Koningsgambiet, klassiek
+Sla nog niet op e5: fxe5?? Qh4+ wint. Speel eerst Nf3.
+Bereid c3 en d4 voor om de loper op c5 af te stompen.
+De loper op c5 maakt kort rokeren voor wit lastig. Houd hem daar.
+Wit: 3.fxe5?? Qh4+ 4.g3 Qxe4+ wint de toren op h1.
+#35 Weense partij
+Nc3 houdt f4 achter de hand (Weens gambiet) of speelt Bc4 gericht op f7.
+Tegen ...Nf6 slaat f4 toe in het centrum.
+...Nf6 en ...d5 is het actieve antwoord; ...Bc5 en ...Nc6 is stevig.
+#36 Spaanse partij
+Bb5 valt de verdediger van e5 aan. Het plan is rustig opbouwen: O-O, Re1, c3, d4.
+Houd de witveldige loper (terug naar a4, b3, c2) gericht op de koningsvleugel.
+De paardroute Nbd2-f1-g3 is typisch.
+Hoofdantwoorden: 3...a6 (Morphy), 3...Nf6 (Berlijns).
+Zwart wint vaak ruimte met ...a6, ...b5 en speelt ...d6, ...Be7, ...O-O.
+Wit: Bxc6 en Nxe5 wint nog geen pion zolang ...Qd4 of ...Qg5 een vork geeft.
+#37 Spaans, Morphy-verdediging
+Ba4 houdt de druk; Bxc6 (ruilvariant) geeft zwart een dubbelpion.
+Hoofdvariant: Ba4 Nf6 O-O Be7 Re1 b5 Bb3 d6 c3 O-O h3, en dan d4.
+...b5 drijft de loper terug; ...Na5 ruilt hem later.
+Speel ...d6, ...Be7, ...O-O en een plan op de damevleugel met ...c5.
+Val van de ark van Noach (truc van zwart): staat de witte loper op b3 na ...a6, ...b5, dan kan ...c5-c4 hem vangen.
+#38 Spaans, ruilvariant
+Je gaf de loper om de zwarte pionnen te beschadigen. Stuur aan op het eindspel: jouw meerderheid op de koningsvleugel is gezond, die van zwart op de damevleugel is verlamd.
+Je krijgt het loperpaar. Houd de stukken actief en vermijd eenvoudige eindspelen.
+#39 Spaans, Berlijnse verdediging
+O-O en Re1 of d3 zijn de belangrijkste keuzes; varianten met Nxe5 leiden naar het Berlijnse eindspel.
+Stevig en moeilijk te breken. In het Berlijnse eindspel heeft zwart het loperpaar en moet hij zijn koning goed inzetten.
+#40 Schotse partij
+Open meteen het centrum. Ontwikkel na ...exd4 Nxd4 snel en gebruik de extra ruimte.
+Tegen ...Nf6 kan e5 het paard verjagen.
+Sla terug met ...Nf6 of ...Bc5. Na Nxc6 bxc6 worden je centrumpionnen beweeglijk met ...d5.
+#41 Russische partij
+Ga na Nxe5 d6 terug met Nf3 en neem daarna pas op e4.
+Symmetrisch en stevig. Doe de witte zetten niet blindelings na.
+Zwart: 3.Nxe5 Nxe4? 4.Qe2! Nf6?? 5.Nc6+ wint de dame met aftrekschaak. Speel eerst 3...d6.
+#42 Philidor-verdediging
+d4 pakt het centrum; zwart staat wat passief. Ontwikkel natuurlijk en gebruik de ruimte.
+Stevig maar krap. Houd e5 met ...Nd7, ...Ngf6, ...Be7.
+Mat van Légal: 1.e4 e5 2.Nf3 d6 3.Bc4 Bg4 4.Nc3 g6? 5.Nxe5! Bxd1?? 6.Bxf7+ Ke7 7.Nd5# - een penning is niet altijd een penning.
+#43 Caro-Kann
+Kies na d4 d5 de doorschuifvariant (e5), de ruilvariant (exd5) of de klassieke (Nc3).
+De witveldige loper van zwart komt naar buiten voor ...e6, dus reken er niet op dat hij passief blijft.
+Hierna ...d5. Stevige structuur; ontwikkel de witveldige loper naar f5 of g4 voor ...e6.
+De opstoten zijn ...c5 en ...e5.
+#44 Caro-Kann met 2.f4
+Na 2...d5 3.e5 krijg je een structuur als in de doorschuifvariant, met f4 als steun voor e5; plan Nf3, d4 en ruimte op de koningsvleugel.
+3.exd5 cxd5 geeft zwart makkelijk spel; e4 houden met 3.d3 of 3.Nc3 is ambitieuzer.
+2...d5 valt e4 meteen aan. Ontwikkel na 3.e5 met ...Bf5, ...e6 en sla toe met ...c5.
+De pion op f4 verzwakt de zwarte velden op de witte koningsvleugel en de diagonaal e1-h4.
+#45 Caro-Kann, doorschuifvariant
+Ruimte op de koningsvleugel; plannen met Nf3, Be2, O-O, c3 of het scherpe h4.
+Houd de pion op e5 gesteund.
+Eerst ...Bf5, dan ...e6, ...c5 om de keten bij d4 aan te vallen.
+...Nd7, ...Ne7 en ...c5 is de standaardopstelling.
+#46 Caro-Kann, ruilvariant
+Symmetrisch. Bd3, c3, Bf4 en druk op b7/h7 is typisch (Panov met c4 is scherper).
+Ontwikkel met ...Nc6, ...Nf6, ...Bg4 en gebruik de halfopen c-lijn.
+#47 Caro-Kann, klassieke variant
+Ng3 wint tijd op de loper; h4-h5 wint ruimte en drijft de loper naar h7.
+Stevig: ...e6, ...Nd7, ...Ngf6, ...Be7, vaak met lange rokade.
+#48 Franse verdediging
+Na d4 d5: doorschuiven (e5), ruilen (exd5), Tarrasch (Nd2) of Nc3.
+De witveldige loper van zwart zit vaak opgesloten; houd dat zo.
+Hierna ...d5. Zwart valt het centrum aan met ...c5 en ...f6.
+De loper op c8 is het probleemstuk: plan ...b6 en ...Ba6, of ...Bd7-b5.
+#49 Frans, doorschuifvariant
+Houd d4 met c3 en Nf3; je hebt ruimte op de koningsvleugel voor een aanval.
+Laat d4 niet vallen onder de druk van ...c5, ...Nc6, ...Qb6.
+Val de basis van de keten aan: ...c5, ...Nc6, ...Qb6, en later ...f6.
+Wit: sla na ...Qb6 en ...cxd4 niet terug met cxd4 als ...Bb4+ materiaal wint; ken je zetvolgorde.
+#50 Frans, ruilvariant
+Symmetrisch en open. Ontwikkel en speel op kleine voordelen; c4 maakt het scherper.
+De loper op c8 is nu vrij. Makkelijk gelijk spel met natuurlijke ontwikkeling.
+#51 Frans, Winawer
+e5 en dan a3 dwingt ...Bxc3 af; jij krijgt het loperpaar en de zwarte velden; Qg4 valt g7 aan.
+Geef wit een dubbelpion met ...Bxc3 en val de damevleugel aan met ...c5, ...Qa5, ...Nc6.
+#52 Frans, Tarrasch
+Nd2 vermijdt de penning van de Winawer; steun van c3 houdt d4 stevig.
+...c5 of ...Nf6 zijn de hoofdvarianten; er ontstaat vaak een geïsoleerde d-pion.
+#53 Scandinavische verdediging
+exd5 en win na ...Qxd5 tijd op de dame met Nc3.
+Ontwikkel snel: Nf3, d4, Bc4 of Be2, O-O.
+Ga na ...Qxd5 Nc3 terug naar a5 of d6. Ontwikkel met ...c6, ...Nf6, ...Bf5 of ...Bg4.
+#54 Pirc-verdediging
+Groot centrum; agressief met f4 (Oostenrijkse aanval) of Be3, Qd2, f3 en h4.
+Laat wit het centrum opbouwen en val het dan aan met ...c5 of ...e5. De loper op g7 doet het werk.
+#55 Aljechin-verdediging
+e5 jaagt het paard op; win ruimte, maar ga niet te ver.
+Lok de pionnen naar voren en val ze dan aan met ...d6 en stukken.
+#56 Damepion, 1...e6
+c4 leidt naar het geweigerd Damegambiet of Nimzo-achtige stellingen; e4 gaat over in het Frans.
+Flexibel: hierna ...d5 of ...Nf6.
+Tegen het rustige e3 is ...c5 goed, maar houd de pion op c5: vroeg ...c4 geeft hem cadeau aan de loper op f1.
+Zwart: ...c5 en ...c4 tegen e3 verliest de pion op c4 aan Bxc4.
+#57 Londen-systeem
+Opstelling: Bf4, e3, Nf3, c3, Bd3, Nbd2, O-O. Ne5 en een opmars op de koningsvleugel zijn typische plannen.
+Let op ...Qb6 met een aanval op b2.
+...c5 en ...Qb6 richt zich op b2; ...Bf5 of ...Bd6 om de sterke loper op f4 te ruilen.
+Wit: na ...Qb6 kost het negeren van b2 een pion; Qb3 of Qc1 dekt hem.
+#58 Colle-systeem
+Opstelling: Bd3, O-O, Nbd2, c3, en dan de opstoot e4. Ideeën met Bxh7+ duiken op als zwart kort rokeert.
+Ontwikkel vrij; ...c5 en ...Nc6 drukken op d4. Let op e4 en op het klassieke loperoffer.
+#59 Koningsindische verdediging
+Groot centrum. In de klassieke variant (Nf3, Be2, O-O) is c5 op de damevleugel het witte plan.
+Sla toe met ...e5 of ...c5; is het centrum dicht, val dan aan op de koningsvleugel met ...f5.
+#60 Nimzo-Indische verdediging
+Voorkom een goedkope dubbelpion; Qc2 of e3 zijn de hoofdzetten.
+Slaat zwart op c3, gebruik dan het loperpaar.
+Pen en speel vaak ...Bxc3 om wit een dubbelpion te geven; vecht daarna om e4 en de zwakte op c4.
+#61 Dame-Indische verdediging
+g3 en Bg2 vechten om de lange diagonaal; of a3 om ...Bb4 te voorkomen.
+...Bb7 beheerst e4; een stevige, flexibele opstelling.
+#62 Grünfeld-verdediging
+Pak het centrum met cxd5 Nxd5 e4; steun d4 tegen de loper op g7.
+Laat wit het centrum opbouwen en val het dan aan met ...c5, ...Nc6 en de loper op g7.
+#63 Benoni-verdediging
+Ruimtevoordeel. Plannen met e4 en de opstoot e5 in het centrum.
+Meerderheid op de damevleugel en de loper op g7; speel ...b5 en ...a6.
+#64 Hollandse verdediging
+g3 en Bg2 tegen de pion op f5; of het scherpe Staunton-gambiet met e4.
+Beheers e4; plannen met ...Nf6, ...e6, ...d6/d5 (Stonewall) en spel op de koningsvleugel.
+#65 Englund-gambiet
+Neem aan: dxe5. Ontwikkel met Nf3 en Bf4, maar let op b2 na ...Qe7 en ...Qb4+.
+Twijfelachtig gambiet; mik op ...Nc6 en ...Qe7 om e5 terug te winnen.
+Englund-val: 1.d4 e5 2.dxe5 Nc6 3.Nf3 Qe7 4.Bf4? Qb4+ 5.Bd2 Qxb2 6.Bc3 Bb4! 7.Qd2 Bxc3 8.Qxc3 Qc1#.
+#66 Engelse opening
+Controle van d5 vanaf de flank; vaak g3, Bg2, Nc3 en na ...e5 een omgekeerd Siciliaans.
+...e5 (omgekeerd Siciliaans), ...c5 (symmetrisch) of ...Nf6 met overgang naar opstellingen tegen 1.d4.
