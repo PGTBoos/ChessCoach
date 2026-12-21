@@ -7,6 +7,10 @@ Or you can train against the computer; even with various levels, there are two e
 The strongest engine, Stockfish, is used to analyse, and based on that, this program advises you.
 
 
+Included in this repo:
+- the source as python version.
+- A html that can be directly loaded from your PC (putting it on a web server probably won't work, you get CORS issues to download chess.com games).
+- And an APK file which you can install on your Android phone
 
 
 I hope you like it.
