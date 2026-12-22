@@ -41,7 +41,7 @@ def main():
     # The engine is kept as plain text and started as a Web Worker from a blob
     engine = '<script type="text/plain" id="sf-src">%s</script>\n' % read("stockfish.js")
 
-    for name in ("chess.js", "i18n.js", "coach.js", "maia.js", "app.js"):
+    for name in ("chess.js", "i18n.js", "coach.js", "detectors.js", "maia.js", "app.js"):
         code = read(name)
         assert "</script" not in code.lower(), name
         html = html.replace('<script src="%s"></script>' % name, "<script>\n%s\n</script>" % code)
@@ -68,7 +68,7 @@ def build_hosted(chess_url=CHESS_URL, sf_url=SF_URL, folder="page", sf_url2=SF_U
         '<script src="chess.js"></script>',
         '<script>window.SF_URL = "%s"; window.SF_URL2 = "%s";</script>\n<script src="%s"></script>' % (sf_url, sf_url2, chess_url))
     files = {"index.html": html}
-    for name in ("i18n.js", "coach.js", "maia.js", "app.js", "langs.json", "rules.json", "openings.json", "pieces.json", "maia_policy.json", "maia_convmap.json"):
+    for name in ("i18n.js", "coach.js", "detectors.js", "maia.js", "app.js", "langs.json", "rules.json", "openings.json", "pieces.json", "maia_policy.json", "maia_convmap.json"):
         files[name] = read(name)
     for name, text in files.items():
         with open(os.path.join(out_dir, name), "w", encoding="utf-8") as f:

@@ -41,7 +41,9 @@ Open `Chess coach.html` (the single-file build) by double-clicking it. Works off
   so there: download your games on chess.com (Games, Archive, Download) and open the .pgn file.  
 - **Analyse games**: paste PGN, enter your username, press Analyse. Each game gets an  
   evaluation graph with your critical moments marked; your mistakes go to the puzzles.  
-- **Rules and openings**: 238 rules and 67 openings, searchable.
+- **Rules and openings**: 238 rules and 67 openings, searchable.  
+  The coach recognises 210 of the rules in your games (marked "auto"), the others are general advice.  
+  For games with clock times (chess.com, lichess) it also looks at time trouble and moving too fast.
 
 - **PGN in any notation**: games written with Dutch, German, Norwegian, Spanish, French, Polish  
   and other piece letters are recognised and converted. Export is always English PGN.  
@@ -69,7 +71,8 @@ in `src/i18n.js` (LANGS, LETTERS, SIDES, FORMS).
 ## Android app
 
 `android/build_apk.sh` builds `dist/ChessCoach.apk`; the packages it needs are at the top of that file.  
-It makes a new signing key when `android/chesscoach.keystore` is missing. An app signed with  
+It makes a new signing key (`android/chesscoach.keystore` and `chesscoach.password`) when there is none.  
+Keep those two files private and never put them in the repository. An app signed with  
 another key can't update an installed one, it has to be removed first.
 
 ## The human-like opponent (Maia)
@@ -90,13 +93,15 @@ github.com/CSSLab/maia-chess, folder maia_weights); it stays in that browser.
 - `src/app.js` - trainer, setup editor, report, rules browser  
 - `src/i18n.js`, `src/lang/` - languages and PGN notation  
 - `make_langs.py`, `lang_keys.py` - check the translations and write `src/langs.json`  
-- `src/coach.js` - detectors, verdicts and explanations  
+- `src/coach.js` - verdicts, explanations and the first 54 rules  
+- `src/detectors.js` - the other rules the coach recognises  
 - `src/maia.js` - Maia network: weight loading, input planes, forward pass, move choice  
 - `src/chess.js`, `src/stockfish.js` - libraries (chess.js 0.10.3, Stockfish.js 10.0.2, GPL)  
 - `src/rules.json`, `src/openings.json`, `src/pieces.json` - data  
 - `src/maia_policy.json`, `src/maia_convmap.json` - Lc0 move tables (from the Lc0 source)  
 - `weights/` - Maia networks (GPL, from the maia-chess project)  
 - `build.py` - writes `dist/Chess coach.html` (everything inline) and `dist/page/` (hosted version)  
+- `test_rules.js`, `test_rules.json` - one position for every rule: `node test_rules.js`  
 - `test_coach.js` - detector test positions: `node test_coach.js`  
 - `e2e10.js` - the app in all languages (needs Playwright, and the APK built first)  
 

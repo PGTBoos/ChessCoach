@@ -2,7 +2,7 @@
 # Builds dist/ChessCoach.apk. On Ubuntu/Debian first:
 #   sudo apt install default-jdk-headless aapt apksigner zipalign dalvik-exchange libandroid-23-java
 #   pip install cairosvg
-# Every update must be signed with the same chesscoach.keystore, otherwise Android refuses it.
+# Every update must be signed with the same chesscoach.keystore (and chesscoach.password), otherwise Android refuses it.
 set -e
 cd "$(dirname "$0")"
 JAR=/usr/lib/android-sdk/platforms/android-23/android.jar
@@ -33,10 +33,12 @@ aapt package -f -0 arsc -M AndroidManifest.xml -S res -A assets -I $JAR -F $OUT/
 (cd $OUT && aapt add raw.apk classes.dex)
 zipalign -f -p 4 $OUT/raw.apk $OUT/aligned.apk
 
+# The key and its password stay on your own computer, never put them in the repository
 if [ ! -f chesscoach.keystore ]; then
-  keytool -genkeypair -keystore chesscoach.keystore -storepass chesscoach -alias chesscoach \
+  openssl rand -hex 16 > chesscoach.password
+  keytool -genkeypair -keystore chesscoach.keystore -storepass:file chesscoach.password -alias chesscoach \
     -keyalg RSA -keysize 2048 -validity 10000 -dname "CN=Chess coach"
 fi
-apksigner sign --ks chesscoach.keystore --ks-pass pass:chesscoach --out ../dist/ChessCoach.apk $OUT/aligned.apk
+apksigner sign --ks chesscoach.keystore --ks-pass file:chesscoach.password --out ../dist/ChessCoach.apk $OUT/aligned.apk
 rm -f ../dist/ChessCoach.apk.idsig
 apksigner verify --verbose --min-sdk-version 26 ../dist/ChessCoach.apk

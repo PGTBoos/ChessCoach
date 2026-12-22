@@ -39,12 +39,18 @@
   // Pos: a position with the helpers the detectors need
   // =====================================================================
 
+  // While one move is judged the detectors walk the same lines again and again:
+  // positions are remembered then, and forgotten afterwards (see runDetectors)
+  let pushed = null;
+
   class Pos {
     constructor(fen, last) {
       this.c = new ChessLib(fen);
       this.fen = this.c.fen();
       this.last = last || null;       // the move that led here (for zwischenzug)
       this._moves = null;
+      this._list = null;
+      this._att = {};
     }
     turn() { return this.c.turn(); }
     get(sq) { return this.c.get(sq); }
@@ -58,6 +64,12 @@
       return this.moves().find(m => m.from === from && m.to === to && (m.promotion || undefined) === promo) || null;
     }
     push(mv) {
+      if (!pushed) return this.makePush(mv);
+      const key = this.fen + uciOf(mv);
+      if (!pushed.has(key)) pushed.set(key, this.makePush(mv));
+      return pushed.get(key);
+    }
+    makePush(mv) {
       const c2 = new ChessLib(this.fen);
       const res = c2.move({ from: mv.from, to: mv.to, promotion: mv.promotion });
       return new Pos(c2.fen(), res);
@@ -72,15 +84,21 @@
     isStalemate() { return this.c.in_stalemate(); }
     isOver() { return this.c.game_over(); }
     pieceList() {
-      const out = [];
-      for (const sq of SQUARES) { const p = this.c.get(sq); if (p) out.push([sq, p]); }
-      return out;
+      // A Pos never changes, so the list is made only once
+      if (!this._list) {
+        this._list = [];
+        for (const sq of SQUARES) { const p = this.c.get(sq); if (p) this._list.push([sq, p]); }
+      }
+      return this._list;
     }
     pieces(type, color) { return this.pieceList().filter(([, p]) => p.type === type && p.color === color).map(([s]) => s); }
     king(color) { return this.pieces('k', color)[0]; }
 
     // Squares attacked by the piece on sq (including squares with own pieces)
     attacks(sq) {
+      return this._att[sq] || (this._att[sq] = this.findAttacks(sq));
+    }
+    findAttacks(sq) {
       const p = this.c.get(sq);
       if (!p) return [];
       const f0 = file(sq), r0 = rank(sq), out = [];
@@ -440,12 +458,14 @@
     return !!trade && uciOf(trade) !== uciOf(m.played);
   };
 
-  T.missed_fork = m => hasBest(m) && motifFork(m.board, m.best);
+  // The better move can't simply be taken: otherwise it is a trade, not a fork or a pin
+  const staysOn = m => { const s = walkLine(m.board, m.pvBest, 2)[1]; return !s || s.mv.to !== m.best.to; };
+  T.missed_fork = m => hasBest(m) && staysOn(m) && motifFork(m.board, m.best);
   T.skewer = m => hasBest(m) && motifSkewer(m.board, m.best);
   T.discovered_attack = m => hasBest(m) && motifDiscovered(m.board, m.best);
   T.remove_the_defender = m => hasBest(m) && motifRemoveDefender(m.board, m.best);
   T.trapped_piece = m => hasBest(m) && motifTrapped(m.board, m.best);
-  T.absolute_pin = m => hasBest(m) && motifPin(m.board, m.best);
+  T.absolute_pin = m => hasBest(m) && staysOn(m) && motifPin(m.board, m.best);
 
   T.promotion_tactics = m => {
     if (!hasBest(m) || m.board.typeAt(m.best.from) !== 'p') return false;
@@ -554,6 +574,8 @@
     if (!s || !s.pos.isCapture(s.mv) || s.pos.isEnPassant(s.mv)) return false;
     const b = s.pos, victim = b.get(s.mv.to), attacker = b.get(s.mv.from);
     if (!victim) return false;
+    // He takes back after a fair trade: that is not a loose piece
+    if (s.mv.to === m.played.to && m.board.isCapture(m.played) && m.board.valueAt(m.played.to) >= VALUE[victim.type]) return false;
     const undefended = !isDefended(b, s.mv.to, m.color);
     if (victim.type === 'p') return undefended;
     return undefended || VALUE[attacker.type] < VALUE[victim.type];
@@ -692,7 +714,9 @@
   P.knights_need_outposts = m => { if (!hasBest(m)) return false; const [p, b] = featurePair(m); return b.outposts > p.outposts; };
   P.bishop_pair_advantage = m => {
     if (!hasBest(m) || m.board.pieces('b', m.color).length < 2) return false;
-    const [p, b] = featurePair(m); return b.bishopPair && !p.bishopPair;
+    // after his reply: a bishop that captured something is only gone when he takes back
+    const pair = pos => pos.pieces('b', m.color).length >= 2;
+    return pair(playLine(afterBest(m), m.pvBest.slice(1), 1)) && !pair(playLine(after(m), m.pvAfter, 1));
   };
   P.fight_for_the_center = m => {
     if (!hasBest(m) || moveNumber(m.board) > 15) return false;
@@ -727,8 +751,11 @@
   const GROUPS = { endgame: E, tactical: T, positional: P };
   const ALL_IDS = [].concat(ORDER.endgame, ORDER.tactical, ORDER.positional);
 
+  // A specific rule that makes a more general one superfluous: { specific: [general, ...] }
+  const REPLACES = {};
+
   function runDetectors(m) {
-    const hits = [];
+    let hits = [];
     const run = g => {
       for (const id of ORDER[g]) {
         try { if (GROUPS[g][id](m)) hits.push(id); } catch (e) { /* a broken detector never stops the coach */ }
@@ -736,8 +763,42 @@
     };
     if (isEndgame(m.board)) run('endgame');
     run('tactical');
-    if (!hits.length) run('positional');
-    return hits;
+    if (hits.length < 2) run('positional');
+    // Walking into mate is always the first lesson
+    if (m.mateAfter !== null && m.mateAfter < 0) {
+      const mate = ['mate_on_g7_g2_with_queen_and_bishop', 'back_rank', 'mate_threat_allowed'].filter(id => hits.indexOf(id) >= 0);
+      hits = mate.concat(hits.filter(id => mate.indexOf(id) < 0));
+    }
+    const gone = new Set();
+    hits.forEach(id => (REPLACES[id] || []).forEach(g => gone.add(g)));
+    return hits.filter(id => !gone.has(id));
+  }
+
+  /*
+   * More detectors, see detectors.js. add(helpers) returns
+   * { endgame, tactical, positional, replaces }, each group an object { ruleId: m => true/false }.
+   * They run in the order in which they are written, 'after' puts them behind an existing rule.
+   */
+  function extend(add) {
+    const more = add({
+      VALUE, ROOK_DIRS, BISHOP_DIRS, KNIGHT_JUMPS, START_MINORS, CENTER, T, E, P,
+      file, rank, sqName, onBoard, other, distance, relRank, isLight, uciOf, playLine, walkLine,
+      isDefended, queensOnBoard, material, nonPawnMaterial, isEndgame, endgameType, isPassed, centerDistance,
+      forkedTargets, kingHasAir, linePairs, motifFork, motifSkewer, motifPin, motifDiscovered,
+      after, afterBest, hasBest, features, featurePair, enPrise, mateThreats, moveNumber,
+    });
+    for (const g of ['endgame', 'tactical', 'positional']) {
+      let at = 0;
+      for (const id of Object.keys(more[g])) {
+        if (id === 'after') continue;
+        GROUPS[g][id] = more[g][id];
+        const behind = more.after[id];
+        if (behind) at = ORDER[g].indexOf(behind) + 1;
+        ORDER[g].splice(at++, 0, id);
+        ALL_IDS.push(id);
+      }
+    }
+    Object.assign(REPLACES, more.replaces);
   }
 
   // =====================================================================
@@ -780,7 +841,12 @@
       rules: [],
     };
     m.allowsMate = mateA !== null && mateA < 0 && (mateB === null || mateB > 0);
-    if (!m.sameAsBest) m.rules = runDetectors(m);
+    if (!m.sameAsBest) {
+      pushed = new Map();
+      try { m.rules = runDetectors(m); } finally { pushed = null; }
+      // Only needed while judging, m itself stays in memory with the game
+      Object.keys(m).filter(k => k[0] === '_').forEach(k => delete m[k]);
+    }
     return m;
   }
 
@@ -1000,7 +1066,7 @@
 
   root.Coach = {
     Pos, playLine, walkLine, buildMoment, moveLoss, runDetectors, verdict, describeMove, explain, warnings, sentence, NAME, findOpening, describe, lineSan,
-    isEndgame, endgameType, moveNumber, moveLabel, winChance, uciOf, Engine, ALL_IDS,
+    isEndgame, endgameType, moveNumber, moveLabel, winChance, uciOf, Engine, ALL_IDS, extend,
     file, rank, sqName, SQUARES,
   };
 })(typeof window !== 'undefined' ? window : globalThis);

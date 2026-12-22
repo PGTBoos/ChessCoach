@@ -532,7 +532,7 @@ function parsePGNs(text) {
     if (found) games.pgnLang = found;
     const headers = g.header();
     const moves = g.history({ verbose: true });
-    games.push({ headers: headers, start: headers.FEN || START, ucis: moves.map(C.uciOf), sans: moves.map(m => m.san) });
+    games.push({ headers: headers, start: headers.FEN || START, ucis: moves.map(C.uciOf), sans: moves.map(m => m.san), clocks: C.clocks(chunk, headers.TimeControl) });
   });
   return games;
 }
@@ -785,6 +785,7 @@ async function runReport() {
 
     // Judge my moves
     const moments = [];
+    let lastMistake = -9;      // ply of my last mistake
     moves.forEach((mv, i) => {
       const pos = positions[i];
       if (i < book || (pc && pos.turn() !== pc) || !infos[i]) return;
@@ -796,6 +797,13 @@ async function runReport() {
       if (v === 'good') return;
       m.kind = v === 'mistake' ? 'Mistake' : 'Inaccuracy';
       m.ply = i;
+      // Rules about the clock and the game, behind the first rule about the position
+      const san = s => s.replace(/[+#]/g, ''), played = g.sans.slice(0, i).map(san);
+      m.rules.splice(1, 0, ...C.practical(m, Object.assign(C.clockAt(g.clocks, i), {
+        after_mistake: m.kind === 'Mistake' && lastMistake === i - 2,
+        book: g.start === START && i >= 4 && OPENINGS.some(o => o.moves.length > i && played.every((s, k) => s === san(o.moves[k]))),
+      })));
+      if (m.kind === 'Mistake') lastMistake = i;
       if (m.kind === 'Mistake' || m.rules.length) moments.push(m);
     });
     // Mistakes become puzzles and count in the progress overview (only your own moves)
