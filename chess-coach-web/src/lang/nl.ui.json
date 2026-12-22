@@ -281,7 +281,6 @@
  "Under Play you choose an opponent and play. The coach explains every move of yours and tells you when your opponent makes a mistake. The human-like opponents make human mistakes; good for practice.": "Onder Spelen kies je een tegenstander en speel je. De coach legt al je zetten uit en meldt het als je tegenstander een fout maakt. De menselijke tegenstanders maken menselijke fouten; goed om mee te oefenen.",
  "About this app": "Over deze app",
  "Free software under the GNU General Public License, version 3. You may use it, share it and change it; whoever passes it on also passes on the source code. There is no warranty.": "Vrije software onder de GNU General Public License, versie 3. Je mag de app gebruiken, delen en aanpassen; wie hem doorgeeft, geeft ook de broncode door. Er is geen garantie.",
- "The complete source is in chess-coach-source.zip. Ask whoever gave you this app for it.": "De volledige broncode zit in chess-coach-source.zip. Vraag erom bij degene van wie je deze app hebt.",
  "Your games, puzzles and progress stay on this device. Only the import contacts the internet: it asks chess.com for your public games. This app is not made by or connected to chess.com.": "Je partijen, puzzels en voortgang blijven op dit apparaat. Alleen het importeren gebruikt internet: het vraagt je openbare partijen op bij chess.com. Deze app is niet gemaakt door of verbonden aan chess.com.",
  "Piece drawings": "Tekeningen van de stukken",
  "Opponent is on.": "De tegenstander staat aan.",
@@ -365,6 +364,17 @@
  "Open games": "Open spelen",
  "Semi-open games": "Halfopen spelen",
  "Queen's pawn and closed": "Damepion en gesloten spelen",
- "Show the squares your pieces attack": "Toon de velden die jouw stukken aanvallen",
- "A black outline on the board marks a square you missed: the better move went there. The yin-yang button darkens all squares your pieces attack.": "Een zwarte rand op het bord is een veld dat je miste: daar ging de betere zet naartoe. De yin-yangknop maakt alle velden donkerder die jouw stukken aanvallen."
+ "The board": "Het bord",
+ "A black outline marks a square you missed: the better move went there.": "Een zwarte rand is een veld dat je miste: daar ging de betere zet naartoe.",
+ "The yin-yang button shows which squares are attacked. Tap once: grey circles for your pieces. Twice: white circles for your opponent as well. Three times: only your opponent. Four times: off.": "De yin-yangknop laat zien welke velden aangevallen worden. Eén keer tikken: grijze cirkels voor jouw stukken. Twee keer: ook witte cirkels voor je tegenstander. Drie keer: alleen je tegenstander. Vier keer: uit.",
+ "The bar above the board shows how the game goes: light is White's share, dark is Black's.": "De balk boven het bord laat zien hoe de partij verloopt: licht is het deel van wit, donker dat van zwart.",
+ "Take a move back and try something else: both lines are kept.": "Neem een zet terug en probeer iets anders: beide varianten blijven bewaard.",
+ "Start with Analyse: import a few of your games, and your first puzzles are ready here.": "Begin bij Analyseren: importeer een paar van je partijen, dan staan hier je eerste puzzels klaar.",
+ "Under your progress you see which rules keep coming back in your mistakes. That is what to work on.": "Bij je voortgang zie je welke regels steeds terugkomen in je fouten. Daar valt de meeste winst te halen.",
+ "Here are all the rules and openings of the coach. Search for a word, such as fork or Najdorf.": "Hier staan alle regels en openingen van de coach. Zoek op een woord, zoals vork of Najdorf.",
+ "Rules marked auto are recognised by the coach in your games. The others are general advice.": "Regels met het label auto herkent de coach in je partijen. De andere zijn algemene adviezen.",
+ "Press Add to repertoire at an opening, and you can practise it under Train.": "Kies bij een opening Aan repertoire toevoegen, dan kun je hem oefenen onder Trainen.",
+ "Version {n}": "Versie {n}",
+ "The complete source code is on GitHub:": "De volledige broncode staat op GitHub:",
+ "Show attacked squares: yours, yours and his, only his, none": "Toon aangevallen velden: die van jou, van jou en hem, alleen van hem, geen"
 }

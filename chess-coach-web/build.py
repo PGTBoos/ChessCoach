@@ -25,6 +25,10 @@ def main():
     # Translations: src/lang -> src/langs.json, stops when a text is missing
     if not make_langs.main():
         sys.exit(1)
+    with open(os.path.join(HERE, "android", "AndroidManifest.xml"), encoding="utf-8") as f:
+        version = f.read().split('versionName="')[1].split('"')[0]
+    if "const VERSION = '%s';" % version not in read("app.js"):
+        sys.exit("The version in src/app.js is not the same as in android/AndroidManifest.xml (%s)" % version)
     html = read("index.html")
 
     data = "".join(

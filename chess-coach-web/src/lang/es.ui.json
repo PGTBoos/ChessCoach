@@ -281,7 +281,6 @@
  "Under Play you choose an opponent and play. The coach explains every move of yours and tells you when your opponent makes a mistake. The human-like opponents make human mistakes; good for practice.": "En Jugar eliges un rival y juegas. El entrenador explica cada jugada que haces y te avisa cuando tu rival comete un error. Los rivales humanos cometen errores humanos; son buenos para practicar.",
  "About this app": "Sobre esta app",
  "Free software under the GNU General Public License, version 3. You may use it, share it and change it; whoever passes it on also passes on the source code. There is no warranty.": "Software libre bajo la GNU General Public License, versión 3. Puedes usarlo, compartirlo y cambiarlo; quien lo pasa a otros, pasa también el código fuente. No hay garantía.",
- "The complete source is in chess-coach-source.zip. Ask whoever gave you this app for it.": "El código fuente completo está en chess-coach-source.zip. Pídelo a quien te dio esta app.",
  "Your games, puzzles and progress stay on this device. Only the import contacts the internet: it asks chess.com for your public games. This app is not made by or connected to chess.com.": "Tus partidas, ejercicios y progreso se quedan en este dispositivo. Solo la importación usa internet: pide a chess.com tus partidas públicas. Esta app no está hecha por chess.com ni tiene relación con chess.com.",
  "Piece drawings": "Dibujos de las piezas",
  "Opponent is on.": "El rival está activado.",
@@ -365,6 +364,17 @@
  "Open games": "Juegos abiertos",
  "Semi-open games": "Juegos semiabiertos",
  "Queen's pawn and closed": "Peón de dama y juegos cerrados",
- "Show the squares your pieces attack": "Mostrar las casillas que atacan tus piezas",
- "A black outline on the board marks a square you missed: the better move went there. The yin-yang button darkens all squares your pieces attack.": "Un borde negro en el tablero marca una casilla que pasaste por alto: allí iba la jugada mejor. El botón del yin y el yang oscurece todas las casillas que atacan tus piezas."
+ "The board": "El tablero",
+ "A black outline marks a square you missed: the better move went there.": "Un borde negro marca una casilla que pasaste por alto: allí iba la jugada mejor.",
+ "The yin-yang button shows which squares are attacked. Tap once: grey circles for your pieces. Twice: white circles for your opponent as well. Three times: only your opponent. Four times: off.": "El botón del yin y el yang muestra qué casillas están atacadas. Un toque: círculos grises para tus piezas. Dos: también círculos blancos para tu rival. Tres: solo tu rival. Cuatro: nada.",
+ "The bar above the board shows how the game goes: light is White's share, dark is Black's.": "La barra sobre el tablero muestra cómo va la partida: lo claro es la parte de las blancas, lo oscuro la de las negras.",
+ "Take a move back and try something else: both lines are kept.": "Deshaz una jugada y prueba otra cosa: se guardan las dos variantes.",
+ "Start with Analyse: import a few of your games, and your first puzzles are ready here.": "Empieza por Analizar: importa algunas de tus partidas y aquí tendrás tus primeros ejercicios.",
+ "Under your progress you see which rules keep coming back in your mistakes. That is what to work on.": "En tu progreso ves qué reglas se repiten en tus errores. Eso es lo que conviene trabajar.",
+ "Here are all the rules and openings of the coach. Search for a word, such as fork or Najdorf.": "Aquí están todas las reglas y aperturas del entrenador. Busca una palabra, como horquilla o Najdorf.",
+ "Rules marked auto are recognised by the coach in your games. The others are general advice.": "Las reglas marcadas con auto las reconoce el entrenador en tus partidas. Las demás son consejos generales.",
+ "Press Add to repertoire at an opening, and you can practise it under Train.": "Pulsa Añadir al repertorio en una apertura y podrás practicarla en Entrenar.",
+ "Version {n}": "Versión {n}",
+ "The complete source code is on GitHub:": "El código fuente completo está en GitHub:",
+ "Show attacked squares: yours, yours and his, only his, none": "Mostrar casillas atacadas: las tuyas, las tuyas y las suyas, solo las suyas, ninguna"
 }

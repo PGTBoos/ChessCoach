@@ -281,7 +281,6 @@
  "Under Play you choose an opponent and play. The coach explains every move of yours and tells you when your opponent makes a mistake. The human-like opponents make human mistakes; good for practice.": "Under Spill velger du en motstander og spiller. Treneren forklarer hvert trekk du gjør, og sier fra når motstanderen gjør en feil. De menneskelige motstanderne gjør menneskelige feil; fint å øve på.",
  "About this app": "Om denne appen",
  "Free software under the GNU General Public License, version 3. You may use it, share it and change it; whoever passes it on also passes on the source code. There is no warranty.": "Fri programvare under GNU General Public License, versjon 3. Du kan bruke, dele og endre den; den som gir den videre, gir også videre kildekoden. Det er ingen garanti.",
- "The complete source is in chess-coach-source.zip. Ask whoever gave you this app for it.": "Hele kildekoden ligger i chess-coach-source.zip. Spør den du fikk appen av.",
  "Your games, puzzles and progress stay on this device. Only the import contacts the internet: it asks chess.com for your public games. This app is not made by or connected to chess.com.": "Partiene, oppgavene og fremgangen din blir på denne enheten. Bare importen bruker internett: den ber chess.com om de offentlige partiene dine. Denne appen er ikke laget av eller knyttet til chess.com.",
  "Piece drawings": "Tegninger av brikkene",
  "Opponent is on.": "Motstanderen er på.",
@@ -365,6 +364,17 @@
  "Open games": "Åpne spill",
  "Semi-open games": "Halvåpne spill",
  "Queen's pawn and closed": "Dronningbonde og lukkede spill",
- "Show the squares your pieces attack": "Vis feltene brikkene dine angriper",
- "A black outline on the board marks a square you missed: the better move went there. The yin-yang button darkens all squares your pieces attack.": "En svart ramme på brettet viser et felt du overså: dit gikk det bedre trekket. Yin-yang-knappen gjør alle feltene brikkene dine angriper mørkere."
+ "The board": "Brettet",
+ "A black outline marks a square you missed: the better move went there.": "En svart ramme viser et felt du overså: dit gikk det bedre trekket.",
+ "The yin-yang button shows which squares are attacked. Tap once: grey circles for your pieces. Twice: white circles for your opponent as well. Three times: only your opponent. Four times: off.": "Yin-yang-knappen viser hvilke felt som er angrepet. Trykk én gang: grå sirkler for brikkene dine. To ganger: hvite sirkler for motstanderen i tillegg. Tre ganger: bare motstanderen. Fire ganger: av.",
+ "The bar above the board shows how the game goes: light is White's share, dark is Black's.": "Feltet over brettet viser hvordan partiet går: lyst er hvits andel, mørkt er svarts.",
+ "Take a move back and try something else: both lines are kept.": "Ta tilbake et trekk og prøv noe annet: begge variantene blir tatt vare på.",
+ "Start with Analyse: import a few of your games, and your first puzzles are ready here.": "Begynn med Analyser: importer noen av partiene dine, så ligger de første oppgavene klare her.",
+ "Under your progress you see which rules keep coming back in your mistakes. That is what to work on.": "Under fremgangen din ser du hvilke regler som stadig går igjen i feilene dine. Det er det du bør jobbe med.",
+ "Here are all the rules and openings of the coach. Search for a word, such as fork or Najdorf.": "Her står alle reglene og åpningene til treneren. Søk etter et ord, som gaffel eller Najdorf.",
+ "Rules marked auto are recognised by the coach in your games. The others are general advice.": "Regler merket med auto kjenner treneren igjen i partiene dine. De andre er generelle råd.",
+ "Press Add to repertoire at an opening, and you can practise it under Train.": "Velg Legg til i repertoaret ved en åpning, så kan du øve på den under Tren.",
+ "Version {n}": "Versjon {n}",
+ "The complete source code is on GitHub:": "Hele kildekoden ligger på GitHub:",
+ "Show attacked squares: yours, yours and his, only his, none": "Vis angrepne felt: dine, dine og hans, bare hans, ingen"
 }

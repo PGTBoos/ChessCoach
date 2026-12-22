@@ -10,6 +10,7 @@ const $ = id => document.getElementById(id);
 const C = window.Coach;
 const t = I18N.t;                       // text in the chosen language
 const M = I18N.san;                     // move with local piece letters
+const VERSION = '1.4';      // the same as versionName in android/AndroidManifest.xml
 const START = 'rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1';
 const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
@@ -157,7 +158,7 @@ function pieceSVG(p) { return p ? PIECES[p.color + p.type.toUpperCase()] || '' :
 // A red cross over the king that is checkmated
 const MATE_CROSS = '<svg class="mate" viewBox="0 0 10 10"><path d="M1.5 1.5L8.5 8.5M8.5 1.5L1.5 8.5" stroke="#d11919" stroke-width="1.5" stroke-linecap="round"/></svg>';
 
-// opts: {flipped, sel, targets:[{sq, capture}], last:{from,to}, check, mate, attacked:Set, missed, coords}
+// opts: {flipped, sel, targets:[{sq, capture}], last:{from,to}, check, mate, mine:Set, his:Set, missed, coords}
 function boardHTML(pos, opts) {
   let html = '';
   for (let row = 0; row < 8; row++) {
@@ -169,9 +170,10 @@ function boardHTML(pos, opts) {
       if (opts.last && (sq === opts.last.from || sq === opts.last.to)) cls.push('last');
       if (sq === opts.sel) cls.push('sel');
       if (sq === opts.check) cls.push('chk');
-      if (opts.attacked && opts.attacked.has(sq)) cls.push('att');
       if (sq === opts.missed) cls.push('missed');
-      let inner = pieceSVG(pos.get(sq)) + (sq === opts.mate ? MATE_CROSS : '');
+      const piece = pos.get(sq);
+      let inner = (opts.mine && opts.mine.has(sq) ? '<i class="mine"></i>' : '') + pieceSVG(piece) +
+        (opts.his && opts.his.has(sq) ? '<i class="his' + (piece ? ' corner' : '') + '"></i>' : '') + (sq === opts.mate ? MATE_CROSS : '');
       const target = opts.targets && opts.targets.find(x => x.sq === sq);
       if (target) inner += target.capture ? '<div class="ring"></div>' : '<div class="dot"></div>';
       if (opts.coords) {
@@ -586,7 +588,8 @@ function render() {
   const targets = T.sel ? pos.moves().filter(m => m.from === T.sel).map(m => ({ sq: m.to, capture: pos.isCapture(m) })) : [];
   const check = pos.inCheck() ? pos.king(pos.turn()) : null;
   $('board').innerHTML = boardHTML(pos, { flipped: T.flipped, sel: T.sel, targets: targets, last: T.node.mv, check: check,
-    mate: pos.isCheckmate() ? check : null, attacked: T.fields ? attackedSquares(pos, T.player) : null, missed: missedSquare(), coords: true });
+    mate: pos.isCheckmate() ? check : null, mine: T.fields === 1 || T.fields === 2 ? attackedSquares(pos, T.player) : null,
+    his: T.fields >= 2 ? attackedSquares(pos, T.player === 'w' ? 'b' : 'w') : null, missed: missedSquare(), coords: true });
 
   // Arrows: the coach's view of the position before your move, or a hint
   let arrows = '';
@@ -1659,7 +1662,7 @@ function importError(e, user) {
   else if (e.code === 429) importMsg(t('chess.com asks to slow down (too many requests). Try again in a minute.'));
   else if (window.SF_URL) {
     importMsg(t('This web page may not contact chess.com. Use the app or the downloaded Chess coach.html, or the PGN route (see the help).'));
-    showHelp();
+    showHelp('report');
   } else importMsg(t('Could not reach chess.com ({error}). Try again later, or use the PGN route (see the help).', { error: e.message || '-' }));
   $('imp-go').disabled = false;
 }
@@ -1771,38 +1774,64 @@ function changeLanguage(lang) {
   if (REPORT_GAMES.length) renderReport();
 }
 
-function showHelp() {
+// Help for one tab, with the same closing part everywhere
+function showHelp(tab) {
   const steps = list => '<ol>' + list.map(x => '<li>' + esc(x) + '</li>').join('') + '</ol>';
   const link = url => '<a href="' + url + '">' + esc(url.replace('https://', '')) + '</a>';
-  $('help-body').innerHTML =
-    '<h3>' + t('Learn from your own chess.com games') + '</h3>' +
-    (window.SF_URL ? '<p>' + t('This web page may not contact chess.com. Steps 1 to 5 work in the app and in the downloaded Chess coach.html; here you use the PGN route below.') + '</p>' : '') +
-    steps([
-      t('Open Analyse.'),
-      t('Type your chess.com username. You do not need a password: the app only reads games that are already public.'),
-      t('Choose how many games and which type. Rapid is 10 minutes or more per player.'),
-      t('Press Import and analyse. The coach goes through every game; a game takes a few seconds up to a minute.'),
-      t('Press Train these mistakes now. Every mistake is a puzzle: find the better move.'),
-    ]) +
-    '<p>' + t('Next time, leave Only new games ticked: then you only get games the coach has not seen yet.') + '</p>' +
-    '<h3>' + t('The PGN route: any game, from any site') + '</h3>' +
-    steps([
-      t('Open the game on chess.com and choose Share, then PGN, and copy the text. On lichess: open the game and choose Share and export.'),
-      t('Paste it under Analyse and fill in your username.'),
-      t('Press Analyse.'),
-    ]) +
-    '<p>' + t('Games may be written with the piece letters of another language (Pf3, Sf3, Cf3): the app recognises them by itself.') + '</p>' +
-    '<h3>' + t('Playing against the coach') + '</h3>' +
-    '<p>' + t('Under Play you choose an opponent and play. The coach explains every move of yours and tells you when your opponent makes a mistake. The human-like opponents make human mistakes; good for practice.') + '</p>' +
-    '<p>' + t('A black outline on the board marks a square you missed: the better move went there. The yin-yang button darkens all squares your pieces attack.') + '</p>' +
-    '<h3>' + t('About this app') + '</h3>' +
-    '<p>' + t('Free software under the GNU General Public License, version 3. You may use it, share it and change it; whoever passes it on also passes on the source code. There is no warranty.') + ' ' + link('https://www.gnu.org/licenses/gpl-3.0.html') + '</p>' +
-    '<p>' + t('The complete source is in chess-coach-source.zip. Ask whoever gave you this app for it.') + '</p>' +
-    '<p>' + t('Your games, puzzles and progress stay on this device. Only the import contacts the internet: it asks chess.com for your public games. This app is not made by or connected to chess.com.') + '</p>' +
+  const h = x => '<h3>' + x + '</h3>', p = (...x) => x.map(y => '<p>' + y + '</p>').join('');
+  const help = {
+    play: () =>
+      h(t('Playing against the coach')) +
+      p(t('Under Play you choose an opponent and play. The coach explains every move of yours and tells you when your opponent makes a mistake. The human-like opponents make human mistakes; good for practice.'),
+        t('Take a move back and try something else: both lines are kept.')) +
+      h(t('The board')) +
+      p(t('The bar above the board shows how the game goes: light is White\'s share, dark is Black\'s.'),
+        t('A black outline marks a square you missed: the better move went there.'),
+        t('The yin-yang button shows which squares are attacked. Tap once: grey circles for your pieces. Twice: white circles for your opponent as well. Three times: only your opponent. Four times: off.')),
+    train: () =>
+      h(t('Puzzles from your mistakes')) +
+      p(t('Every mistake from Analyse and from your trainer games becomes a puzzle: find the better move. Solved ones come back after 1, 3, 7, 16 and 35 days; missed ones come back tomorrow.'),
+        t('Start with Analyse: import a few of your games, and your first puzzles are ready here.')) +
+      h(t('Opening drills')) +
+      p(t('Play your side of the opening; the computer varies the book replies. When you leave the book, you see the book move and its idea. Choose openings under Rules to build your repertoire.')) +
+      h(t('Endgame drills')) +
+      p(t('Against full-strength Stockfish. Win the won ones, hold the drawn ones.')) +
+      h(t('Your progress')) +
+      p(t('Under your progress you see which rules keep coming back in your mistakes. That is what to work on.')),
+    report: () =>
+      h(t('Learn from your own chess.com games')) +
+      (window.SF_URL ? p(t('This web page may not contact chess.com. Steps 1 to 5 work in the app and in the downloaded Chess coach.html; here you use the PGN route below.')) : '') +
+      steps([
+        t('Open Analyse.'),
+        t('Type your chess.com username. You do not need a password: the app only reads games that are already public.'),
+        t('Choose how many games and which type. Rapid is 10 minutes or more per player.'),
+        t('Press Import and analyse. The coach goes through every game; a game takes a few seconds up to a minute.'),
+        t('Press Train these mistakes now. Every mistake is a puzzle: find the better move.'),
+      ]) +
+      p(t('Next time, leave Only new games ticked: then you only get games the coach has not seen yet.')) +
+      h(t('The PGN route: any game, from any site')) +
+      steps([
+        t('Open the game on chess.com and choose Share, then PGN, and copy the text. On lichess: open the game and choose Share and export.'),
+        t('Paste it under Analyse and fill in your username.'),
+        t('Press Analyse.'),
+      ]) +
+      p(t('Games may be written with the piece letters of another language (Pf3, Sf3, Cf3): the app recognises them by itself.')),
+    rules: () =>
+      h(t('Rules')) +
+      p(t('Here are all the rules and openings of the coach. Search for a word, such as fork or Najdorf.'),
+        t('Rules marked auto are recognised by the coach in your games. The others are general advice.'),
+        t('Press Add to repertoire at an opening, and you can practise it under Train.')),
+  };
+  $('help-body').innerHTML = help[tab]() +
+    h(t('About this app')) +
+    p('<b>Chess Coach</b> - ' + t('Version {n}', { n: VERSION }),
+      t('Free software under the GNU General Public License, version 3. You may use it, share it and change it; whoever passes it on also passes on the source code. There is no warranty.') + ' ' + link('https://www.gnu.org/licenses/gpl-3.0.html'),
+      t('The complete source code is on GitHub:') + ' ' + link('https://github.com/PGTBoos/ChessCoach'),
+      t('Your games, puzzles and progress stay on this device. Only the import contacts the internet: it asks chess.com for your public games. This app is not made by or connected to chess.com.')) +
     '<p class="small">Stockfish.js 10 (GPL 3) ' + link('https://github.com/nmrugg/stockfish.js') + ' - Maia (GPL 3) ' + link('https://github.com/CSSLab/maia-chess') +
     ' - chess.js (BSD 2-Clause, Jeff Hlywa) ' + link('https://github.com/jhlywa/chess.js') + ' - ' + t('Piece drawings') + ': Colin M.L. Burnett (GPL)</p>';
   $('help-dialog').showModal();
-  $('help-body').scrollTop = 0;
+  $('help-dialog').scrollTop = 0;
 }
 
 // Drawn, because Windows has no flag emoji; the list itself uses the emoji
@@ -1819,21 +1848,21 @@ function wireLanguage() {
   $('lang').innerHTML = Object.keys(I18N.LANGS).map(l => '<option value="' + l + '">' + FLAGS[l].emoji + ' ' + I18N.LANGS[l] + '</option>').join('');
   $('lang').value = I18N.lang;
   $('flag').innerHTML = flagSVG(I18N.lang);
-  T.fields = store.get('chesscoach.fields', false);
-  const showFields = () => { $('b-fields').classList.toggle('on', T.fields); $('b-fields').setAttribute('aria-pressed', String(T.fields)); };
-  showFields();
+  // 0 off, 1 my squares, 2 mine and his, 3 only his
+  T.fields = +store.get('chesscoach.fields', 0) || 0;
+  $('b-fields').classList.toggle('on', T.fields > 0);
   $('b-fields').onclick = () => {
-    // From another tab: go to the board, and never switch it off unseen
+    // From another tab: go to the board first, and never switch it off unseen
     const onBoard = !$('view-play').hidden;
-    T.fields = onBoard ? !T.fields : true;
+    T.fields = onBoard ? (T.fields + 1) % 4 : T.fields || 1;
     store.set('chesscoach.fields', T.fields);
-    showFields();
+    $('b-fields').classList.toggle('on', T.fields > 0);
     if (!onBoard) showTab('play');
     render();
   };
   $('lang').onchange = () => changeLanguage($('lang').value);
-  $('b-help').onclick = showHelp;
-  $('imp-help').onclick = showHelp;
+  $('b-help').onclick = () => showHelp(['play', 'train', 'report', 'rules'].find(x => !$('view-' + x).hidden));
+  $('imp-help').onclick = () => showHelp('report');
 }
 
 // ================================================================ wiring
@@ -1846,7 +1875,7 @@ function showTab(name) {
   if (name === 'rules' && !$('rules-out').innerHTML) renderRules();
   if (name === 'train') renderTrain();
   // The first visit explains how the import works
-  if (name === 'report' && !store.get('chesscoach.helped', false)) { store.set('chesscoach.helped', true); showHelp(); }
+  if (name === 'report' && !store.get('chesscoach.helped', false)) { store.set('chesscoach.helped', true); showHelp('report'); }
 }
 
 function wire() {

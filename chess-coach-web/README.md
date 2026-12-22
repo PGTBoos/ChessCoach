@@ -47,8 +47,10 @@ Open `Chess coach.html` (the single-file build) by double-clicking it. Works off
 
 - **PGN in any notation**: games written with Dutch, German, Norwegian, Spanish, French, Polish  
   and other piece letters are recognised and converted. Export is always English PGN.  
-- **Help**: the ? at the top, with the steps to import chess.com games. It opens by itself  
-  the first time you visit Analyse.
+- **Help**: the ? at the top explains the tab you are on. The steps to import chess.com games  
+  also open by themselves the first time you visit Analyse.  
+- **Attacked squares**: tap the yin-yang for your squares (grey), yours and his (grey and white),  
+  only his, or none.
 
 ## Languages
 

@@ -51,7 +51,7 @@ main{max-width:1240px;margin:auto;padding:16px}
     <h1>Chess coach</h1>
     <button id="b-help" class="tool" aria-label="Help">?</button>
     <span class="tool"><span id="flag"></span><select id="lang" aria-label="Language"></select></span>
-    <button id="b-fields" class="tool" aria-label="Show the squares your pieces attack" aria-pressed="false"><svg width="24" height="24" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10.5" fill="#fff" stroke="#111"/><path d="M12 1.5a10.5 10.5 0 0 1 0 21a5.25 5.25 0 0 1 0-10.5a5.25 5.25 0 0 0 0-10.5z" fill="#111"/><circle cx="12" cy="6.75" r="1.7" fill="#111"/><circle cx="12" cy="17.25" r="1.7" fill="#fff"/></svg></button>
+    <button id="b-fields" class="tool" aria-label="Show attacked squares: yours, yours and his, only his, none"><svg width="24" height="24" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10.5" fill="#fff" stroke="#111"/><path d="M12 1.5a10.5 10.5 0 0 1 0 21a5.25 5.25 0 0 1 0-10.5a5.25 5.25 0 0 0 0-10.5z" fill="#111"/><circle cx="12" cy="6.75" r="1.7" fill="#111"/><circle cx="12" cy="17.25" r="1.7" fill="#fff"/></svg></button>
   </div>
   <nav>
     <button id="tab-play" class="on">Play</button>
@@ -74,8 +74,12 @@ main{max-width:1240px;margin:auto;padding:16px}
 .sq .ring{position:absolute;inset:4%;border-radius:50%;border:5px solid rgba(0,0,0,.25)}
 .sq .co{position:absolute;font-size:11px;font-weight:600;opacity:.75;color:#3d2b1a;pointer-events:none}
 .sq .cf{right:4px;bottom:1px}.sq .cr{left:3px;top:1px}
-/* squares my pieces attack (yin-yang button) */
-.sq.att::before{content:"";position:absolute;inset:0;background:rgba(0,0,0,.2);pointer-events:none}
+/* Attacked squares (yin-yang button): grey for my pieces, white for his.
+   On a square with a piece the white circle sits in the corner, otherwise the piece would hide it */
+.sq .mine,.sq .his{position:absolute;border-radius:50%;pointer-events:none}
+.sq .mine{inset:10%;background:rgba(0,0,0,.24)}
+.sq .his{inset:30%;background:#fff;box-shadow:0 0 0 1px rgba(0,0,0,.35)}
+.sq .his.corner{inset:3% 3% auto auto;width:28%;height:28%}
 /* the square of the better move I missed */
 .sq.missed::after{content:"";position:absolute;inset:0;border:3px solid #000;pointer-events:none}
 .arrows{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}

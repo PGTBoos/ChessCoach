@@ -281,7 +281,6 @@
  "Under Play you choose an opponent and play. The coach explains every move of yours and tells you when your opponent makes a mistake. The human-like opponents make human mistakes; good for practice.": "Unter Spielen wählst du einen Gegner und spielst los. Der Coach erklärt jeden deiner Züge und sagt dir, wenn dein Gegner einen Fehler macht. Die menschlichen Gegner machen menschliche Fehler; gut zum Üben.",
  "About this app": "Über diese App",
  "Free software under the GNU General Public License, version 3. You may use it, share it and change it; whoever passes it on also passes on the source code. There is no warranty.": "Freie Software unter der GNU General Public License, Version 3. Du darfst sie benutzen, weitergeben und ändern; wer sie weitergibt, gibt auch den Quellcode weiter. Es gibt keine Garantie.",
- "The complete source is in chess-coach-source.zip. Ask whoever gave you this app for it.": "Der vollständige Quellcode ist in chess-coach-source.zip. Frag die Person danach, von der du diese App hast.",
  "Your games, puzzles and progress stay on this device. Only the import contacts the internet: it asks chess.com for your public games. This app is not made by or connected to chess.com.": "Deine Partien, Aufgaben und dein Fortschritt bleiben auf diesem Gerät. Nur der Import benutzt das Internet: Er fragt bei chess.com deine öffentlichen Partien ab. Diese App stammt nicht von chess.com und ist nicht mit chess.com verbunden.",
  "Piece drawings": "Figurenzeichnungen",
  "Opponent is on.": "Der Gegner ist an.",
@@ -365,6 +364,17 @@
  "Open games": "Offene Spiele",
  "Semi-open games": "Halboffene Spiele",
  "Queen's pawn and closed": "Damenbauer und geschlossene Spiele",
- "Show the squares your pieces attack": "Zeige die Felder, die deine Figuren angreifen",
- "A black outline on the board marks a square you missed: the better move went there. The yin-yang button darkens all squares your pieces attack.": "Ein schwarzer Rand auf dem Brett zeigt ein Feld, das du übersehen hast: Dorthin ging der bessere Zug. Die Yin-Yang-Taste macht alle Felder dunkler, die deine Figuren angreifen."
+ "The board": "Das Brett",
+ "A black outline marks a square you missed: the better move went there.": "Ein schwarzer Rand zeigt ein Feld, das du übersehen hast: Dorthin ging der bessere Zug.",
+ "The yin-yang button shows which squares are attacked. Tap once: grey circles for your pieces. Twice: white circles for your opponent as well. Three times: only your opponent. Four times: off.": "Die Yin-Yang-Taste zeigt, welche Felder angegriffen sind. Einmal tippen: graue Kreise für deine Figuren. Zweimal: dazu weiße Kreise für deinen Gegner. Dreimal: nur dein Gegner. Viermal: aus.",
+ "The bar above the board shows how the game goes: light is White's share, dark is Black's.": "Der Balken über dem Brett zeigt den Verlauf der Partie: Hell ist der Anteil von Weiß, dunkel der von Schwarz.",
+ "Take a move back and try something else: both lines are kept.": "Nimm einen Zug zurück und versuche etwas anderes: Beide Varianten bleiben erhalten.",
+ "Start with Analyse: import a few of your games, and your first puzzles are ready here.": "Beginne mit Analysieren: Importiere ein paar deiner Partien, dann warten hier deine ersten Aufgaben.",
+ "Under your progress you see which rules keep coming back in your mistakes. That is what to work on.": "Bei deinem Fortschritt siehst du, welche Regeln in deinen Fehlern immer wiederkehren. Daran lohnt es sich zu arbeiten.",
+ "Here are all the rules and openings of the coach. Search for a word, such as fork or Najdorf.": "Hier stehen alle Regeln und Eröffnungen des Coachs. Suche nach einem Wort, etwa Gabel oder Najdorf.",
+ "Rules marked auto are recognised by the coach in your games. The others are general advice.": "Regeln mit der Marke auto erkennt der Coach in deinen Partien. Die anderen sind allgemeine Ratschläge.",
+ "Press Add to repertoire at an opening, and you can practise it under Train.": "Wähle bei einer Eröffnung Zum Repertoire hinzufügen, dann kannst du sie unter Trainieren üben.",
+ "Version {n}": "Version {n}",
+ "The complete source code is on GitHub:": "Der vollständige Quellcode ist auf GitHub:",
+ "Show attacked squares: yours, yours and his, only his, none": "Angegriffene Felder zeigen: deine, deine und seine, nur seine, keine"
 }
