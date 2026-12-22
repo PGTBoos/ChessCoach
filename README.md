@@ -37,4 +37,4 @@ If you pass it on, pass on the source code too (a link to this page is fine).
 
 I hope you like it. If you do, a star is welcome.
 
-Peter Boos
+PGT Boos
