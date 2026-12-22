@@ -26,24 +26,39 @@ button.on{background:var(--band);color:var(--bandink);border-color:var(--band)}
 
 <style>
 header{background:var(--band);color:var(--bandink)}
-header .in{max-width:1240px;margin:auto;padding:14px 16px 0;display:flex;flex-wrap:wrap;align-items:end;gap:8px 24px}
-header h1{font-size:30px;line-height:1.05;margin:0 0 12px}
-nav{display:flex;gap:4px}
-nav button{border:0;border-radius:8px 8px 0 0;background:transparent;color:var(--bandink);opacity:.8;min-height:44px}
+/* Two rows of one line each on a phone (title with tools, tabs), one row on a wide screen */
+header .in{max-width:1240px;margin:auto;padding:4px 12px 0;display:flex;flex-wrap:wrap;align-items:end;gap:2px 24px}
+header .top{display:flex;align-items:center;gap:6px;min-height:40px}
+header h1{font-size:21px;line-height:1.1;margin:0 4px 0 0;white-space:nowrap}
+nav{display:flex;gap:2px}
+nav button{border:0;border-radius:8px 8px 0 0;background:transparent;color:var(--bandink);opacity:.8;min-height:38px;padding:4px 12px;white-space:nowrap}
 nav button.on{background:var(--bg);color:var(--ink);opacity:1}
-header .tools{display:flex;gap:8px;margin:0 0 8px auto}header .tools button,header .tools select{background:transparent;color:var(--bandink);border-color:rgba(255,255,255,.4);min-height:40px}header .tools option{color:#111;background:#fff}
+.tool{position:relative;flex:none;display:grid;place-items:center;width:38px;height:36px;min-height:0;padding:0;border:1px solid rgba(255,255,255,.4);border-radius:8px;background:transparent;color:var(--bandink);font-weight:700}
+.tool svg{display:block;pointer-events:none}.tool.on{background:var(--bandink);color:var(--band)}
+/* The list itself is the phone's own; it lies invisible over the flag */
+.tool select{position:absolute;inset:0;width:100%;height:100%;min-height:0;padding:0;border:0;opacity:0;cursor:pointer}
+.tool select option{color:#111;background:#fff}
+.tool:focus-within{outline:3px solid var(--accent);outline-offset:1px}
 main{max-width:1240px;margin:auto;padding:16px}
+@media(max-width:700px){
+  header .in{padding:2px 8px 0}nav{width:100%}nav button{flex:1 1 auto;padding:4px 6px;font-size:15px}
+  main{padding:6px 8px 16px}
+}
 .view[hidden]{display:none}
 </style>
 <header><div class="in">
-  <h1>Chess coach</h1>
+  <div class="top">
+    <h1>Chess coach</h1>
+    <button id="b-help" class="tool" aria-label="Help">?</button>
+    <span class="tool"><span id="flag"></span><select id="lang" aria-label="Language"></select></span>
+    <button id="b-fields" class="tool" aria-label="Show the squares your pieces attack" aria-pressed="false"><svg width="24" height="24" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10.5" fill="#fff" stroke="#111"/><path d="M12 1.5a10.5 10.5 0 0 1 0 21a5.25 5.25 0 0 1 0-10.5a5.25 5.25 0 0 0 0-10.5z" fill="#111"/><circle cx="12" cy="6.75" r="1.7" fill="#111"/><circle cx="12" cy="17.25" r="1.7" fill="#fff"/></svg></button>
+  </div>
   <nav>
     <button id="tab-play" class="on">Play</button>
     <button id="tab-train">Train</button>
-    <button id="tab-report">Analyse games</button>
-    <button id="tab-rules">Rules and openings</button>
+    <button id="tab-report">Analyse</button>
+    <button id="tab-rules">Rules</button>
   </nav>
-  <div class="tools"><button id="b-help">Help</button><select id="lang" aria-label="Language"></select></div>
 </div></header>
 
 <main>
@@ -59,6 +74,10 @@ main{max-width:1240px;margin:auto;padding:16px}
 .sq .ring{position:absolute;inset:4%;border-radius:50%;border:5px solid rgba(0,0,0,.25)}
 .sq .co{position:absolute;font-size:11px;font-weight:600;opacity:.75;color:#3d2b1a;pointer-events:none}
 .sq .cf{right:4px;bottom:1px}.sq .cr{left:3px;top:1px}
+/* squares my pieces attack (yin-yang button) */
+.sq.att::before{content:"";position:absolute;inset:0;background:rgba(0,0,0,.2);pointer-events:none}
+/* the square of the better move I missed */
+.sq.missed::after{content:"";position:absolute;inset:0;border:3px solid #000;pointer-events:none}
 .arrows{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
 .promo{position:absolute;inset:0;background:rgba(0,0,0,.45);display:flex;align-items:center;justify-content:center;gap:8px}
 .promo[hidden]{display:none}
@@ -86,7 +105,8 @@ select,input[type=text],textarea{min-height:40px;border:1px solid var(--line);bo
   background:var(--card);border:1px solid var(--line);font-variant-numeric:tabular-nums;font-size:20px;font-weight:600}
 .clock[hidden]{display:none}.clock.run{background:var(--band);color:var(--bandink)}.clock.low{background:var(--bad);color:#fff}
 .clock span{font-size:14px;font-weight:400}
-.graph{width:100%;height:90px;display:block;margin:6px 0}
+.graph{width:100%;height:90px;display:block;margin:6px 0;border-radius:4px}
+#graph{max-width:600px}#graph .graph{height:40px;margin:0 0 6px}
 .mode{border-left:4px solid var(--accent);padding:6px 10px;margin-bottom:8px;background:light-dark(#fff4ef,#2a1d18);border-radius:0 6px 6px 0}
 .settings{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:4px 12px;margin-top:10px;align-items:end}
 @media(max-width:500px){.settings{grid-template-columns:minmax(0,1fr)}}
@@ -104,6 +124,7 @@ dialog textarea{width:100%;min-height:200px}
 <section class="view" id="view-play">
   <div class="play">
     <div>
+      <div id="graph"></div>
       <div class="clock" id="clock-top" hidden></div>
       <div class="boardwrap">
         <div class="board" id="board"></div>
@@ -184,7 +205,6 @@ dialog textarea{width:100%;min-height:200px}
       </div>
       <div class="card">
         <div class="small" id="opening-name"></div>
-        <div id="graph"></div>
         <div class="moves" id="moves"></div>
         <div id="vars" style="margin-top:8px"></div>
       </div>
@@ -226,7 +246,7 @@ dialog textarea{width:100%;min-height:200px}
   <div class="train-grid">
     <div class="card">
       <h2>Puzzles from your mistakes</h2>
-      <div class="small">Every mistake from Analyse games and from your trainer games becomes a puzzle: find the better move.
+      <div class="small">Every mistake from Analyse and from your trainer games becomes a puzzle: find the better move.
         Solved ones come back after 1, 3, 7, 16 and 35 days; missed ones come back tomorrow.</div>
       <p><span class="big" id="pz-due">0</span> <span class="small" id="pz-total"></span></p>
       <div class="row"><button id="pz-start" class="on">Start puzzles</button><button id="pz-all">Practise all</button></div>
@@ -234,7 +254,7 @@ dialog textarea{width:100%;min-height:200px}
     <div class="card">
       <h2>Opening drills</h2>
       <div class="small">Play your side of the opening; the computer varies the book replies.
-        When you leave the book, you see the book move and its idea. Choose openings under Rules and openings to build your repertoire.</div>
+        When you leave the book, you see the book move and its idea. Choose openings under Rules to build your repertoire.</div>
       <div class="settings">
         <label for="dr-set">Lines</label>
         <select id="dr-set"></select>

@@ -75,7 +75,7 @@ const check = (what, ok, extra) => { if (!ok) bad++; console.log((ok ? '  ok   '
     await p.click('#tab-rules'); await leftovers('rules');
     const other = lang === 'es' ? 'nl' : 'es';
     await p.selectOption('#lang', other); await p.waitForTimeout(300);
-    check('switches to ' + other, (await p.innerText('body')).includes(langs[other].ui['Rules & openings'] || langs[other].ui['Rules and openings']));
+    check('switches to ' + other, (await p.innerText('body')).includes(langs[other].ui['Analyse']));
     await p.reload(); await p.waitForSelector('[data-sq="e2"]', { state: 'attached' });
     check('choice remembered', await p.inputValue('#lang') === other);
     check('no script errors', !errors.length, errors.join(' | '));

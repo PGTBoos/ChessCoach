@@ -24,36 +24,36 @@ Open `Chess coach.html` (the single-file build) by double-clicking it. Works off
 - **Clock**: choose a time control (3+2 up to 30+0). Increment per move, low-time warning,  
   loss on time. Looking back through the moves pauses the clock.  
 - **Train**:  
-  - Puzzles from your mistakes: every mistake from Analyse games and from the trainer  
+  - Puzzles from your mistakes: every mistake from Analyse and from the trainer  
     becomes a "find the better move" puzzle. Solved first time: back after 1, 3, 7, 16, 35 days.  
     Missed: back tomorrow. Equally good moves are accepted (checked by the engine).  
   - Opening drills: a family (Sicilian, Italian, ...) or your repertoire (star openings under  
-    Rules and openings). You play your side, the computer varies the book replies;  
+    Rules). You play your side, the computer varies the book replies;  
     when you leave the book you see the book move and its idea.  
   - Endgame drills: 11 positions (basic mates, opposition, outside passed pawn,  
     queen against pawn, Lucena, Philidor, bishop and knight) against full-strength Stockfish.  
   - Your progress: which rules came back in your mistakes, last 30 days against the 30 before,  
     plus puzzle, drill and endgame results.  
-- **Import from chess.com** (top of Analyse games): your latest games by username,  
+- **Import from chess.com** (top of Analyse): your latest games by username,  
   5 to 50, by type (rapid, blitz, ...), optionally only losses, and "only new games"  
   (it remembers which games it analysed). After the analysis, "Train these mistakes now"  
   starts the new puzzles. Works in the downloaded file; the hosted page may not contact chess.com,  
   so there: download your games on chess.com (Games, Archive, Download) and open the .pgn file.  
-- **Analyse games**: paste PGN, enter your username, press Analyse. Each game gets an  
+- **Analyse**: paste PGN, enter your username, press Analyse. Each game gets an  
   evaluation graph with your critical moments marked; your mistakes go to the puzzles.  
-- **Rules and openings**: 238 rules and 67 openings, searchable.  
+- **Rules**: 238 rules and 67 openings, searchable.  
   The coach recognises 210 of the rules in your games (marked "auto"), the others are general advice.  
   For games with clock times (chess.com, lichess) it also looks at time trouble and moving too fast.
 
 - **PGN in any notation**: games written with Dutch, German, Norwegian, Spanish, French, Polish  
   and other piece letters are recognised and converted. Export is always English PGN.  
-- **Help**: button at the top, with the steps to import chess.com games. It opens by itself  
-  the first time you visit Analyse games.
+- **Help**: the ? at the top, with the steps to import chess.com games. It opens by itself  
+  the first time you visit Analyse.
 
 ## Languages
 
 English, Dutch, German, Norwegian and Spanish. The app starts in the language of the phone  
-or browser; change it at the top right. Moves on screen use the local piece letters.
+or browser; change it with the flag at the top. Moves on screen use the local piece letters.
 
 The texts are in `src/lang/`, one set per language:  
 

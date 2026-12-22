@@ -154,7 +154,10 @@ async function loadMaiaFile(file) {
 
 function pieceSVG(p) { return p ? PIECES[p.color + p.type.toUpperCase()] || '' : ''; }
 
-// opts: {flipped, sel, targets:[{sq, capture}], last:{from,to}, check, coords}
+// A red cross over the king that is checkmated
+const MATE_CROSS = '<svg class="mate" viewBox="0 0 10 10"><path d="M1.5 1.5L8.5 8.5M8.5 1.5L1.5 8.5" stroke="#d11919" stroke-width="1.5" stroke-linecap="round"/></svg>';
+
+// opts: {flipped, sel, targets:[{sq, capture}], last:{from,to}, check, mate, attacked:Set, missed, coords}
 function boardHTML(pos, opts) {
   let html = '';
   for (let row = 0; row < 8; row++) {
@@ -166,7 +169,9 @@ function boardHTML(pos, opts) {
       if (opts.last && (sq === opts.last.from || sq === opts.last.to)) cls.push('last');
       if (sq === opts.sel) cls.push('sel');
       if (sq === opts.check) cls.push('chk');
-      let inner = pieceSVG(pos.get(sq));
+      if (opts.attacked && opts.attacked.has(sq)) cls.push('att');
+      if (sq === opts.missed) cls.push('missed');
+      let inner = pieceSVG(pos.get(sq)) + (sq === opts.mate ? MATE_CROSS : '');
       const target = opts.targets && opts.targets.find(x => x.sq === sq);
       if (target) inner += target.capture ? '<div class="ring"></div>' : '<div class="dot"></div>';
       if (opts.coords) {
@@ -361,6 +366,7 @@ async function judge(beforeNode, afterNode, tok) {
   if (tok !== T.token && T.node !== afterNode && !isDescendant(T.node, afterNode)) return;
   const m = C.buildMoment(pos, mv, before, after);
   m.beforeNode = beforeNode;
+  m.afterNode = afterNode;
   // A move that follows a known opening line is a book move, not judged by the engine
   const sans = pathTo(afterNode).map(n => n.mv.san.replace(/[+#]/g, ''));
   const book = T.root.fen === START && OPENINGS.find(o => sans.length <= o.moves.length &&
@@ -559,12 +565,28 @@ function exportPGN() {
 
 // ---------------------------------------------------------------- trainer rendering
 
+// All squares the pieces of this color attack or guard
+function attackedSquares(pos, color) {
+  const out = new Set();
+  pos.pieceList().forEach(([sq, p]) => { if (p.color === color) pos.attacks(sq).forEach(s => out.add(s)); });
+  return out;
+}
+
+// After a weak move of mine: where the better move would have gone, until I move again
+function missedSquare() {
+  const fb = T.feedback;
+  if (!fb || !fb.best || fb.sameAsBest || fb.book || T.mode === 'puzzle' || T.mode === 'drill') return null;
+  if (T.node !== fb.afterNode && T.node.parent !== fb.afterNode) return null;
+  return ['inaccuracy', 'mistake'].indexOf(C.verdict(fb)) >= 0 ? fb.best.to : null;
+}
+
 function render() {
   if (S.on) { renderSetup(); renderPoints(); return; }
   const pos = T.node.pos();
   const targets = T.sel ? pos.moves().filter(m => m.from === T.sel).map(m => ({ sq: m.to, capture: pos.isCapture(m) })) : [];
   const check = pos.inCheck() ? pos.king(pos.turn()) : null;
-  $('board').innerHTML = boardHTML(pos, { flipped: T.flipped, sel: T.sel, targets: targets, last: T.node.mv, check: check, coords: true });
+  $('board').innerHTML = boardHTML(pos, { flipped: T.flipped, sel: T.sel, targets: targets, last: T.node.mv, check: check,
+    mate: pos.isCheckmate() ? check : null, attacked: T.fields ? attackedSquares(pos, T.player) : null, missed: missedSquare(), coords: true });
 
   // Arrows: the coach's view of the position before your move, or a hint
   let arrows = '';
@@ -658,7 +680,7 @@ function renderCoach() {
   }
   if (fb.book) {
     box.innerHTML = '<h3 class="good">' + esc(M(fb.label)) + ' - ' + t('book move') + '</h3><div class="small">' +
-      esc(t('Part of: {opening}. See the ideas under Rules and openings.', { opening: openingTitle(fb.book) })) + '</div>' + situationHTML() + status;
+      esc(t('Part of: {opening}. See the ideas under Rules.', { opening: openingTitle(fb.book) })) + '</div>' + situationHTML() + status;
     return;
   }
   const v = C.verdict(fb);
@@ -1191,13 +1213,15 @@ function graphSVG(values, marks, current) {
     if (v === null || v === undefined) return;
     d += (d ? 'L' : 'M') + x(i).toFixed(1) + ' ' + y(v).toFixed(1);
   });
-  area = d ? d + 'L' + W + ' ' + H / 2 + 'L0 ' + H / 2 + 'Z' : '';
+  // White's share is the light area under the line, Black's share is the dark rest
+  const seen = values.map((v, i) => (v === null || v === undefined ? -1 : i)).filter(i => i >= 0);
+  area = 'M0 ' + H + 'L0 ' + y(values[seen[0]]).toFixed(1) + d.replace(/^M/, 'L') + 'L' + W + ' ' + y(values[seen[seen.length - 1]]).toFixed(1) + 'L' + W + ' ' + H + 'Z';
   const dots = (marks || []).filter(i => values[i] !== null && values[i] !== undefined)
     .map(i => '<circle cx="' + x(i).toFixed(1) + '" cy="' + y(values[i]).toFixed(1) + '" r="5" fill="#d64545"/>').join('');
   const cur = current !== undefined && current !== null ? '<line x1="' + x(current) + '" x2="' + x(current) + '" y1="0" y2="' + H + '" stroke="#4a78a8" stroke-width="2"/>' : '';
   return '<svg class="graph" viewBox="0 0 ' + W + ' ' + H + '" preserveAspectRatio="none" role="img" aria-label="' + t('Evaluation graph') + '">' +
-    '<rect width="' + W + '" height="' + H + '" fill="#3b3b3b" opacity=".18"/>' +
-    '<path d="' + area + '" fill="#f4f1ea" opacity=".9"/>' +
+    '<rect width="' + W + '" height="' + H + '" fill="#2b2b2b"/>' +
+    '<path d="' + area + '" fill="#f4f1ea"/>' +
     '<line x1="0" x2="' + W + '" y1="' + H / 2 + '" y2="' + H / 2 + '" stroke="#888" stroke-width="1"/>' +
     '<path d="' + d + '" fill="none" stroke="#b58863" stroke-width="2"/>' + cur + dots + '</svg>';
 }
@@ -1207,7 +1231,8 @@ function renderGraph() {
   for (let n = T.node; n.children.length; n = n.children[0]) line.push(n.children[0]);
   const values = line.map(n => n.ev);
   const known = values.filter(v => v !== undefined).length;
-  $('graph').innerHTML = known >= 2 ? graphSVG(values, [], line.indexOf(T.node)) + '<div class="small">' + t('Evaluation from the coach: above the line is good for White.') + '</div>' : '';
+  // Always there, so the board doesn't jump: half white, half black until there is something to show
+  $('graph').innerHTML = known >= 2 ? graphSVG(values, [], line.indexOf(T.node)) : graphSVG([0, 0], []);
 }
 
 // ================================================================ PROGRESS
@@ -1413,7 +1438,7 @@ function drillSets() {
 function startDrill() {
   const set = $('dr-set').value, color = $('dr-color').value;
   const lines = set === 'rep' ? OPENINGS.filter(o => repertoire().indexOf(o.name) >= 0) : OPENINGS.filter(o => 'fam:' + o.family === set);
-  if (!lines.length) { $('dr-stats').textContent = t('Your repertoire is empty: add openings under Rules and openings first.'); return; }
+  if (!lines.length) { $('dr-stats').textContent = t('Your repertoire is empty: add openings under Rules first.'); return; }
   T.dr = { lines: lines, color: color, msg: '', state: 'play', ok: 0, fail: 0 };
   loadLine(START, [], color, 0);
   T.mode = 'drill';
@@ -1732,6 +1757,7 @@ function applyLanguage() {
 function changeLanguage(lang) {
   I18N.lang = lang;
   store.set('chesscoach.lang', lang);
+  $('flag').innerHTML = flagSVG(lang);
   applyLanguage();
   // Messages of the moment were made in the old language: drop them
   setStatus('');
@@ -1752,7 +1778,7 @@ function showHelp() {
     '<h3>' + t('Learn from your own chess.com games') + '</h3>' +
     (window.SF_URL ? '<p>' + t('This web page may not contact chess.com. Steps 1 to 5 work in the app and in the downloaded Chess coach.html; here you use the PGN route below.') + '</p>' : '') +
     steps([
-      t('Open Analyse games.'),
+      t('Open Analyse.'),
       t('Type your chess.com username. You do not need a password: the app only reads games that are already public.'),
       t('Choose how many games and which type. Rapid is 10 minutes or more per player.'),
       t('Press Import and analyse. The coach goes through every game; a game takes a few seconds up to a minute.'),
@@ -1762,12 +1788,13 @@ function showHelp() {
     '<h3>' + t('The PGN route: any game, from any site') + '</h3>' +
     steps([
       t('Open the game on chess.com and choose Share, then PGN, and copy the text. On lichess: open the game and choose Share and export.'),
-      t('Paste it under Analyse games and fill in your username.'),
+      t('Paste it under Analyse and fill in your username.'),
       t('Press Analyse.'),
     ]) +
     '<p>' + t('Games may be written with the piece letters of another language (Pf3, Sf3, Cf3): the app recognises them by itself.') + '</p>' +
     '<h3>' + t('Playing against the coach') + '</h3>' +
     '<p>' + t('Under Play you choose an opponent and play. The coach explains every move of yours and tells you when your opponent makes a mistake. The human-like opponents make human mistakes; good for practice.') + '</p>' +
+    '<p>' + t('A black outline on the board marks a square you missed: the better move went there. The yin-yang button darkens all squares your pieces attack.') + '</p>' +
     '<h3>' + t('About this app') + '</h3>' +
     '<p>' + t('Free software under the GNU General Public License, version 3. You may use it, share it and change it; whoever passes it on also passes on the source code. There is no warranty.') + ' ' + link('https://www.gnu.org/licenses/gpl-3.0.html') + '</p>' +
     '<p>' + t('The complete source is in chess-coach-source.zip. Ask whoever gave you this app for it.') + '</p>' +
@@ -1778,9 +1805,32 @@ function showHelp() {
   $('help-body').scrollTop = 0;
 }
 
+// Drawn, because Windows has no flag emoji; the list itself uses the emoji
+const FLAGS = {
+  en: { emoji: '\u{1F1EC}\u{1F1E7}', svg: '<path fill="#012169" d="M0 0h24v16H0z"/><path stroke="#fff" stroke-width="3.2" d="M0 0l24 16M24 0L0 16"/><path stroke="#c8102e" stroke-width="1.4" d="M0 0l24 16M24 0L0 16"/><path stroke="#fff" stroke-width="5.4" d="M12 0v16M0 8h24"/><path stroke="#c8102e" stroke-width="3.2" d="M12 0v16M0 8h24"/>' },
+  nl: { emoji: '\u{1F1F3}\u{1F1F1}', svg: '<path fill="#fff" d="M0 0h24v16H0z"/><path fill="#ae1c28" d="M0 0h24v5.33H0z"/><path fill="#21468b" d="M0 10.67h24V16H0z"/>' },
+  de: { emoji: '\u{1F1E9}\u{1F1EA}', svg: '<path fill="#111" d="M0 0h24v5.33H0z"/><path fill="#d00" d="M0 5.33h24v5.34H0z"/><path fill="#ffce00" d="M0 10.67h24V16H0z"/>' },
+  no: { emoji: '\u{1F1F3}\u{1F1F4}', svg: '<path fill="#ba0c2f" d="M0 0h24v16H0z"/><path stroke="#fff" stroke-width="4" d="M8 0v16M0 8h24"/><path stroke="#00205b" stroke-width="2" d="M8 0v16M0 8h24"/>' },
+  es: { emoji: '\u{1F1EA}\u{1F1F8}', svg: '<path fill="#aa151b" d="M0 0h24v16H0z"/><path fill="#f1bf00" d="M0 4h24v8H0z"/>' },
+};
+function flagSVG(lang) { return '<svg width="24" height="16" viewBox="0 0 24 16">' + FLAGS[lang].svg + '</svg>'; }
+
 function wireLanguage() {
-  $('lang').innerHTML = Object.keys(I18N.LANGS).map(l => '<option value="' + l + '">' + I18N.LANGS[l] + '</option>').join('');
+  $('lang').innerHTML = Object.keys(I18N.LANGS).map(l => '<option value="' + l + '">' + FLAGS[l].emoji + ' ' + I18N.LANGS[l] + '</option>').join('');
   $('lang').value = I18N.lang;
+  $('flag').innerHTML = flagSVG(I18N.lang);
+  T.fields = store.get('chesscoach.fields', false);
+  const showFields = () => { $('b-fields').classList.toggle('on', T.fields); $('b-fields').setAttribute('aria-pressed', String(T.fields)); };
+  showFields();
+  $('b-fields').onclick = () => {
+    // From another tab: go to the board, and never switch it off unseen
+    const onBoard = !$('view-play').hidden;
+    T.fields = onBoard ? !T.fields : true;
+    store.set('chesscoach.fields', T.fields);
+    showFields();
+    if (!onBoard) showTab('play');
+    render();
+  };
   $('lang').onchange = () => changeLanguage($('lang').value);
   $('b-help').onclick = showHelp;
   $('imp-help').onclick = showHelp;

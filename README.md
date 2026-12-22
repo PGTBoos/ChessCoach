@@ -22,7 +22,7 @@ Maia plays like a human, mistakes included.
   Right-click the link, choose "Save link as", then double-click the saved file.  
   Nothing to install.
 
-The Help button in the app explains how to import your chess.com games.
+The ? button at the top of the app explains how to import your chess.com games.
 
 ## Source code
 
